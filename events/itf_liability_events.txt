@@ -1,0 +1,340 @@
+﻿namespace = itf_liability_events
+
+itf_liability_events.3 = {
+	type = country_event
+	placement = ROOT
+	title = itf_liability_events.3.t
+	desc = itf_liability_events.3.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_12.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_law = law_type:law_itf_review
+		OR = {
+			is_enacting_law = law_type:law_itf_system
+			is_enacting_law = law_type:law_itf_corporate
+			is_enacting_law = law_type:law_itf_person
+		}
+	}
+
+	option = {
+		name = itf_liability_events.3.a
+		custom_tooltip = itf_liability_events.3.a_tt
+		default_option = yes
+		hidden_effect = {
+			add_modifier = { name = itf_liability_de_resp_justification days = 180 }
+		}
+	}
+}
+
+itf_liability_events.4 = {
+	type = country_event
+	placement = ROOT
+	title = itf_liability_events.4.t
+	desc = itf_liability_events.4.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_13.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_law = law_type:law_itf_review
+		OR = {
+			is_enacting_law = law_type:law_itf_system
+			is_enacting_law = law_type:law_itf_corporate
+			is_enacting_law = law_type:law_itf_person
+		}
+	}
+
+	option = {
+		name = itf_liability_events.4.a
+		custom_tooltip = itf_liability_events.4.a_tt
+		ai_chance = { base = 40 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_penalize_button days = 180 }
+		}
+	}
+	option = {
+		name = itf_liability_events.4.b
+		custom_tooltip = itf_liability_events.4.b_tt
+		default_option = yes
+		ai_chance = { base = 60 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_system_critique days = 180 }
+		}
+	}
+}
+
+itf_liability_events.5 = {
+	type = country_event
+	placement = ROOT
+	title = itf_liability_events.5.t
+	desc = itf_liability_events.5.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_14.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		OR = {
+			is_enacting_law = law_type:law_itf_review
+			is_enacting_law = law_type:law_itf_system
+			is_enacting_law = law_type:law_itf_corporate
+			is_enacting_law = law_type:law_itf_person
+		}
+	}
+
+	option = {
+		name = itf_liability_events.5.a
+		custom_tooltip = itf_liability_events.5.a_tt
+		default_option = yes
+		ai_chance = { base = 60 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_boost days = 180 }
+		}
+	}
+	option = {
+		name = itf_liability_events.5.b
+		custom_tooltip = itf_liability_events.5.b_tt
+		ai_chance = { base = 40 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_slow days = 180 }
+		}
+	}
+}
+
+itf_liability_events.6 = {
+	type = country_event
+	placement = ROOT
+	title = itf_liability_events.6.t
+	desc = itf_liability_events.6.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_15.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_law = law_type:law_itf_review
+		OR = {
+			is_enacting_law = law_type:law_itf_system
+			is_enacting_law = law_type:law_itf_corporate
+		}
+	}
+
+	option = {
+		name = itf_liability_events.6.a
+		custom_tooltip = itf_liability_events.6.a_tt
+		default_option = yes
+		ai_chance = { base = 60 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_boost days = 180 }
+		}
+	}
+	option = {
+		name = itf_liability_events.6.b
+		custom_tooltip = itf_liability_events.6.b_tt
+		ai_chance = { base = 40 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_slow days = 180 }
+		}
+	}
+}
+
+itf_liability_events.7 = {
+	type = country_event
+	placement = ROOT
+	title = itf_liability_events.7.t
+	desc = itf_liability_events.7.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_16.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		is_enacting_law = law_type:law_itf_system
+	}
+
+	option = {
+		name = itf_liability_events.7.a
+		custom_tooltip = itf_liability_events.7.a_tt
+		default_option = yes
+		ai_chance = { base = 60 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_boost days = 180 }
+		}
+	}
+	option = {
+		name = itf_liability_events.7.b
+		custom_tooltip = itf_liability_events.7.b_tt
+		ai_chance = { base = 40 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_slow days = 180 }
+		}
+	}
+}
+
+itf_liability_events.8 = {
+	type = country_event
+	placement = ROOT
+	title = itf_liability_events.8.t
+	desc = itf_liability_events.8.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_17.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		is_enacting_law = law_type:law_itf_corporate
+	}
+
+	option = {
+		name = itf_liability_events.8.a
+		custom_tooltip = itf_liability_events.8.a_tt
+		default_option = yes
+		ai_chance = { base = 60 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_boost days = 180 }
+		}
+	}
+	option = {
+		name = itf_liability_events.8.b
+		custom_tooltip = itf_liability_events.8.b_tt
+		ai_chance = { base = 40 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_slow days = 180 }
+		}
+	}
+}
+
+itf_liability_events.9 = {
+	type = country_event
+	placement = ROOT
+	title = itf_liability_events.9.t
+	desc = itf_liability_events.9.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_18.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		is_enacting_law = law_type:law_itf_person
+	}
+
+	option = {
+		name = itf_liability_events.9.a
+		custom_tooltip = itf_liability_events.9.a_tt
+		ai_chance = { base = 40 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_slow days = 180 }
+		}
+	}
+	option = {
+		name = itf_liability_events.9.b
+		custom_tooltip = itf_liability_events.9.b_tt
+		default_option = yes
+		ai_chance = { base = 60 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_boost days = 180 }
+		}
+	}
+}
+
+itf_liability_events.10 = {
+	type = country_event
+	placement = ROOT
+	title = itf_liability_events.10.t
+	desc = itf_liability_events.10.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_19.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		is_enacting_law = law_type:law_itf_person
+		OR = {
+			has_law = law_type:law_itf_review
+			has_law = law_type:law_itf_manual
+		}
+	}
+
+	option = {
+		name = itf_liability_events.10.a
+		custom_tooltip = itf_liability_events.10.a_tt
+		ai_chance = { base = 40 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_slow days = 180 }
+		}
+	}
+	option = {
+		name = itf_liability_events.10.b
+		custom_tooltip = itf_liability_events.10.b_tt
+		default_option = yes
+		ai_chance = { base = 60 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_boost days = 180 }
+		}
+	}
+}
+
+itf_liability_events.11 = {
+	type = country_event
+	placement = ROOT
+	title = itf_liability_events.11.t
+	desc = itf_liability_events.11.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_20.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		is_enacting_law = law_type:law_itf_person
+		OR = {
+			has_law = law_type:law_itf_system
+			has_law = law_type:law_itf_corporate
+		}
+	}
+
+	option = {
+		name = itf_liability_events.11.a
+		custom_tooltip = itf_liability_events.11.a_tt
+		ai_chance = { base = 40 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_slow days = 180 }
+		}
+	}
+	option = {
+		name = itf_liability_events.11.b
+		custom_tooltip = itf_liability_events.11.b_tt
+		default_option = yes
+		ai_chance = { base = 60 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_boost days = 180 }
+		}
+	}
+}
+
+itf_liability_events.12 = {
+	type = country_event
+	placement = ROOT
+	title = itf_liability_events.12.t
+	desc = itf_liability_events.12.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_21.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_law = law_type:law_itf_system
+		is_enacting_law = law_type:law_itf_corporate
+	}
+
+	option = {
+		name = itf_liability_events.12.a
+		custom_tooltip = itf_liability_events.12.a_tt
+		ai_chance = { base = 40 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_slow days = 180 }
+		}
+	}
+	option = {
+		name = itf_liability_events.12.b
+		custom_tooltip = itf_liability_events.12.b_tt
+		default_option = yes
+		ai_chance = { base = 60 }
+		hidden_effect = {
+			add_modifier = { name = itf_liability_debate_boost days = 180 }
+		}
+	}
+}

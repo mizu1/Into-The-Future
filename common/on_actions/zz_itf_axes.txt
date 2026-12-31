@@ -1,0 +1,23 @@
+﻿on_game_started = { on_actions = { itf_start_axes } }
+itf_start_axes = { effect = { every_country = { itf_check_axes = yes } } }
+on_monthly_pulse_country = { on_actions = { itf_month_axes } }
+itf_month_axes = { effect = { itf_check_axes = yes } }
+on_law_activated = { on_actions = { itf_reprice itf_restrict itf_end_synthetic } }
+itf_reprice = {
+    trigger = { OR = { type = law_type:law_itf_anchor_metal type = law_type:law_itf_anchor_fiat type = law_type:law_itf_anchor_power type = law_type:law_itf_anchor_compute type = law_type:law_itf_anchor_output } }
+    effect = { owner = { itf_update_backing = yes } }
+}
+itf_restrict = {
+    trigger = { OR = { type = law_type:law_itf_manual type = law_type:law_itf_review type = law_type:law_itf_corporate type = law_type:law_itf_system } }
+    effect = { owner = {
+        if = { limit = { has_law = law_type:law_itf_synthetic exists = ruler ruler ?= { has_variable = itf_machine_ruler } } ruler = { retire_character = yes } }
+        if = { limit = { has_law = law_type:law_itf_synthetic has_variable = itf_synthetic_seen } remove_variable = itf_synthetic_seen }
+    } }
+}
+itf_end_synthetic = {
+    trigger = { NOT = { type = law_type:law_itf_synthetic } }
+    effect = { owner = {
+        if = { limit = { NOT = { has_law = law_type:law_itf_synthetic } has_variable = itf_synthetic_seen } remove_variable = itf_synthetic_seen }
+        if = { limit = { NOT = { has_law = law_type:law_itf_synthetic } exists = ruler ruler ?= { has_variable = itf_machine_ruler } } ruler = { retire_character = yes } }
+    } }
+}

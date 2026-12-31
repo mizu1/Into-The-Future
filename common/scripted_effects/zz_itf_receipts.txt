@@ -1,0 +1,59 @@
+﻿itfr_disable = {
+	if = {
+	    limit = { has_variable = itfr_active }
+	    set_variable = { name = itfr_closing value = 1 }
+	    itfr_settle = yes
+	    remove_variable = itfr_closing
+	    if = { limit = { has_variable = itfr_active } remove_variable = itfr_active }
+	set_variable = { name = itfr_pool value = 0 }
+	set_variable = { name = itfr_new value = 0 }
+	}
+}
+itfr_round = {
+	itfr_settle = yes
+	if = { limit = { has_variable = itfr_error }
+	    if = { limit = { has_variable = itfr_active } remove_variable = itfr_active }
+	set_variable = { name = itfr_pool value = 0 }
+	set_variable = { name = itfr_new value = 0 }
+	}
+	else = {
+	    set_variable = { name = itfr_net value = net_total_income }
+	    set_variable = { name = itfr_ceiling value = { value = gold_reserves min = 0 multiply = 0.02 } }
+	    set_variable = { name = itfr_new value = { value = var:itfr_net min = 0 multiply = 0.50 max = var:itfr_ceiling } }
+	    set_variable = { name = itfr_limit value = { value = var:itfr_paid max = var:itfr_ceiling } }
+	    if = { limit = { var:itfr_new > var:itfr_limit } set_variable = { name = itfr_limit value = var:itfr_new } }
+	    change_variable = { name = itfr_limit multiply = 6 }
+	    set_variable = { name = itfr_pool value = { value = var:itfr_pool subtract = var:itfr_paid min = 0 add = var:itfr_new max = var:itfr_limit max = var:itfr_ceiling } }
+	    set_variable = { name = itfr_before value = gold_reserves }
+	    itfr_reserve = yes
+	    set_variable = { name = itfr_pool value = { value = var:itfr_before subtract = gold_reserves min = 0 max = var:itfr_pool } }
+	    set_variable = { name = itfr_after value = { value = var:itfr_net subtract = var:itfr_paid } }
+	    if = { limit = { NOT = { has_variable = itfr_scheduled } }
+	        set_variable = { name = itfr_scheduled value = 1 }
+	        trigger_event = { id = itf_receipts.1 days = 7 }
+	    }
+	}
+}
+itfr_enable = {
+	itfd_stop = yes
+	itfd_review = yes
+	if = { limit = { has_variable = itfr_error } remove_variable = itfr_error }
+	set_variable = { name = itfr_pool value = 0 }
+	set_variable = { name = itfr_active value = 1 }
+	itfr_round = yes
+}
+itfr_enroll = {
+	if = { limit = { NOT = { has_variable = itfr_pool } } set_variable = { name = itfr_pool value = 0 }
+	}
+	if = { limit = { NOT = { has_variable = itfr_paid } } set_variable = { name = itfr_paid value = 0 }
+	}
+	if = { limit = { NOT = { has_variable = itfr_net } } set_variable = { name = itfr_net value = 0 }
+	}
+	if = { limit = { NOT = { has_variable = itfr_new } } set_variable = { name = itfr_new value = 0 }
+	}
+	if = { limit = { NOT = { has_variable = itfr_after } } set_variable = { name = itfr_after value = 0 }
+	}
+	if = { limit = { NOT = { has_journal_entry = je_itfr_receipts } }
+	    add_journal_entry = { type = je_itfr_receipts }
+	}
+}

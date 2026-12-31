@@ -1,0 +1,29 @@
+﻿ideology_itf_basic_income_movement = {
+	icon = "gfx/interface/icons/ideology_icons/proletarian.dds"
+	lawgroup_welfare = {
+		law_old_age_pension = approve
+		law_wage_subsidies = approve
+		law_poor_laws = neutral
+		law_no_social_security = strongly_disapprove
+		law_itf_income_support = strongly_approve
+		law_itf_services = neutral
+	}
+	lawgroup_economic_system = {
+		law_cooperative_ownership = strongly_approve
+	}
+}
+
+ideology_itf_basic_services_movement = {
+	icon = "gfx/interface/icons/ideology_icons/socialist.dds"
+	lawgroup_welfare = {
+		law_old_age_pension = approve
+		law_wage_subsidies = approve
+		law_poor_laws = neutral
+		law_no_social_security = strongly_disapprove
+		law_itf_services = strongly_approve
+		law_itf_income_support = neutral
+	}
+	lawgroup_economic_system = {
+		law_cooperative_ownership = strongly_approve
+	}
+}

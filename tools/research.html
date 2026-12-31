@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>未来科技树 · Into The Future</title>
+<style>
+*{box-sizing:border-box}body{background:#101922;color:#e1edf1;font:15px/1.55 "Microsoft YaHei",sans-serif;margin:0}body>header,main{max-width:1460px;margin:auto;padding:24px}header{display:flex;gap:1em;align-items:center;flex-wrap:wrap}h1,h2,p{margin:0}small,.hint{color:#a5bfcd}main{display:grid;grid-template-columns:340px 1fr;gap:28px;padding-top:0}input,select,button{font:inherit;color:inherit;background:#1b2b38;border:1px solid #304456;padding:.55em;border-radius:5px}button{cursor:pointer;text-align:left}button:hover,.selected{background:#214551;border-color:#59d5c5}label{cursor:pointer}aside input,aside select{width:100%;margin-bottom:9px}#list{height:68vh;overflow-y:auto}#list button{width:100%;margin:3px 0}button span,b{color:#74d8cc}section{min-width:0}#detail,.row{padding:16px 20px;margin-bottom:10px;background:#152330;border-radius:8px}.row{display:grid;grid-template-columns:42px 1fr;gap:9px;align-items:center}.row button{margin:4px}.row button[data-t=社会]{border-left:3px solid #bf9ce4}.row button[data-t=生产]{border-left:3px solid #53c4b1}.row button[data-t=军事]{border-left:3px solid #deb173}#detail div{padding:7px 0}#detail h2{color:#8df2dc}.done{opacity:.58;text-decoration:line-through}#steps{margin-bottom:22px}.hint{margin:10px 0}a{color:#8fd9ee} @media(max-width:780px){main{display:block}#list{height:24vh}aside{margin-bottom:18px}}
+</style><header><h1>未来科技树</h1><small>INTO THE FUTURE · 0.15</small><label><input id="vanilla" type="checkbox" checked> 已跳过原版研究</label><button id="reset">清空研究标记</button><a href="原版式科技树与福利试算.html">旧版设计图与福利试算</a></header>
+<main><aside><input type="search" id="q" placeholder="搜索工艺、科技、法律或编号"><select id="tab"><option value="">全部分页</option><option>生产</option><option>军事</option><option>社会</option></select><div id="list"></div></aside><section><div id="detail"></div><p class="hint">下方按先后列出目标所需的研究。同一行可以并行准备。点名称查看上游，勾选表示该项及其前置已完成。此页供手动规划，无法读取游戏存档。</p><div id="steps"></div><div id="next"></div></section></main>
+<script>
+const G=/*NODES*/,get=id=>document.getElementById(id),K=Object.keys(G),E=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),tag=k=>G[k].tab+' · '+G[k].era
+let goal='itf_app_quality',done=new Set(),levels={}
+for(let k of K)levels[k]=1+Math.max(0,...G[k].p.map(x=>levels[x]))
+function needed(k,s=new Set()){if(s.has(k))return s;s.add(k);G[k].p.forEach(x=>needed(x,s));return s}
+function menu(){let s=get('q').value.trim().toLowerCase()
+ get('list').innerHTML=K.filter(k=>k.startsWith('itf_')&&(!get('tab').value||G[k].tab===get('tab').value)&&[k,G[k].name,...G[k].jobs.flat()].join(' ').toLowerCase().includes(s)).sort((a,b)=>G[a].era-G[b].era||levels[a]-levels[b]).map(k=>'<button data-k="'+k+'" class="'+(k===goal?'selected':'')+'"><small>'+tag(k)+'</small>　'+E(G[k].name)+'<br><span>'+E(G[k].jobs.map(j=>j[0]).join('、'))+'</span></button>').join('')||'没有匹配的未来研究'}
+const link=k=>'<button data-k="'+k+'" data-t="'+G[k].tab+'">'+E(G[k].name)+' <small>'+tag(k)+'</small></button>'
+function render(){
+ menu()
+ let g=G[goal],all=Array.from(needed(goal)).filter(k=>!get('vanilla').checked||G[k].era>5),left=all.filter(k=>!done.has(k))
+ get('detail').innerHTML='<small>'+tag(goal)+'　·　尚需 '+left.length+' 项研究</small><h2>'+E(g.name)+'</h2><div>直接前置　'+(g.p.map(link).join(' ＋ ')||'无')+'</div>'+g.jobs.map(([name,law,slot,id])=>'<div><b>'+E(name)+'</b>　<small>'+E(id)+'</small>'+(law?'<br>法律任选　'+E(law):'')+(slot?'<br>配套工艺　'+E(slot):'')+'</div>').join('')+'<small>此处只列直接解锁的工艺。使用时仍需满足建筑、法律、配套工艺及市场供给条件。</small>'
+ let rows={}
+ for(let k of all)(rows[levels[k]]??=[]).push(k)
+ get('steps').innerHTML=Object.values(rows).map((ks,i)=>'<div class="row"><b>'+String(i+1).padStart(2,'0')+'</b><div>'+ks.map(k=>'<span class="'+(done.has(k)?'done':'')+'"><input aria-label="已研究 '+E(G[k].name)+'" data-c="'+k+'" type="checkbox" '+(done.has(k)?'checked':'')+'>'+link(k)+'</span>').join(' ')+'</div></div>').join('')
+ get('next').innerHTML='可继续研究　'+(K.filter(k=>G[k].p.includes(goal)).map(link).join(' ')||'本分支终点')}
+document.onclick=e=>{let btn=e.target.closest('[data-k]');if(btn){goal=btn.dataset.k;render();window.scrollTo(0,0)}}
+document.onchange=e=>{if(e.target.id==='q')return;let k=e.target.dataset.c;if(k){if(e.target.checked)needed(k).forEach(t=>done.add(t));else for(let t of done)if(needed(t).has(k))done.delete(t)}render()}
+get('reset').onclick=()=>{done.clear();render()};get('q').oninput=menu;render()
+</script></html>

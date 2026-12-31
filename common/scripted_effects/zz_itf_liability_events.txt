@@ -1,0 +1,155 @@
+﻿itf_liability_events_pick = {
+	if = {
+		limit = {
+			is_enacting_law = law_type:law_itf_system
+		}
+		if = {
+			limit = {
+				has_law = law_type:law_itf_review
+			}
+			random_list = {
+				1 = { itf_liability_events_try_3 = yes }
+				1 = { itf_liability_events_try_4 = yes }
+				1 = { itf_liability_events_try_6 = yes }
+				1 = { itf_liability_events_try_7 = yes }
+			}
+		}
+		else = {
+			itf_liability_events_try_7 = yes
+		}
+	}
+	else_if = {
+		limit = {
+			is_enacting_law = law_type:law_itf_corporate
+		}
+		if = {
+			limit = {
+				has_law = law_type:law_itf_review
+			}
+			random_list = {
+				1 = { itf_liability_events_try_3 = yes }
+				1 = { itf_liability_events_try_4 = yes }
+				1 = { itf_liability_events_try_6 = yes }
+				1 = { itf_liability_events_try_8 = yes }
+			}
+		}
+		else_if = {
+			limit = {
+				has_law = law_type:law_itf_system
+			}
+			random_list = {
+				1 = { itf_liability_events_try_8 = yes }
+				1 = { itf_liability_events_try_12 = yes }
+			}
+		}
+		else = {
+			itf_liability_events_try_8 = yes
+		}
+	}
+	else_if = {
+		limit = {
+			is_enacting_law = law_type:law_itf_person
+		}
+		if = {
+			limit = {
+				has_law = law_type:law_itf_review
+			}
+			random_list = {
+				1 = { itf_liability_events_try_3 = yes }
+				1 = { itf_liability_events_try_4 = yes }
+				1 = { itf_liability_events_try_9 = yes }
+				1 = { itf_liability_events_try_10 = yes }
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					has_law = law_type:law_itf_system
+					has_law = law_type:law_itf_corporate
+				}
+			}
+			random_list = {
+				1 = { itf_liability_events_try_9 = yes }
+				1 = { itf_liability_events_try_11 = yes }
+			}
+		}
+		else = {
+			random_list = {
+				1 = { itf_liability_events_try_9 = yes }
+				1 = { itf_liability_events_try_10 = yes }
+			}
+		}
+	}
+}
+
+itf_liability_events_try_3 = {
+	if = {
+		limit = { NOT = { has_variable = itf_liability_3_seen } }
+		set_variable = { name = itf_liability_3_seen days = 1825 }
+		trigger_event = { id = itf_liability_events.3 days = 1 }
+	}
+}
+
+itf_liability_events_try_4 = {
+	if = {
+		limit = { NOT = { has_variable = itf_liability_4_seen } }
+		set_variable = { name = itf_liability_4_seen days = 1825 }
+		trigger_event = { id = itf_liability_events.4 days = 14 }
+	}
+}
+
+itf_liability_events_try_6 = {
+	if = {
+		limit = { NOT = { has_variable = itf_liability_6_seen } }
+		set_variable = { name = itf_liability_6_seen days = 1825 }
+		trigger_event = { id = itf_liability_events.6 days = 3 }
+	}
+}
+
+itf_liability_events_try_7 = {
+	if = {
+		limit = { NOT = { has_variable = itf_liability_7_seen } }
+		set_variable = { name = itf_liability_7_seen days = 1825 }
+		trigger_event = { id = itf_liability_events.7 days = 7 }
+	}
+}
+
+itf_liability_events_try_8 = {
+	if = {
+		limit = { NOT = { has_variable = itf_liability_8_seen } }
+		set_variable = { name = itf_liability_8_seen days = 1825 }
+		trigger_event = { id = itf_liability_events.8 days = 7 }
+	}
+}
+
+itf_liability_events_try_9 = {
+	if = {
+		limit = { NOT = { has_variable = itf_liability_9_seen } }
+		set_variable = { name = itf_liability_9_seen days = 1825 }
+		trigger_event = { id = itf_liability_events.9 days = 2 }
+	}
+}
+
+itf_liability_events_try_10 = {
+	if = {
+		limit = { NOT = { has_variable = itf_liability_10_seen } }
+		set_variable = { name = itf_liability_10_seen days = 1825 }
+		trigger_event = { id = itf_liability_events.10 days = 11 }
+	}
+}
+
+itf_liability_events_try_11 = {
+	if = {
+		limit = { NOT = { has_variable = itf_liability_11_seen } }
+		set_variable = { name = itf_liability_11_seen days = 1825 }
+		trigger_event = { id = itf_liability_events.11 days = 11 }
+	}
+}
+
+itf_liability_events_try_12 = {
+	if = {
+		limit = { NOT = { has_variable = itf_liability_12_seen } }
+		set_variable = { name = itf_liability_12_seen days = 1825 }
+		trigger_event = { id = itf_liability_events.12 days = 15 }
+	}
+}

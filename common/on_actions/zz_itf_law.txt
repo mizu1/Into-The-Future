@@ -1,0 +1,9 @@
+﻿on_game_started = { on_actions = { itf_seed_law } }
+itf_seed_law = {
+	effect = {
+		every_country = {
+			limit = { NOR = { has_law = law_type:law_itf_manual has_law = law_type:law_itf_review has_law = law_type:law_itf_system has_law = law_type:law_itf_corporate has_law = law_type:law_itf_person } }
+			activate_law = law_type:law_itf_manual
+		}
+	}
+}

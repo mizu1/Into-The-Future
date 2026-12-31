@@ -1,0 +1,6 @@
+﻿bg_itf_material_board = {
+	parent_group = bg_government
+	economy_of_scale = no
+	infrastructure_usage_per_level = 0
+	urbanization = 0
+}

@@ -1,0 +1,101 @@
+﻿itfp_disconnect = {
+    if = { limit = { has_modifier = itfp_network } remove_modifier = itfp_network }
+    if = { limit = { has_variable = itfp_connected } set_variable = { name = itfp_connected value = 0 } }
+}
+itfp_quarter = {
+    if = { limit = { NOT = { has_variable = itfp_latent } }
+        set_variable = { name = itfp_latent value = 0 }
+        set_variable = { name = itfp_review value = 0 }
+    }
+    set_variable = { name = itfp_level value = itfp_level }
+    set_variable = { name = itfp_millions value = { value = total_population divide = 1000000 min = 0.1 } }
+    set_variable = { name = itfp_workers value = 0 }
+    set_variable = { name = itfp_served value = 0 }
+    set_variable = { name = itfp_power value = 0 }
+    set_variable = { name = itfp_compute value = 0 }
+    every_scope_state = {
+        set_local_variable = { name = itfp_count value = { value = state_unemployment_rate multiply = state_population } }
+        owner = { change_variable = { name = itfp_workers add = local_var:itfp_count } }
+        if = { limit = { has_variable = itfd_relief has_modifier = itfd_benefit owner = { has_law = law_type:law_itf_services } }
+            set_local_variable = { name = itfp_given value = { value = var:itfd_relief divide = 100 multiply = state_population } }
+            owner = { change_variable = { name = itfp_served add = local_var:itfp_given } }
+        }
+        if = { limit = { owner = { var:itfp_level > 0 } exists = sg:electricity }
+            set_local_variable = { name = itfp_grid value = itf_firm_power }
+            owner = { change_variable = { name = itfp_power add = local_var:itfp_grid } }
+            if = { limit = { exists = sg:itf_compute sg:itf_compute = { state_goods_production > 0 } }
+                set_local_variable = { name = itfp_cpu value = itf_deliverable }
+                owner = { change_variable = { name = itfp_compute add = local_var:itfp_cpu } }
+            }
+        }
+    }
+    set_variable = { name = itfp_unemployment value = { value = var:itfp_workers divide = total_population multiply = 250 min = 0 max = 100 } }
+    set_variable = { name = itfp_service value = { value = var:itfp_served divide = total_population multiply = 100 min = 0 max = 100 } }
+    set_variable = { name = itfp_radical_share value = { value = radical_fraction multiply = 100 min = 0 max = 100 } }
+    set_variable = { name = itfp_shortfall value = { value = 15 subtract = average_sol multiply = 10 min = 0 max = 100 } }
+    set_variable = { name = itfp_prices value = { value = itf_board_cpi subtract = 1 multiply = 200 min = 0 max = 100 } }
+    set_variable = { name = itfp_d value = itfp_dissatisfaction }
+    if = { limit = { has_modifier = itfp_network } remove_modifier = itfp_network }
+    set_variable = { name = itfp_density value = { value = var:itfp_compute divide = var:itfp_millions } }
+    set_variable = { name = itfp_connected value = itfp_online }
+    if = { limit = { var:itfp_connected > 0 }
+        add_modifier = { name = itfp_network multiplier = var:itfp_connected days = 100 }
+    }
+    set_variable = { name = itfp_strength value = { value = var:itfp_level multiply = 0.12 add = { value = var:itfp_connected multiply = 0.08 } max = 1 } }
+    set_variable = { name = itfp_m value = itfp_mobilization }
+    set_variable = { name = itfp_visible value = { value = var:itfp_d multiply = var:itfp_m divide = 100 } }
+    set_variable = { name = itfp_latent value = itfp_latent_next }
+    if = { limit = { has_modifier = itfp_disruption } remove_modifier = itfp_disruption }
+    if = { limit = { has_variable = itfp_half }
+        remove_variable = itfp_half
+        set_variable = { name = itfp_review value = { value = var:itfp_visible add = { value = var:itfp_latent multiply = var:itfp_m divide = 100 } max = 100 } }
+        if = { limit = { var:itfp_review >= 45 }
+            add_modifier = { name = itfp_disruption days = 100 }
+        }
+    }
+    else = { set_variable = itfp_half }
+    itfp_industrialists = yes
+    # Pre-0.16 saves lack the journal database entry seeded at initial game creation.
+    if = { limit = { is_player = yes NOT = { has_journal_entry = je_itfp_pressure } }
+        add_journal_entry = { type = je_itfp_pressure }
+    }
+}
+itfp_industrialists = {
+    set_variable = { name = itfp_demand_score value = {
+        value = var:itfp_unemployment multiply = 0.5
+        add = { value = var:itfp_shortfall multiply = 0.3 }
+        add = { value = var:itfp_prices multiply = 0.2 }
+        subtract = { value = scaled_debt multiply = 20 } min = 0
+    } }
+    set_variable = { name = itfp_order_score value = {
+        value = var:itfp_radical_share multiply = 0.6
+        add = { value = var:itfp_latent multiply = 0.4 }
+    } }
+    set_variable = { name = itfp_preference value = 0 }
+    if = { limit = { var:itfp_d >= 25 exists = ig:ig_industrialists }
+        if = { limit = { var:itfp_demand_score >= var:itfp_order_score }
+            set_variable = { name = itfp_preference value = -1 }
+            if = { limit = { OR = { var:itfp_service >= 10 has_law = law_type:law_itf_income_support } }
+                set_variable = { name = itfp_preference value = 1 }
+            }
+        }
+        else = {
+            set_variable = { name = itfp_preference value = -1 }
+            if = { limit = { var:itfp_strength >= 0.4 }
+                set_variable = { name = itfp_preference value = 1 }
+            }
+        }
+    }
+    if = { limit = { exists = ig:ig_industrialists }
+        ig:ig_industrialists = {
+            if = { limit = { has_modifier = itfp_endorse } remove_modifier = itfp_endorse }
+            if = { limit = { has_modifier = itfp_disagree } remove_modifier = itfp_disagree }
+        }
+        if = { limit = { var:itfp_preference > 0 }
+            ig:ig_industrialists = { add_modifier = { name = itfp_endorse days = 100 } }
+        }
+        else_if = { limit = { var:itfp_preference < 0 }
+            ig:ig_industrialists = { add_modifier = { name = itfp_disagree days = 100 } }
+        }
+    }
+}

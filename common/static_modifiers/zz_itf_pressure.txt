@@ -1,0 +1,19 @@
+﻿itfp_network = {
+    icon = "gfx/itf/law_itf_digital_surveillance.dds"
+    political_movement_radicalism_add = -0.04
+    political_movement_activism_growth_mult = -0.06
+    country_revolution_progress_mult = -0.04
+    country_bureaucracy_mult = -0.01
+}
+itfp_disruption = {
+    icon = "gfx/itf/building_itf_material_board.dds"
+    building_throughput_add = -0.12
+}
+itfp_endorse = {
+    icon = "gfx/itf/building_itf_material_board.dds"
+    interest_group_approval_add = 2
+}
+itfp_disagree = {
+    icon = "gfx/itf/building_itf_material_board.dds"
+    interest_group_approval_add = -2
+}

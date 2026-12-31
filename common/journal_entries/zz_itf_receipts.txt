@@ -1,0 +1,14 @@
+﻿je_itfr_receipts = {
+	icon = "gfx/itf/law_itf_services.dds"
+	group = je_group_internal_affairs
+	widget = {
+	    gui = "gui/journal_entry_widgets/itf_receipts.gui"
+	    name = "widget_je_itfr_receipts"
+	    container = "custom_widget_container"
+	}
+	is_shown_when_inactive = { has_law = law_type:law_itf_services }
+	possible = { has_law = law_type:law_itf_services }
+	activation_description = { always = yes }
+	can_deactivate = yes
+	weight = 101
+}

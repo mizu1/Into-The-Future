@@ -1,0 +1,14 @@
+﻿je_itfd_distribution = {
+	icon = "gfx/itf/building_itf_material_board.dds"
+	group = je_group_internal_affairs
+	widget = {
+	    gui = "gui/journal_entry_widgets/itf_distribution.gui"
+	    name = "widget_je_itfd_ledger"
+	    container = "custom_widget_container_3"
+	}
+	is_shown_when_inactive = { has_law = law_type:law_itf_services }
+	possible = { has_law = law_type:law_itf_services }
+	activation_description = { always = yes }
+	can_deactivate = yes
+	weight = 100
+}

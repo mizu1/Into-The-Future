@@ -1,0 +1,33 @@
+﻿itfr_settle = {
+	if = { limit = { has_variable = itfr_pool var:itfr_pool > 0 } add_treasury = var:itfr_pool }
+	set_variable = { name = itfr_paid value = 0 }
+	set_variable = { name = itfr_open value = gold_reserves }
+	debug_log = "ITFR [THIS.GetCountry.GetGoldReserves]"
+	add_treasury = 0.12341
+	debug_log = "ITFR [THIS.GetCountry.GetGoldReserves]"
+	if = { limit = { has_variable = itfr_closing } add_treasury = 0.02379 }
+	else_if = { limit = { has_technology_researched = itf_digital_state } add_treasury = 0.02375 }
+	else = { add_treasury = 0.02373 }
+	debug_log = "ITFR [THIS.GetCountry.GetGoldReserves]"
+	if = { limit = { gold_reserves > var:itfr_open }
+	    if = { limit = { has_variable = itfr_closing } add_treasury = -0.14720 }
+	    else_if = { limit = { has_technology_researched = itf_digital_state } add_treasury = -0.14716 }
+	    else = { add_treasury = -0.14714 }
+	    set_variable = { name = itfr_error value = 1 }
+	}
+	else = {
+	    set_variable = { name = itfr_paid value = { value = var:itfr_open subtract = gold_reserves min = 0 } }
+	}
+}
+itfr_reserve = {
+	if = { limit = { var:itfr_pool > 0 }
+	    every_scope_state = {
+	        every_scope_pop = {
+	            limit = { total_size > 0 }
+	            debug_log = "ITFR [THIS.GetPop.GetExpenses] [THIS.GetPop.GetIncome] [THIS.GetPop.GetWealthProgression]"
+	        }
+	    }
+	    add_treasury = { value = var:itfr_pool multiply = -1 }
+	}
+	debug_log = "ITFR [THIS.GetCountry.GetGoldReserves]"
+}

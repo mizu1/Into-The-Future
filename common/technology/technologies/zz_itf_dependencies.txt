@@ -1,0 +1,364 @@
+﻿itf_production_gantry_cranes = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_container.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_production_concrete_dockyards = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_container.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_production_systems = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_systems.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_production_knowledge = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_knowledge.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_production_satnav = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_satnav.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_trucking = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_trucking.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_combustion_engine = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_armor_group.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_radio = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_armor_group.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_steam_turbine = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_jets.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_compression_ignition = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_jets.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_rubber_mastication = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_jets.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_computer = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_computer.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_transistor = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_transistor.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_fission = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_fission.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_plastics = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_composite.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_integrated_circuit = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_integrated_circuit.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_instrumentation = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_instrumentation.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_dynamite = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_guided.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_cnc = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_cnc.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_mobile_radio = {
+	era = era_8
+	category = military
+	texture = "gfx/itf/itf_mobile_radio.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_microprocessor = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_microprocessor.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_switching = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_switching.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_distributed_computing = {
+	era = era_8
+	category = military
+	texture = "gfx/itf/itf_distributed_computing.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_systems = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_systems.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_industrial_control = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_industrial_control.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_industrial_arm = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_industrial_arm.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_machine_learning = {
+	era = era_8
+	category = military
+	texture = "gfx/itf/itf_machine_learning.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_compute_cluster = {
+	era = era_9
+	category = military
+	texture = "gfx/itf/itf_compute_cluster.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_foundation_model = {
+	era = era_9
+	category = military
+	texture = "gfx/itf/itf_foundation_model.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_embodiment = {
+	era = era_10
+	category = military
+	texture = "gfx/itf/itf_embodiment.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_liability = {
+	era = era_9
+	category = military
+	texture = "gfx/itf/itf_liability.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_electrical_generation = {
+	era = era_6
+	category = society
+	texture = "gfx/itf/itf_mass_market.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_internet = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/itf_internet.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_switching = {
+	era = era_7
+	category = society
+	texture = "gfx/itf/itf_switching.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_distributed_computing = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/itf_distributed_computing.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_expert_system = {
+	era = era_7
+	category = society
+	texture = "gfx/itf/itf_expert_system.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_machine_learning = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/itf_machine_learning.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_deep_learning = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/itf_deep_learning.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_flexible_manufacturing = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/itf_flexible_manufacturing.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_foundation_model = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/itf_foundation_model.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_computer = {
+	era = era_6
+	category = society
+	texture = "gfx/itf/itf_computer.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_cloud = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/itf_cloud.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_agi = {
+	era = era_10
+	category = society
+	texture = "gfx/itf/itf_agi.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_app_ops = {
+	era = era_10
+	category = society
+	texture = "gfx/itf/pm_itf_k4.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_production_app_agent = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_k5.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_production_app_retail = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/pm_itf_s2.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_mobile_internet = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/itf_mobile_internet.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_production_analytical_philosophy = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/pm_itf_b1.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_society_app_lab = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/pm_itf_b1.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_production_liability = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_liability.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_app_factory = {
+	era = era_10
+	category = military
+	texture = "gfx/itf/pm_itf_f3.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}
+itf_military_vision = {
+	era = era_9
+	category = military
+	texture = "gfx/itf/itf_vision.dds"
+	can_research = no
+	ai_weight = { value = 0 }
+}

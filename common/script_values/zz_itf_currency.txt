@@ -1,0 +1,146 @@
+﻿itf_size = {
+	value = gdp
+	divide = 1000000
+	min = 0.25
+}
+itf_power_supply = {
+	value = 0
+	if = { limit = { exists = sg:electricity } add = sg:electricity.state_goods_production }
+}
+itf_power_use = {
+	value = 0
+	if = { limit = { exists = sg:electricity } add = sg:electricity.state_goods_consumption }
+}
+itf_peak = {
+	value = 0
+	if = { limit = { exists = sg:itf_compute } add = sg:itf_compute.state_goods_production }
+}
+itf_load = {
+	value = 0
+	if = { limit = { exists = sg:itf_compute } add = sg:itf_compute.state_goods_consumption }
+}
+itf_robot_use = {
+	value = 0
+	if = { limit = { exists = sg:itf_robots } add = sg:itf_robots.state_goods_consumption }
+}
+itf_gold_flow = {
+	value = 0
+	if = { limit = { exists = sg:gold } add = sg:gold.state_goods_production }
+}
+itf_cluster_capacity = {
+	value = 48
+	if = {
+		limit = { is_production_method_active = { building_type = building_itf_datacenter production_method = pm_itf_k2 } }
+		add = 34
+	}
+	else_if = {
+		limit = { is_production_method_active = { building_type = building_itf_datacenter production_method = pm_itf_k3 } }
+		add = 84
+	}
+	else_if = {
+		limit = { is_production_method_active = { building_type = building_itf_datacenter production_method = pm_itf_k4 } }
+		add = 154
+	}
+	else_if = {
+		limit = { is_production_method_active = { building_type = building_itf_datacenter production_method = pm_itf_k5 } }
+		add = 252
+	}
+}
+itf_cluster_power = {
+	value = 20
+	if = {
+		limit = { is_production_method_active = { building_type = building_itf_datacenter production_method = pm_itf_k2 } }
+		add = 7
+	}
+	else_if = {
+		limit = { is_production_method_active = { building_type = building_itf_datacenter production_method = pm_itf_k3 } }
+		add = 16
+	}
+	else_if = {
+		limit = { is_production_method_active = { building_type = building_itf_datacenter production_method = pm_itf_k4 } }
+		add = 32
+	}
+	else_if = {
+		limit = { is_production_method_active = { building_type = building_itf_datacenter production_method = pm_itf_k5 } }
+		add = 50
+	}
+}
+itf_other_power = {
+	value = itf_power_use
+	subtract = { value = itf_peak multiply = itf_cluster_power divide = itf_cluster_capacity }
+	min = 0
+}
+itf_deliverable = {
+	value = itf_power_supply
+	subtract = itf_other_power
+	min = 0
+	multiply = itf_cluster_capacity
+	divide = itf_cluster_power
+	max = itf_peak
+	max = { value = itf_peak multiply = 0.2 add = itf_load }
+}
+itf_firm_power = {
+	value = itf_power_supply
+	multiply = { value = itf_power_supply divide = { value = itf_power_use min = 1 } max = 1 }
+	max = { value = itf_power_supply multiply = 0.2 add = itf_power_use }
+}
+itf_gold_ratio = {
+	value = 0
+	every_scope_state = {
+	    limit = { exists = sg:gold sg:gold = { state_goods_production > 0 } }
+	    add = itf_gold_flow
+	}
+	divide = itf_size
+	divide = 5
+}
+itf_grid_ratio = {
+	value = 0
+	every_scope_state = {
+	    limit = { exists = sg:electricity sg:electricity = { state_goods_production > 0 } }
+	    add = itf_firm_power
+	}
+	divide = itf_size
+	divide = 100
+}
+itf_usable_ratio = {
+	value = 0
+	every_scope_state = {
+	    limit = { exists = sg:itf_compute sg:itf_compute = { state_goods_production > 0 } }
+	    add = itf_deliverable
+	}
+	divide = itf_size
+	divide = 50
+}
+itf_robots_ratio = {
+	value = 0
+	every_scope_state = {
+	    limit = { exists = sg:itf_robots sg:itf_robots = { state_goods_consumption > 0 } }
+	    add = itf_robot_use
+	}
+	divide = itf_size
+	divide = 4
+}
+itf_ratio_metal = {
+	value = 0.85
+	add = { value = scaled_gold_reserves min = 0 max = 1 multiply = 0.40 }
+	add = { value = itf_gold_ratio max = 1 multiply = 0.35 }
+	subtract = { value = scaled_debt multiply = 0.50 }
+}
+itf_ratio_fiat = {
+	value = 0.96
+	add = { value = net_fixed_income multiply = 208 divide = { value = gdp min = 250000 } min = -0.35 max = 0.35 }
+	subtract = { value = scaled_debt multiply = 0.72 }
+}
+itf_ratio_power = {
+	value = itf_grid_ratio
+}
+itf_ratio_compute = {
+	value = itf_usable_ratio
+}
+itf_ratio_output = {
+	value = itfd_capacity
+}
+itf_last_coverage = {
+	value = 0
+	if = { limit = { has_variable = itf_coverage } add = var:itf_coverage }
+}

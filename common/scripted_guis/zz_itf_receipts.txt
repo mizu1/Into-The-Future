@@ -1,0 +1,22 @@
+﻿itfr_start = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services in_default = no itfr_link = yes gold_reserves > 0 NOT = { has_variable = itfr_active } }
+	effect = { itfr_enable = yes }
+}
+itfr_stop = {
+	scope = country
+	is_valid = { is_player = yes has_variable = itfr_active }
+	effect = { itfr_disable = yes }
+}
+itfr_linked = {
+	scope = country
+	is_valid = { itfr_link = yes }
+}
+itfr_running = {
+	scope = country
+	is_valid = { has_variable = itfr_active }
+}
+itfr_fault = {
+	scope = country
+	is_valid = { has_variable = itfr_error }
+}

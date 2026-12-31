@@ -1,0 +1,8 @@
+﻿itf_board_cpi = {
+	value = 1
+	add = { value = market.mg:grain.market_goods_pricier multiply = 0.4 }
+	add = { value = market.mg:fish.market_goods_pricier multiply = 0.15 }
+	add = { value = market.mg:clothes.market_goods_pricier multiply = 0.2 }
+	add = { value = market.mg:wood.market_goods_pricier multiply = 0.15 }
+	add = { value = market.mg:furniture.market_goods_pricier multiply = 0.1 }
+}

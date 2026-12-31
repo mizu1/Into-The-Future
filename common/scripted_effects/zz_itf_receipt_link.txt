@@ -1,0 +1,7 @@
+﻿itfr_settle = {
+	if = { limit = { has_variable = itfr_pool var:itfr_pool > 0 } add_treasury = var:itfr_pool }
+	set_variable = { name = itfr_paid value = 0 }
+}
+itfr_reserve = {
+	set_variable = { name = itfr_pool value = 0 }
+}

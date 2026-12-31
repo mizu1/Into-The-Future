@@ -1,0 +1,6 @@
+﻿itf_currency_report = {
+    is_shown = { is_player = yes }
+    possible = { always = yes }
+    when_taken = { trigger_event = { id = itf_currency.1 } }
+    ai_chance = { value = 0 }
+}

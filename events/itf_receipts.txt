@@ -1,0 +1,12 @@
+﻿namespace = itf_receipts
+itf_receipts.1 = {
+    type = country_event
+    hidden = yes
+    immediate = {
+        if = { limit = { has_variable = itfr_scheduled } remove_variable = itfr_scheduled }
+        if = { limit = { has_variable = itfr_active }
+            if = { limit = { is_player = yes has_law = law_type:law_itf_services in_default = no itfr_link = yes } itfr_round = yes }
+            else = { itfr_disable = yes }
+        }
+    }
+}

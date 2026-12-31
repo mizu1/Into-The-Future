@@ -1,0 +1,56 @@
+﻿pmg_itf_board_dispatch = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itf_board_closed pm_itf_board_manual pm_itf_board_mech pm_itf_board_digital pm_itf_board_sort pm_itf_board_robot pm_itf_board_auto }
+}
+pmg_itf_board_orders = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itf_board_idle pm_itf_board_luxury_furniture_small pm_itf_board_luxury_furniture_medium pm_itf_board_luxury_furniture_bulk pm_itf_board_luxury_clothes_small pm_itf_board_luxury_clothes_medium pm_itf_board_luxury_clothes_bulk pm_itf_board_porcelain_small pm_itf_board_porcelain_medium pm_itf_board_porcelain_bulk pm_itf_board_furniture_small pm_itf_board_furniture_medium pm_itf_board_furniture_bulk pm_itf_board_tools_small pm_itf_board_tools_medium pm_itf_board_tools_bulk pm_itf_board_steel_small pm_itf_board_steel_medium pm_itf_board_steel_bulk pm_itf_board_clothes_small pm_itf_board_grain_small }
+}
+pmg_itfd_grain = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itfd_idle_grain pm_itfd_grain_5 pm_itfd_grain_4 pm_itfd_grain_3 pm_itfd_grain_2 pm_itfd_grain_1 pm_itfd_grain_0 }
+}
+pmg_itfd_clothes = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itfd_idle_clothes pm_itfd_clothes_5 pm_itfd_clothes_4 pm_itfd_clothes_3 pm_itfd_clothes_2 pm_itfd_clothes_1 pm_itfd_clothes_0 }
+}
+pmg_itfd_other = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itfd_idle_other pm_itfd_groceries_5 pm_itfd_groceries_4 pm_itfd_groceries_3 pm_itfd_groceries_2 pm_itfd_groceries_1 pm_itfd_groceries_0 pm_itfd_furniture_5 pm_itfd_furniture_4 pm_itfd_furniture_3 pm_itfd_furniture_2 pm_itfd_furniture_1 pm_itfd_furniture_0 pm_itfd_fish_5 pm_itfd_fish_4 pm_itfd_fish_3 pm_itfd_fish_2 pm_itfd_fish_1 pm_itfd_fish_0 }
+}
+pmg_itfd_steel = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itfd_idle_steel pm_itfd_use_steel pm_itfd_draw_steel }
+}
+pmg_itfd_tools = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itfd_idle_tools pm_itfd_use_tools pm_itfd_draw_tools }
+}
+pmg_itfd_line = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itfd_line_0 pm_itfd_line_p15 pm_itfd_line_p35 pm_itfd_line_p55 pm_itfd_line_p75 pm_itfd_line_m5 }
+}
+pmg_itfd_order_wear = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itfd_stop_wear pm_itfd_run_wear }
+}
+pmg_itfd_order_basic = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itfd_stop_basic pm_itfd_run_basic }
+}
+pmg_itfd_order_life = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itfd_stop_life pm_itfd_run_life }
+}
+pmg_itfd_order_services = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itfd_stop_services pm_itfd_run_services }
+}
+pmg_itfd_order_comfort = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itfd_stop_comfort pm_itfd_run_comfort }
+}
+pmg_itfd_order_reserve = {
+	texture = "gfx/itf/building_itf_material_board.dds"
+	production_methods = { pm_itfd_stop_reserve pm_itfd_run_reserve }
+}

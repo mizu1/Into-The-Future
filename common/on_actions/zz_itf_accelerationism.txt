@@ -1,0 +1,36 @@
+﻿on_acquired_technology = {
+	on_actions = { itf_accelerationism_acquired }
+}
+itf_accelerationism_acquired = {
+	trigger = {
+		has_technology_researched = itf_accelerationism
+		NOT = { has_variable = itf_accel_roll_done }
+	}
+	effect = {
+		itf_accelerationism_initial = yes
+	}
+}
+on_monthly_pulse_country = {
+	on_actions = { itf_accelerationism_monthly }
+}
+itf_accelerationism_monthly = {
+	trigger = {
+		has_technology_researched = itf_accelerationism
+	}
+	effect = {
+		itf_accelerationism_month = yes
+	}
+}
+on_new_interest_group_leader = {
+	on_actions = { itf_accelerationism_new_leader }
+}
+itf_accelerationism_new_leader = {
+	trigger = {
+		is_interest_group_leader = yes
+		NOT = { has_ideology = ideology:ideology_accelerationist }
+		owner = { has_technology_researched = itf_accelerationism }
+	}
+	effect = {
+		itf_roll_accelerationist_leader = yes
+	}
+}

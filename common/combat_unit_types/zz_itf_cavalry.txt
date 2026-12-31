@@ -1,0 +1,49 @@
+﻿combat_unit_type_itf_uav = {
+	group = combat_unit_group_cavalry
+	max_manpower = 1000
+	supply_capacity = 95
+	unlocking_technologies = { itf_drone }
+	can_build = { has_technology_researched = itf_microprocessor }
+	upkeep_modifier = {
+		goods_input_itf_uav_add = 4
+		goods_input_itf_computers_add = 1
+		goods_input_radios_add = 2
+		goods_input_ammunition_add = 2
+		goods_input_oil_add = 1
+		goods_input_itf_software_add = 1
+	}
+	battle_modifier = {
+		unit_offense_add = 64
+		unit_defense_add = 42
+		unit_morale_loss_add = 6
+		unit_occupation_mult = 0.36
+		unit_naval_invasion_efficiency_mult = -0.25
+	}
+	combat_unit_image = { texture = "gfx/itf/combat_unit_type_itf_uav.dds" }
+}
+combat_unit_type_itf_remote = {
+	group = combat_unit_group_cavalry
+	max_manpower = 1000
+	supply_capacity = 115
+	unlocking_technologies = { itf_remote_armor }
+	can_build = { has_technology_researched = itf_industrial_arm }
+	upkeep_modifier = {
+		goods_input_itf_robots_add = 5
+		goods_input_itf_computers_add = 2
+		goods_input_radios_add = 2
+		goods_input_ammunition_add = 3
+		goods_input_oil_add = 2
+		goods_input_itf_software_add = 1
+	}
+	battle_modifier = {
+		unit_offense_add = 73
+		unit_defense_add = 65
+		unit_morale_loss_add = 4
+		unit_occupation_mult = 0.23
+		unit_naval_invasion_efficiency_mult = -0.25
+	}
+	combat_unit_image = { texture = "gfx/itf/combat_unit_type_itf_remote.dds" }
+}
+INJECT:combat_unit_type_light_tanks = {
+	upgrades = { combat_unit_type_itf_uav combat_unit_type_itf_remote }
+}

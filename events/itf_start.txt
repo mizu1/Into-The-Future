@@ -1,0 +1,7 @@
+﻿namespace = itf_start
+
+itf_start.1 = {
+    type = country_event
+    hidden = yes
+    immediate = { itf_apply_technology_rule = yes }
+}

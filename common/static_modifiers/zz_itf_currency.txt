@@ -1,0 +1,100 @@
+﻿itf_cover_metal_0 = {
+	icon = "gfx/itf/law_itf_anchor_metal.dds"
+	country_minting_mult = -0.07
+	country_loan_interest_rate_mult = 0.04
+}
+itf_cover_metal_1 = {
+	icon = "gfx/itf/law_itf_anchor_metal.dds"
+	country_minting_mult = -0.03
+	country_loan_interest_rate_mult = 0
+}
+itf_cover_metal_2 = {
+	icon = "gfx/itf/law_itf_anchor_metal.dds"
+	country_minting_mult = 0
+	country_loan_interest_rate_mult = 0
+}
+itf_cover_metal_3 = {
+	icon = "gfx/itf/law_itf_anchor_metal.dds"
+	country_minting_mult = 0.05
+	country_loan_interest_rate_mult = -0.06
+}
+itf_cover_fiat_0 = {
+	icon = "gfx/itf/law_itf_anchor_fiat.dds"
+	country_minting_mult = -0.08
+	country_loan_interest_rate_mult = 0.12
+}
+itf_cover_fiat_1 = {
+	icon = "gfx/itf/law_itf_anchor_fiat.dds"
+	country_minting_mult = 0
+	country_loan_interest_rate_mult = 0.06
+}
+itf_cover_fiat_2 = {
+	icon = "gfx/itf/law_itf_anchor_fiat.dds"
+	country_minting_mult = 0.06
+	country_loan_interest_rate_mult = 0
+}
+itf_cover_fiat_3 = {
+	icon = "gfx/itf/law_itf_anchor_fiat.dds"
+	country_minting_mult = 0.09
+	country_loan_interest_rate_mult = -0.04
+}
+itf_cover_power_0 = {
+	icon = "gfx/itf/law_itf_anchor_power.dds"
+	country_minting_mult = -0.1
+	country_loan_interest_rate_mult = 0.09
+}
+itf_cover_power_1 = {
+	icon = "gfx/itf/law_itf_anchor_power.dds"
+	country_minting_mult = -0.03
+	country_loan_interest_rate_mult = 0.04
+}
+itf_cover_power_2 = {
+	icon = "gfx/itf/law_itf_anchor_power.dds"
+	country_minting_mult = 0.06
+	country_loan_interest_rate_mult = -0.03
+}
+itf_cover_power_3 = {
+	icon = "gfx/itf/law_itf_anchor_power.dds"
+	country_minting_mult = 0.1
+	country_loan_interest_rate_mult = -0.05
+}
+itf_cover_compute_0 = {
+	icon = "gfx/itf/law_itf_anchor_compute.dds"
+	country_minting_mult = -0.14
+	country_loan_interest_rate_mult = 0.14
+}
+itf_cover_compute_1 = {
+	icon = "gfx/itf/law_itf_anchor_compute.dds"
+	country_minting_mult = -0.05
+	country_loan_interest_rate_mult = 0.06
+}
+itf_cover_compute_2 = {
+	icon = "gfx/itf/law_itf_anchor_compute.dds"
+	country_minting_mult = 0.08
+	country_loan_interest_rate_mult = -0.02
+}
+itf_cover_compute_3 = {
+	icon = "gfx/itf/law_itf_anchor_compute.dds"
+	country_minting_mult = 0.14
+	country_loan_interest_rate_mult = -0.04
+}
+itf_cover_output_0 = {
+	icon = "gfx/itf/law_itf_anchor_output.dds"
+	country_minting_mult = -0.16
+	country_loan_interest_rate_mult = 0.16
+}
+itf_cover_output_1 = {
+	icon = "gfx/itf/law_itf_anchor_output.dds"
+	country_minting_mult = -0.06
+	country_loan_interest_rate_mult = 0.07
+}
+itf_cover_output_2 = {
+	icon = "gfx/itf/law_itf_anchor_output.dds"
+	country_minting_mult = 0.09
+	country_loan_interest_rate_mult = -0.04
+}
+itf_cover_output_3 = {
+	icon = "gfx/itf/law_itf_anchor_output.dds"
+	country_minting_mult = 0.16
+	country_loan_interest_rate_mult = -0.07
+}

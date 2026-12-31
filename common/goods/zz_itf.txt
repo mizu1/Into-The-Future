@@ -1,0 +1,56 @@
+﻿itf_chips = {
+	texture = "gfx/itf/itf_chips.dds"
+	cost = 50
+	category = industrial
+	traded_quantity = 4
+	prestige_factor = 3
+}
+itf_computers = {
+	texture = "gfx/itf/itf_computers.dds"
+	cost = 80
+	category = industrial
+	traded_quantity = 4
+	prestige_factor = 3
+}
+itf_robots = {
+	texture = "gfx/itf/itf_robots.dds"
+	cost = 80
+	category = industrial
+	traded_quantity = 4
+	prestige_factor = 3
+}
+itf_compute = {
+	texture = "gfx/itf/itf_compute.dds"
+	cost = 40
+	category = industrial
+	local = yes
+	prestige_factor = 3
+}
+itf_ai_services = {
+	texture = "gfx/itf/itf_ai_services.dds"
+	cost = 60
+	category = industrial
+	traded_quantity = 4
+	prestige_factor = 3
+}
+itf_nuclear_fuel = {
+	texture = "gfx/itf/itf_nuclear_fuel.dds"
+	cost = 100
+	category = industrial
+	traded_quantity = 4
+	prestige_factor = 3
+}
+itf_software = {
+	texture = "gfx/itf/itf_software.dds"
+	cost = 40
+	category = industrial
+	traded_quantity = 4
+	prestige_factor = 3
+}
+itf_uav = {
+	texture = "gfx/itf/itf_uav.dds"
+	cost = 80
+	category = industrial
+	traded_quantity = 4
+	prestige_factor = 3
+}

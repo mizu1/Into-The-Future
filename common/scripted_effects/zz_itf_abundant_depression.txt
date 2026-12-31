@@ -1,0 +1,87 @@
+﻿itf_abundant_depression_onset_check = {
+	if = {
+		limit = { NOT = { has_variable = itf_abundant_depression_count } }
+		set_variable = { name = itf_abundant_depression_count value = 0 }
+	}
+	if = {
+		limit = { NOT = { has_variable = itf_abundant_depression_prev_lower_sol } }
+		set_variable = { name = itf_abundant_depression_prev_lower_sol value = itf_abundant_depression_lower_strata_sol }
+	}
+	if = {
+		limit = { NOT = { has_variable = itf_abundant_depression_baseline_clock } }
+		set_variable = { name = itf_abundant_depression_baseline_clock value = 0 }
+	}
+	if = {
+		limit = { itf_abundant_depression_initial_conditions = yes }
+		change_variable = { name = itf_abundant_depression_count add = 3 }
+	}
+	else = {
+		set_variable = { name = itf_abundant_depression_count value = 0 }
+	}
+	if = {
+		limit = { var:itf_abundant_depression_count >= 6 }
+		set_variable = itf_abundant_depression_seen
+		set_variable = itf_abundant_depression_active
+		set_variable = { name = itf_abundant_depression_recovery_unemployment value = 0 }
+		set_variable = { name = itf_abundant_depression_recovery_sol value = 0 }
+		set_variable = { name = itf_abundant_depression_recovery_construction value = 0 }
+		set_variable = { name = itf_abundant_depression_count value = 0 }
+		trigger_event = { id = itf_abundant_depression.1 days = 1 }
+	}
+	else = {
+		change_variable = { name = itf_abundant_depression_baseline_clock add = 3 }
+		if = {
+			limit = { var:itf_abundant_depression_baseline_clock >= 12 }
+			set_variable = { name = itf_abundant_depression_prev_lower_sol value = itf_abundant_depression_lower_strata_sol }
+			set_variable = { name = itf_abundant_depression_baseline_clock value = 0 }
+		}
+	}
+}
+
+itf_abundant_depression_recovery_check = {
+	if = {
+		limit = { itf_abundant_depression_unemployment_rate < 0.15 }
+		change_variable = { name = itf_abundant_depression_recovery_unemployment add = 3 }
+	}
+	else = {
+		set_variable = { name = itf_abundant_depression_recovery_unemployment value = 0 }
+	}
+	if = {
+		limit = { itf_abundant_depression_lower_strata_sol > 20 }
+		change_variable = { name = itf_abundant_depression_recovery_sol add = 3 }
+	}
+	else = {
+		set_variable = { name = itf_abundant_depression_recovery_sol value = 0 }
+	}
+	if = {
+		limit = { itf_abundant_depression_construction_per_million < 30 }
+		change_variable = { name = itf_abundant_depression_recovery_construction add = 3 }
+	}
+	else = {
+		set_variable = { name = itf_abundant_depression_recovery_construction value = 0 }
+	}
+	if = {
+		limit = {
+			OR = {
+				var:itf_abundant_depression_recovery_unemployment >= 12
+				var:itf_abundant_depression_recovery_sol >= 12
+				var:itf_abundant_depression_recovery_construction >= 12
+			}
+		}
+		itf_abundant_depression_end = yes
+	}
+}
+
+itf_abundant_depression_end = {
+	if = {
+		limit = { var:itf_abundant_depression_recovery_construction >= 12 }
+		set_variable = itf_abundant_depression_ordinary_crisis
+	}
+	remove_variable = itf_abundant_depression_active
+	remove_variable = itf_abundant_depression_count
+	remove_variable = itf_abundant_depression_baseline_clock
+	remove_variable = itf_abundant_depression_prev_lower_sol
+	remove_variable = itf_abundant_depression_recovery_unemployment
+	remove_variable = itf_abundant_depression_recovery_sol
+	remove_variable = itf_abundant_depression_recovery_construction
+}

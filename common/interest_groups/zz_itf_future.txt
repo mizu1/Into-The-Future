@@ -1,0 +1,40 @@
+﻿ig_itf_displaced = {
+	color = hsv{ 0.51 0.68 0.64 }
+	texture = "gfx/itf/itf_post_work.dds"
+	layer = "revolution_dynamic_trade_unions"
+	index = 8
+	ideologies = { ideology_egalitarian ideology_populist ideology_itf_universal_security ideology_anti_slavery }
+	character_ideologies = { ideology_moderate ideology_reformer ideology_radical ideology_utopian }
+	enable = { has_technology_researched = itf_computer }
+	traits = { ig_trait_solidarity ig_trait_industrial_organizers ig_trait_work_to_rule }
+	on_enable = {
+	    ig:ig_itf_displaced ?= {
+	        set_ig_trait = ig_trait:ig_trait_solidarity
+	        set_ig_trait = ig_trait:ig_trait_industrial_organizers
+	        set_ig_trait = ig_trait:ig_trait_work_to_rule
+	    }
+	}
+	on_disable = {}
+	on_character_ig_membership = {}
+	pop_potential = { is_employed = no }
+	pop_weight = {
+	    value = 0
+	    add = { desc = "itf_displaced_attraction" value = 180 }
+	    if = { limit = { strata = lower } multiply = 1.5 }
+	    if = { limit = { owner = { has_technology_researched = itf_post_work } } multiply = 1.25 }
+	}
+	monarch_weight = { value = 0 }
+	agitator_weight = { value = 1 }
+	commander_weight = { value = 0.1 }
+	magnate_weight = { value = 0 }
+	executive_weight = { value = 0 }
+	noble_chance = { value = 0 }
+	female_commander_chance = { value = 0.1 }
+	female_executive_chance = { value = 0.5 }
+	female_monarch_chance = { value = 0.5 }
+	female_politician_chance = { value = 0.5 }
+	female_agitator_chance = { value = 0.5 }
+	commander_leader_weight = { value = 0.1 }
+	magnate_leader_weight = { value = 0 }
+	executive_leader_weight = { value = 0 }
+}

@@ -1,0 +1,75 @@
+﻿namespace = itf_abundant_depression
+
+itf_abundant_depression.1 = {
+	type = country_event
+	placement = ROOT
+	title = itf_abundant_depression.1.t
+	desc = itf_abundant_depression.1.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_8.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_variable = itf_abundant_depression_active
+	}
+
+	option = {
+		name = itf_abundant_depression.1.a
+		trigger = {
+			has_technology_researched = itf_post_work
+			has_technology_researched = itf_social_dividend
+			OR = {
+				NOT = { has_law_or_variant = law_type:law_itf_income_support }
+				NOT = { has_law_or_variant = law_type:law_itf_dividend }
+			}
+		}
+		custom_tooltip = itf_abundant_depression.1.a_tt
+		hidden_effect = {
+			set_variable = itf_abundant_depression_income_movement_unlocked
+			if = {
+				limit = {
+					NOT = {
+						any_political_movement = {
+							is_political_movement_type = movement_itf_basic_income
+						}
+					}
+				}
+				create_political_movement = { type = movement_itf_basic_income }
+			}
+		}
+		ai_chance = { base = 30 }
+	}
+	option = {
+		name = itf_abundant_depression.1.b
+		default_option = yes
+		custom_tooltip = itf_abundant_depression.1.b_tt
+		ai_chance = { base = 40 }
+	}
+	option = {
+		name = itf_abundant_depression.1.c
+		trigger = {
+			has_technology_researched = itf_welfare_state
+			has_technology_researched = itf_rights
+			has_technology_researched = itf_social_dividend
+			OR = {
+				NOT = { has_law_or_variant = law_type:law_itf_services }
+				NOT = { has_law_or_variant = law_type:law_itf_dividend }
+			}
+		}
+		custom_tooltip = itf_abundant_depression.1.c_tt
+		hidden_effect = {
+			set_variable = itf_abundant_depression_services_movement_unlocked
+			if = {
+				limit = {
+					NOT = {
+						any_political_movement = {
+							is_political_movement_type = movement_itf_basic_services
+						}
+					}
+				}
+				create_political_movement = { type = movement_itf_basic_services }
+			}
+		}
+		ai_chance = { base = 30 }
+	}
+}

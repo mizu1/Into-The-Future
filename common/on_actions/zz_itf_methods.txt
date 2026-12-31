@@ -1,0 +1,14 @@
+﻿on_acquired_technology = { on_actions = { itf_grant_methods } }
+itf_grant_methods = {
+    trigger = { NOT = { has_variable = itf_in_method_check } }
+    effect = { itf_reconcile_methods = yes }
+}
+on_game_started = { on_actions = { itf_initial_methods } }
+itf_initial_methods = {
+    effect = { every_country = { itf_reconcile_methods = yes } }
+}
+on_monthly_pulse_country = { on_actions = { itf_existing_methods } }
+itf_existing_methods = {
+    trigger = { NOT = { has_variable = itf_methods_v150 } }
+    effect = { itf_reconcile_methods = yes }
+}

@@ -1,0 +1,44 @@
+﻿bg_itf_software = {
+	parent_group = bg_light_industry
+	infrastructure_usage_per_level = 2
+}
+bg_itf_rubber = {
+	parent_group = bg_heavy_industry
+	infrastructure_usage_per_level = 3
+}
+bg_itf_chips = {
+	parent_group = bg_heavy_industry
+	infrastructure_usage_per_level = 4
+}
+bg_itf_computers = {
+	parent_group = bg_heavy_industry
+	infrastructure_usage_per_level = 3
+}
+bg_itf_robotics = {
+	parent_group = bg_heavy_industry
+	infrastructure_usage_per_level = 4
+}
+bg_itf_datacenter = {
+	parent_group = bg_heavy_industry
+	infrastructure_usage_per_level = 5
+}
+bg_itf_models = {
+	parent_group = bg_light_industry
+	infrastructure_usage_per_level = 2
+}
+bg_itf_fuel = {
+	parent_group = bg_heavy_industry
+	infrastructure_usage_per_level = 4
+}
+bg_itf_business = {
+	parent_group = bg_light_industry
+	infrastructure_usage_per_level = 1
+}
+bg_itf_freight = {
+	parent_group = bg_light_industry
+	infrastructure_usage_per_level = 2
+}
+bg_itf_uav = {
+	parent_group = bg_heavy_industry
+	infrastructure_usage_per_level = 3
+}

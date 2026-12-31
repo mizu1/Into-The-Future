@@ -1,0 +1,20 @@
+﻿itf_liability_de_resp_justification = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	country_law_enactment_success_add = 0.05
+}
+itf_liability_penalize_button = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	country_law_enactment_success_add = -0.05
+}
+itf_liability_system_critique = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	country_law_enactment_success_add = 0.05
+}
+itf_liability_debate_boost = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	country_law_enactment_success_add = 0.05
+}
+itf_liability_debate_slow = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	country_law_enactment_success_add = -0.05
+}

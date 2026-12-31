@@ -1,0 +1,149 @@
+﻿movement_itf_basic_income = {
+	category = movement_category_ideological
+	ideology = ideology_itf_basic_income_movement
+	character_ideologies = {
+		ideology_reformer
+		ideology_radical
+		ideology_state_socialist
+		ideology_utopian
+	}
+
+	creation_trigger = {
+		has_variable = itf_abundant_depression_income_movement_unlocked
+		has_technology_researched = itf_post_work
+		has_technology_researched = itf_social_dividend
+		OR = {
+			NOT = { has_law_or_variant = law_type:law_itf_income_support }
+			NOT = { has_law_or_variant = law_type:law_itf_dividend }
+		}
+	}
+	disband_trigger = {
+		has_law_or_variant = law_type:law_itf_income_support
+		has_law_or_variant = law_type:law_itf_dividend
+	}
+	creation_weight = { value = 100 }
+	on_created = { add_movement_enthusiasm_modifier = yes }
+
+	character_support_trigger = {
+		OR = {
+			has_ideology = ideology:ideology_reformer
+			has_ideology = ideology:ideology_radical
+			has_ideology = ideology:ideology_state_socialist
+			has_ideology = ideology:ideology_utopian
+			is_interest_group_type = ig_trade_unions
+			is_interest_group_type = ig_intelligentsia
+		}
+	}
+	character_support_weight = { value = 200 }
+
+	pop_support_trigger = {
+		NOT = { is_pop_type = slaves }
+	}
+	pop_support_factors = {
+		movement_support_unemployed
+		movement_support_poverty
+		movement_support_below_expected_sol
+		movement_support_high_urbanization
+		movement_support_laborers
+		movement_support_machinists
+		movement_support_clerks
+		movement_support_engineers
+		movement_support_academics
+	}
+	pop_support_weight = {
+		value = 10
+		if = {
+			limit = { strata = lower }
+			multiply = 3
+		}
+		if = {
+			limit = { standard_of_living < 15 }
+			multiply = 2
+		}
+		if = {
+			limit = {
+				OR = {
+					is_pop_type = laborers
+					is_pop_type = machinists
+				}
+			}
+			multiply = 2
+		}
+	}
+}
+
+movement_itf_basic_services = {
+	category = movement_category_ideological
+	ideology = ideology_itf_basic_services_movement
+	character_ideologies = {
+		ideology_reformer
+		ideology_radical
+		ideology_state_socialist
+		ideology_utopian
+	}
+
+	creation_trigger = {
+		has_variable = itf_abundant_depression_services_movement_unlocked
+		has_technology_researched = itf_welfare_state
+		has_technology_researched = itf_rights
+		has_technology_researched = itf_social_dividend
+		OR = {
+			NOT = { has_law_or_variant = law_type:law_itf_services }
+			NOT = { has_law_or_variant = law_type:law_itf_dividend }
+		}
+	}
+	disband_trigger = {
+		has_law_or_variant = law_type:law_itf_services
+		has_law_or_variant = law_type:law_itf_dividend
+	}
+	creation_weight = { value = 100 }
+	on_created = { add_movement_enthusiasm_modifier = yes }
+
+	character_support_trigger = {
+		OR = {
+			has_ideology = ideology:ideology_reformer
+			has_ideology = ideology:ideology_radical
+			has_ideology = ideology:ideology_state_socialist
+			has_ideology = ideology:ideology_utopian
+			is_interest_group_type = ig_trade_unions
+			is_interest_group_type = ig_intelligentsia
+		}
+	}
+	character_support_weight = { value = 200 }
+
+	pop_support_trigger = {
+		NOT = { is_pop_type = slaves }
+	}
+	pop_support_factors = {
+		movement_support_unemployed
+		movement_support_poverty
+		movement_support_below_expected_sol
+		movement_support_high_urbanization
+		movement_support_laborers
+		movement_support_machinists
+		movement_support_clerks
+		movement_support_engineers
+		movement_support_academics
+	}
+	pop_support_weight = {
+		value = 10
+		if = {
+			limit = { strata = lower }
+			multiply = 3
+		}
+		if = {
+			limit = { standard_of_living < 15 }
+			multiply = 2
+		}
+		if = {
+			limit = {
+				OR = {
+					is_pop_type = clerks
+					is_pop_type = engineers
+					is_pop_type = academics
+				}
+			}
+			multiply = 2
+		}
+	}
+}

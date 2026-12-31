@@ -1,0 +1,17 @@
+﻿itf_abundant_depression_initial_conditions = {
+	has_technology_researched = itf_agi
+	itf_abundant_depression_unemployment_rate > 0.30
+	itf_abundant_depression_construction_per_million > 30
+	OR = {
+		AND = {
+			any_scope_pop = { strata = lower }
+			itf_abundant_depression_lower_strata_sol < 15
+		}
+		AND = {
+			any_scope_pop = { strata = lower }
+			has_variable = itf_abundant_depression_prev_lower_sol
+			var:itf_abundant_depression_prev_lower_sol > 0
+			itf_abundant_depression_lower_strata_sol <= itf_abundant_depression_lower_sol_drop_floor
+		}
+	}
+}

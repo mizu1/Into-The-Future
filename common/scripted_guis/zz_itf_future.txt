@@ -1,0 +1,67 @@
+﻿itf_portrait_machine = {
+	scope = character
+	is_valid = {
+		OR = {
+		        has_variable = itf_machine_ruler
+		        AND = {
+		            is_ruler_of_own_country = yes
+		            exists = owner
+		            owner = {
+		                has_law = law_type:law_itf_synthetic
+		                has_law = law_type:law_itf_person
+		            }
+		        }
+		    }
+	}
+}
+itf_portrait_1 = {
+	scope = character
+	is_valid = {
+		OR = {
+		        has_variable = itf_machine_ruler
+		        AND = {
+		            is_ruler_of_own_country = yes
+		            exists = owner
+		            owner = {
+		                has_law = law_type:law_itf_synthetic
+		                has_law = law_type:law_itf_person
+		            }
+		        }
+		    }
+		NOR = { has_variable = itf_portrait_2 has_variable = itf_portrait_3 }
+	}
+}
+itf_portrait_2 = {
+	scope = character
+	is_valid = {
+		OR = {
+		        has_variable = itf_machine_ruler
+		        AND = {
+		            is_ruler_of_own_country = yes
+		            exists = owner
+		            owner = {
+		                has_law = law_type:law_itf_synthetic
+		                has_law = law_type:law_itf_person
+		            }
+		        }
+		    }
+		has_variable = itf_portrait_2
+	}
+}
+itf_portrait_3 = {
+	scope = character
+	is_valid = {
+		OR = {
+		        has_variable = itf_machine_ruler
+		        AND = {
+		            is_ruler_of_own_country = yes
+		            exists = owner
+		            owner = {
+		                has_law = law_type:law_itf_synthetic
+		                has_law = law_type:law_itf_person
+		            }
+		        }
+		    }
+		has_variable = itf_portrait_3
+	}
+}

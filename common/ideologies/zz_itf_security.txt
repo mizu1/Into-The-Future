@@ -1,0 +1,150 @@
+﻿INJECT:ideology_authoritarian = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_approve
+	}
+}
+INJECT:ideology_fascist = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_approve
+	}
+}
+INJECT:ideology_integralist = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_approve
+	}
+}
+INJECT:ideology_despotic_utopian = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_approve
+	}
+}
+INJECT:ideology_managerial = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_approve
+	}
+}
+INJECT:ideology_technocratic = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_approve
+	}
+}
+INJECT:ideology_military_absolutist = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_approve
+	}
+}
+INJECT:ideology_tokugawa_loyalist_movement = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_approve
+	}
+}
+INJECT:ideology_tokugawa_loyalist_movement_2 = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_approve
+	}
+}
+INJECT:ideology_militarist = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = approve
+	}
+}
+INJECT:ideology_militant = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = approve
+	}
+}
+INJECT:ideology_meritocratic = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = approve
+	}
+}
+INJECT:ideology_positivist = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = approve
+	}
+}
+INJECT:ideology_loyalist = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = approve
+	}
+}
+INJECT:ideology_corporatist = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = approve
+	}
+}
+INJECT:ideology_patriotic = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = disapprove
+	}
+}
+INJECT:ideology_communist = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = disapprove
+	}
+}
+INJECT:ideology_vanguardist = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = disapprove
+	}
+}
+INJECT:ideology_anti_communist_movement = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = disapprove
+	}
+}
+INJECT:ideology_liberal_modern = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}
+INJECT:ideology_liberal_leader = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}
+INJECT:ideology_liberal_movement = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}
+INJECT:ideology_liberal_republican_movement = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}
+INJECT:ideology_national_liberal_movement = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}
+INJECT:ideology_radical = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}
+INJECT:ideology_radical_movement = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}
+INJECT:ideology_humanitarian = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}
+INJECT:ideology_ilustrado = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}
+INJECT:ideology_universalist = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}
+INJECT:ideology_universalist_modern = {
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}

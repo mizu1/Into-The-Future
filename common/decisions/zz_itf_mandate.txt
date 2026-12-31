@@ -1,0 +1,20 @@
+﻿itf_nominate = {
+	is_shown = { is_player = yes has_law = law_type:law_itf_synthetic has_law = law_type:law_itf_person }
+	possible = {
+		has_law = law_type:law_itf_person
+		has_law = law_type:law_itf_synthetic
+		NOT = { has_variable = itf_ballot_open }
+		NOT = { has_variable = itf_ballot_pause }
+		NOT = { ruler ?= { has_variable = itf_machine_ruler } }
+		any_interest_group = { count >= 3 }
+	}
+	when_taken = { trigger_event = { id = itf_mandate.1 } }
+	ai_chance = { value = 0 }
+}
+
+itf_software_orders = {
+	is_shown = { is_player = yes has_technology_researched = itf_computer }
+	possible = { always = yes }
+	when_taken = { trigger_event = { id = itf_mandate.2 } }
+	ai_chance = { value = 0 }
+}

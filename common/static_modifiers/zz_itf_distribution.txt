@@ -1,0 +1,15 @@
+﻿itfd_share_topup = {
+	icon = "gfx/itf/building_itf_material_board.dds"
+	country_government_dividends_efficiency_add = 0.05
+}
+itfd_cash = {
+	icon = "gfx/itf/building_itf_material_board.dds"
+}
+itfd_benefit = {
+	icon = "gfx/itf/building_itf_material_board.dds"
+	state_dependent_wage_add = 1
+}
+itfd_outlay = {
+	icon = "gfx/itf/building_itf_material_board.dds"
+	country_expenses_add = 1
+}

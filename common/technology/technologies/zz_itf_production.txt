@@ -1,0 +1,722 @@
+﻿itf_gas_turbine = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_gas_turbine.dds"
+	unlocking_technologies = { oil_turbine }
+	ai_weight = { value = 2 }
+}
+
+itf_transistor = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_transistor.dds"
+	unlocking_technologies = { radio electrical_capacitors rubber_mastication }
+	ai_weight = { value = 2 }
+}
+
+itf_computer = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_computer.dds"
+	unlocking_technologies = { radio }
+	modifier = { country_tech_research_speed_mult = 0.05 }
+	ai_weight = { value = 2 }
+}
+
+itf_industrial_control = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_industrial_control.dds"
+	unlocking_technologies = { conveyors electrical_capacitors }
+	ai_weight = { value = 2 }
+}
+
+itf_cnc = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_cnc.dds"
+	unlocking_technologies = { itf_industrial_control }
+	ai_weight = { value = 2 }
+}
+
+itf_trucking = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_trucking.dds"
+	unlocking_technologies = { compression_ignition }
+	ai_weight = { value = 2 }
+}
+
+itf_fission = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_fission.dds"
+	unlocking_technologies = { steam_turbine reinforced_concrete }
+	ai_weight = { value = 2 }
+}
+
+itf_cold_chain = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_cold_chain.dds"
+	unlocking_technologies = { flash_freezing itf_trucking baking_powder }
+	ai_weight = { value = 2 }
+}
+
+itf_integrated_circuit = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_integrated_circuit.dds"
+	unlocking_technologies = { itf_transistor itf_computer }
+	ai_weight = { value = 2 }
+}
+
+itf_microprocessor = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_microprocessor.dds"
+	unlocking_technologies = { itf_integrated_circuit itf_computer }
+	ai_weight = { value = 2 }
+}
+
+itf_switching = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_switching.dds"
+	unlocking_technologies = { itf_computer }
+	ai_weight = { value = 2 }
+}
+
+itf_expert_system = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_expert_system.dds"
+	unlocking_technologies = { itf_computer }
+	ai_weight = { value = 2 }
+}
+
+itf_industrial_arm = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_industrial_arm.dds"
+	unlocking_technologies = { itf_industrial_control arc_welding itf_computer itf_cnc itf_instrumentation }
+	ai_weight = { value = 2 }
+}
+
+itf_container = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_container.dds"
+	unlocking_technologies = { itf_trucking arc_welding itf_production_gantry_cranes itf_production_concrete_dockyards itf_computer }
+	ai_weight = { value = 2 }
+}
+
+itf_solar = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_solar.dds"
+	unlocking_technologies = { itf_transistor itf_computer }
+	ai_weight = { value = 2 }
+}
+
+itf_instrumentation = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_instrumentation.dds"
+	unlocking_technologies = { itf_industrial_control itf_computer }
+	ai_weight = { value = 2 }
+}
+
+itf_warehouse = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_warehouse.dds"
+	unlocking_technologies = { itf_industrial_control itf_trucking itf_industrial_arm }
+	ai_weight = { value = 2 }
+}
+
+itf_vlsi = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_vlsi.dds"
+	unlocking_technologies = { itf_integrated_circuit }
+	ai_weight = { value = 2 }
+}
+
+itf_internet = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_internet.dds"
+	unlocking_technologies = { itf_switching }
+	modifier = { country_tech_spread_mult = 0.10 state_education_access_add = 0.02 country_institution_home_affairs_max_investment_add = 1 country_tech_research_speed_mult = 0.10 }
+	ai_weight = { value = 2 }
+}
+
+itf_distributed_computing = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_distributed_computing.dds"
+	unlocking_technologies = { itf_switching itf_microprocessor }
+	ai_weight = { value = 2 }
+}
+
+itf_machine_learning = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_machine_learning.dds"
+	unlocking_technologies = { itf_computer }
+	modifier = { country_institution_home_affairs_max_investment_add = 1 }
+	ai_weight = { value = 2 }
+}
+
+itf_flexible_manufacturing = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_flexible_manufacturing.dds"
+	unlocking_technologies = { itf_industrial_arm itf_cnc itf_microprocessor }
+	ai_weight = { value = 2 }
+}
+
+itf_mobile_radio = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_mobile_radio.dds"
+	unlocking_technologies = { itf_microprocessor itf_transistor }
+	modifier = { building_trade_center_throughput_add = 0.10 state_education_access_add = 0.05 }
+	ai_weight = { value = 2 }
+}
+
+itf_smart_logistics = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_smart_logistics.dds"
+	unlocking_technologies = { itf_warehouse itf_container itf_microprocessor itf_production_systems itf_switching itf_app_yard itf_industrial_arm }
+	ai_weight = { value = 2 }
+}
+
+itf_smart_grid = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_smart_grid.dds"
+	unlocking_technologies = { itf_instrumentation itf_switching itf_industrial_arm }
+	ai_weight = { value = 2 }
+}
+
+itf_accelerators = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_accelerators.dds"
+	unlocking_technologies = { itf_vlsi itf_microprocessor }
+	ai_weight = { value = 2 }
+}
+
+itf_cloud = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_cloud.dds"
+	unlocking_technologies = { itf_internet itf_distributed_computing }
+	ai_weight = { value = 2 }
+}
+
+itf_mobile_internet = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_mobile_internet.dds"
+	unlocking_technologies = { itf_internet itf_mobile_radio }
+	modifier = { state_education_access_add = 0.03 }
+	ai_weight = { value = 2 }
+}
+
+itf_deep_learning = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_deep_learning.dds"
+	unlocking_technologies = { itf_machine_learning itf_accelerators itf_distributed_computing }
+	modifier = { country_tech_research_speed_mult = 0.10 }
+	ai_weight = { value = 2 }
+}
+
+itf_compute_cluster = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_compute_cluster.dds"
+	unlocking_technologies = { itf_distributed_computing itf_accelerators }
+	modifier = { country_institution_home_affairs_max_investment_add = 1 }
+	ai_weight = { value = 2 }
+}
+
+itf_foundation_model = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_foundation_model.dds"
+	unlocking_technologies = { itf_deep_learning itf_compute_cluster itf_cloud }
+	modifier = { country_tech_research_speed_mult = 1.05 }
+	ai_weight = { value = 2 }
+}
+
+itf_vision = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_vision.dds"
+	unlocking_technologies = { itf_machine_learning itf_instrumentation itf_distributed_computing }
+	ai_weight = { value = 2 }
+}
+
+itf_embodiment = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_embodiment.dds"
+	unlocking_technologies = { itf_vision itf_flexible_manufacturing itf_deep_learning }
+	ai_weight = { value = 2 }
+}
+
+itf_autonomous_compute = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_autonomous_compute.dds"
+	unlocking_technologies = { itf_compute_cluster itf_cloud }
+	modifier = { country_tech_research_speed_mult = 5.00 }
+	ai_weight = { value = 2 }
+}
+
+itf_agi = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_agi.dds"
+	unlocking_technologies = { itf_foundation_model itf_autonomous_compute }
+	modifier = { country_weekly_innovation_max_add = 15 country_institution_home_affairs_max_investment_add = 1 country_tech_research_speed_mult = 3.00 }
+	ai_weight = { value = 2 }
+}
+
+itf_autonomous_science = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_autonomous_science.dds"
+	unlocking_technologies = { itf_agi itf_production_knowledge }
+	modifier = { country_tech_research_speed_mult = 1.10 }
+	ai_weight = { value = 2 }
+}
+
+itf_general_robot = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	unlocking_technologies = { itf_embodiment itf_agi }
+	ai_weight = { value = 2 }
+}
+
+itf_autonomous_transport = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_autonomous_transport.dds"
+	unlocking_technologies = { itf_embodiment itf_smart_logistics itf_production_satnav }
+	ai_weight = { value = 2 }
+}
+
+itf_synthetic_rubber = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_synthetic_rubber.dds"
+	unlocking_technologies = { vulcanization fractional_distillation electrical_generation }
+	ai_weight = { value = 2 }
+}
+
+itf_app_fusion = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_fission.dds"
+	unlocking_technologies = { itf_agi itf_smart_grid }
+	ai_weight = { value = 1 }
+}
+
+itf_app_fusion_auto = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_pn2.dds"
+	unlocking_technologies = { itf_app_factory itf_app_fusion }
+	ai_weight = { value = 1 }
+}
+
+itf_app_assembly = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/pm_itf_d01.dds"
+	unlocking_technologies = { compression_ignition itf_cnc itf_computer }
+	ai_weight = { value = 1 }
+}
+
+itf_app_prefab = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/pm_itf_x1.dds"
+	unlocking_technologies = { arc_welding intensive_agriculture itf_computer itf_industrial_control }
+	ai_weight = { value = 1 }
+}
+
+itf_app_heavy = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/pm_itf_m1.dds"
+	unlocking_technologies = { itf_app_assembly itf_industrial_arm }
+	ai_weight = { value = 1 }
+}
+
+itf_app_builder = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/pm_itf_x2.dds"
+	unlocking_technologies = { itf_app_prefab itf_industrial_arm }
+	ai_weight = { value = 1 }
+}
+
+itf_app_process = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/pm_itf_fer1.dds"
+	unlocking_technologies = { itf_instrumentation nitrogen_fixation }
+	ai_weight = { value = 1 }
+}
+
+itf_app_bore = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/pm_itf_cr1.dds"
+	unlocking_technologies = { combustion_engine itf_instrumentation }
+	ai_weight = { value = 1 }
+}
+
+itf_app_steel = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/pm_itf_l1.dds"
+	unlocking_technologies = { electric_arc_process itf_instrumentation }
+	ai_weight = { value = 1 }
+}
+
+itf_app_furnace = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itf_l2.dds"
+	unlocking_technologies = { itf_app_steel itf_smart_grid }
+	ai_weight = { value = 1 }
+}
+
+itf_app_polymer = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/pm_itf_sr2.dds"
+	unlocking_technologies = { itf_instrumentation itf_synthetic_rubber }
+	ai_weight = { value = 1 }
+}
+
+itf_app_nuclear = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/pm_itf_e2.dds"
+	unlocking_technologies = { itf_fission oil_turbine }
+	ai_weight = { value = 1 }
+}
+
+itf_app_pv = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/pm_itf_e3.dds"
+	unlocking_technologies = { itf_solar oil_turbine }
+	ai_weight = { value = 1 }
+}
+
+itf_app_gasgrid = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itf_g1.dds"
+	unlocking_technologies = { itf_gas_turbine itf_smart_grid }
+	ai_weight = { value = 1 }
+}
+
+itf_app_nucgrid = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itf_g2.dds"
+	unlocking_technologies = { itf_app_nuclear itf_smart_grid }
+	ai_weight = { value = 1 }
+}
+
+itf_app_pvgrid = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itf_g3.dds"
+	unlocking_technologies = { itf_app_pv itf_smart_grid }
+	ai_weight = { value = 1 }
+}
+
+itf_app_gaswatch = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itf_pg1.dds"
+	unlocking_technologies = { itf_app_gasgrid itf_machine_learning }
+	ai_weight = { value = 1 }
+}
+
+itf_app_nucwatch = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itf_pn1.dds"
+	unlocking_technologies = { itf_app_nucgrid itf_machine_learning }
+	ai_weight = { value = 1 }
+}
+
+itf_app_pvwatch = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itf_ps1.dds"
+	unlocking_technologies = { itf_app_pvgrid itf_machine_learning }
+	ai_weight = { value = 1 }
+}
+
+itf_app_gasauto = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_pg2.dds"
+	unlocking_technologies = { itf_app_factory itf_app_gaswatch }
+	ai_weight = { value = 1 }
+}
+
+itf_app_nucauto = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_pn2.dds"
+	unlocking_technologies = { itf_app_factory itf_app_nucwatch }
+	ai_weight = { value = 1 }
+}
+
+itf_app_pvauto = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_ps2.dds"
+	unlocking_technologies = { itf_app_factory itf_app_pvwatch }
+	ai_weight = { value = 1 }
+}
+
+itf_app_factory = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_f3.dds"
+	unlocking_technologies = { itf_production_app_agent itf_app_heavy itf_app_quality itf_general_robot }
+	ai_weight = { value = 1 }
+}
+
+itf_app_continuous = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_fer3.dds"
+	unlocking_technologies = { itf_app_factory itf_app_react }
+	ai_weight = { value = 1 }
+}
+
+itf_app_smelt = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_l3.dds"
+	unlocking_technologies = { itf_app_factory itf_app_furnace }
+	ai_weight = { value = 1 }
+}
+
+itf_app_rubbot = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_rub2.dds"
+	unlocking_technologies = { itf_app_factory itf_app_rubber }
+	ai_weight = { value = 1 }
+}
+
+itf_app_mine = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_m2.dds"
+	unlocking_technologies = { itf_app_factory itf_autonomous_transport }
+	ai_weight = { value = 1 }
+}
+
+itf_app_works = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_x4.dds"
+	unlocking_technologies = { itf_app_factory itf_app_site itf_autonomous_transport }
+	ai_weight = { value = 1 }
+}
+
+itf_app_checkout = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itf_s6.dds"
+	unlocking_technologies = { itf_production_app_retail itf_deep_learning }
+	ai_weight = { value = 1 }
+}
+
+itf_app_lab = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/pm_itf_b1.dds"
+	unlocking_technologies = { itf_production_analytical_philosophy itf_distributed_computing }
+	ai_weight = { value = 1 }
+}
+
+itf_app_research = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_b2.dds"
+	unlocking_technologies = { itf_production_app_agent itf_app_lab itf_autonomous_science }
+	ai_weight = { value = 1 }
+}
+
+itf_app_precision = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/pm_itf_w1.dds"
+	unlocking_technologies = { itf_industrial_arm itf_machine_learning mechanized_farming nitrogen_fixation }
+	ai_weight = { value = 1 }
+}
+
+itf_app_farm = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itf_w2.dds"
+	unlocking_technologies = { itf_app_precision itf_smart_logistics itf_vision }
+	ai_weight = { value = 1 }
+}
+
+itf_app_fields = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_w3.dds"
+	unlocking_technologies = { itf_app_factory itf_app_farm }
+	ai_weight = { value = 1 }
+}
+
+itf_app_plantation = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/pm_itf_ch1.dds"
+	unlocking_technologies = { itf_app_precision pumpjacks }
+	ai_weight = { value = 1 }
+}
+
+itf_app_harvest = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_ch2.dds"
+	unlocking_technologies = { itf_app_factory itf_app_plantation }
+	ai_weight = { value = 1 }
+}
+
+itf_app_feedback = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/pm_itf_cf1.dds"
+	unlocking_technologies = { itf_industrial_arm itf_machine_learning itf_microprocessor }
+	ai_weight = { value = 1 }
+}
+
+itf_app_fish = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/pm_itf_uy1.dds"
+	unlocking_technologies = { itf_production_gantry_cranes itf_app_feedback }
+	ai_weight = { value = 1 }
+}
+
+itf_app_fleet = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_uy2.dds"
+	unlocking_technologies = { itf_app_factory itf_app_fish }
+	ai_weight = { value = 1 }
+}
+
+itf_app_yard = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/pm_itf_n2.dds"
+	unlocking_technologies = { itf_container itf_warehouse }
+	ai_weight = { value = 1 }
+}
+
+itf_app_lowgrade = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itfd_ore_complex.dds"
+	unlocking_technologies = { itf_app_heavy itf_vision }
+	ai_weight = { value = 1 }
+}
+
+itf_app_signals = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/pm_itf_j1.dds"
+	unlocking_technologies = { electric_railway itf_switching }
+	ai_weight = { value = 1 }
+}
+
+itf_app_trains = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/pm_itf_j2.dds"
+	unlocking_technologies = { itf_app_signals itf_production_systems }
+	ai_weight = { value = 1 }
+}
+
+itf_app_driver = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_z2.dds"
+	unlocking_technologies = { itf_autonomous_transport itf_production_liability }
+	ai_weight = { value = 1 }
+}
+
+itf_app_rail = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_j3.dds"
+	unlocking_technologies = { itf_app_driver itf_app_trains }
+	ai_weight = { value = 1 }
+}
+
+itf_app_site = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itf_x3.dds"
+	unlocking_technologies = { itf_app_builder itf_smart_logistics itf_vision }
+	ai_weight = { value = 1 }
+}
+
+itf_app_quality = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itf_el1.dds"
+	unlocking_technologies = { itf_app_feedback itf_flexible_manufacturing itf_vision }
+	ai_weight = { value = 1 }
+}
+
+itf_app_ops = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/pm_itf_k4.dds"
+	unlocking_technologies = { itf_autonomous_compute itf_foundation_model itf_production_liability }
+	ai_weight = { value = 1 }
+}
+
+itf_app_react = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/pm_itf_fer2.dds"
+	unlocking_technologies = { itf_app_process itf_app_quality }
+	ai_weight = { value = 1 }
+}
+
+itf_app_rubber = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/pm_itf_rub1.dds"
+	unlocking_technologies = { itf_app_feedback itf_app_polymer itf_distributed_computing }
+	ai_weight = { value = 1 }
+}

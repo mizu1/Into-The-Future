@@ -1,0 +1,300 @@
+﻿itf_assault_rifles = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_assault_rifles.dds"
+	unlocking_technologies = { automatic_machine_guns nco_training }
+	modifier = { unit_army_offense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_motor_logistics = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_motor_logistics.dds"
+	unlocking_technologies = { nco_training itf_military_trucking }
+	modifier = { military_formation_organization_gain_mult = 0.025 }
+	ai_weight = { value = 1 }
+}
+
+itf_armor_group = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_armor_group.dds"
+	unlocking_technologies = { mobile_armor itf_military_combustion_engine itf_military_radio }
+	modifier = { unit_army_defense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_self_propelled = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_self_propelled.dds"
+	unlocking_technologies = { mobile_armor itf_military_combustion_engine }
+	modifier = { unit_army_offense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_rocket_artillery = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_rocket_artillery.dds"
+	unlocking_technologies = { breech_loading_artillery }
+	modifier = { unit_army_offense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_jets = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_jets.dds"
+	unlocking_technologies = { military_aviation itf_military_steam_turbine itf_military_compression_ignition itf_military_rubber_mastication }
+	modifier = { unit_army_offense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_radar = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_radar.dds"
+	unlocking_technologies = { electric_telegraph itf_military_radio }
+	modifier = { unit_army_defense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_carrier_group = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_carrier_group.dds"
+	unlocking_technologies = { carrier_tech battlefleet_tactics itf_military_radio }
+	modifier = { ship_hull_damage_mult = 0.025 }
+	ai_weight = { value = 1 }
+}
+
+itf_close_support = {
+	era = era_6
+	category = military
+	texture = "gfx/itf/itf_close_support.dds"
+	unlocking_technologies = { military_aviation wargaming itf_military_radio }
+	modifier = { military_formation_organization_gain_mult = 0.025 }
+	ai_weight = { value = 1 }
+}
+
+itf_mechanized = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_mechanized.dds"
+	unlocking_technologies = { itf_motor_logistics itf_armor_group }
+	modifier = { unit_army_offense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_main_tank = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_main_tank.dds"
+	unlocking_technologies = { itf_armor_group }
+	modifier = { unit_army_offense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_electronic_warfare = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_electronic_warfare.dds"
+	unlocking_technologies = { itf_radar }
+	modifier = { unit_army_defense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_satnav = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_satnav.dds"
+	unlocking_technologies = { electric_telegraph itf_military_computer itf_military_transistor }
+	modifier = { military_formation_organization_gain_mult = 0.025 }
+	ai_weight = { value = 1 }
+}
+
+itf_ship_defense = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_ship_defense.dds"
+	unlocking_technologies = { itf_radar battlefleet_tactics itf_military_computer }
+	modifier = { ship_hull_damage_mult = 0.025 }
+	ai_weight = { value = 1 }
+}
+
+itf_nuclear_navy = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_nuclear_navy.dds"
+	unlocking_technologies = { submarine concrete_dockyards itf_military_fission }
+	modifier = { ship_hull_damage_mult = 0.025 }
+	ai_weight = { value = 1 }
+}
+
+itf_composite = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/itf_composite.dds"
+	unlocking_technologies = { itf_main_tank itf_military_plastics itf_military_compression_ignition itf_military_rubber_mastication }
+	modifier = { unit_army_defense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_guided = {
+	era = era_8
+	category = military
+	texture = "gfx/itf/itf_guided.dds"
+	unlocking_technologies = { itf_radar itf_close_support itf_military_integrated_circuit itf_military_instrumentation itf_military_dynamite }
+	modifier = { unit_army_offense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_stealth = {
+	era = era_8
+	category = military
+	texture = "gfx/itf/itf_stealth.dds"
+	unlocking_technologies = { itf_jets itf_radar itf_military_computer itf_military_cnc }
+	modifier = { unit_army_defense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_digital_infantry = {
+	era = era_8
+	category = military
+	texture = "gfx/itf/itf_digital_infantry.dds"
+	unlocking_technologies = { itf_mechanized itf_satnav itf_military_mobile_radio }
+	modifier = { unit_army_offense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_drone = {
+	era = era_8
+	category = military
+	texture = "gfx/itf/itf_drone.dds"
+	unlocking_technologies = { military_aviation electric_telegraph itf_military_microprocessor }
+	modifier = { unit_army_defense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_datalink = {
+	era = era_8
+	category = military
+	texture = "gfx/itf/itf_datalink.dds"
+	unlocking_technologies = { itf_satnav military_statistics itf_military_switching itf_military_microprocessor }
+	modifier = { military_formation_organization_gain_mult = 0.025 }
+	ai_weight = { value = 1 }
+}
+
+itf_active_protection = {
+	era = era_9
+	category = military
+	texture = "gfx/itf/itf_active_protection.dds"
+	unlocking_technologies = { itf_composite itf_radar itf_military_microprocessor itf_military_instrumentation }
+	modifier = { unit_army_defense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_network_fire = {
+	era = era_9
+	category = military
+	texture = "gfx/itf/itf_network_fire.dds"
+	unlocking_technologies = { itf_datalink itf_guided itf_military_distributed_computing }
+	modifier = { unit_army_offense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_joint_command = {
+	era = era_9
+	category = military
+	texture = "gfx/itf/itf_joint_command.dds"
+	unlocking_technologies = { itf_datalink itf_drone itf_military_systems itf_military_distributed_computing }
+	modifier = { military_formation_organization_gain_mult = 0.025 }
+	ai_weight = { value = 1 }
+}
+
+itf_information_infantry = {
+	era = era_9
+	category = military
+	texture = "gfx/itf/itf_information_infantry.dds"
+	unlocking_technologies = { itf_digital_infantry itf_datalink }
+	modifier = { unit_army_offense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_unmanned_ship = {
+	era = era_9
+	category = military
+	texture = "gfx/itf/itf_unmanned_ship.dds"
+	unlocking_technologies = { itf_datalink itf_ship_defense itf_military_industrial_control }
+	modifier = { ship_hull_damage_mult = 0.025 }
+	ai_weight = { value = 1 }
+}
+
+itf_remote_armor = {
+	era = era_9
+	category = military
+	texture = "gfx/itf/itf_remote_armor.dds"
+	unlocking_technologies = { itf_main_tank itf_drone itf_military_industrial_arm itf_composite }
+	modifier = { unit_army_defense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_command_ai = {
+	era = era_10
+	category = military
+	texture = "gfx/itf/itf_command_ai.dds"
+	unlocking_technologies = { itf_joint_command itf_electronic_warfare itf_military_machine_learning itf_military_compute_cluster }
+	ai_weight = { value = 1 }
+}
+
+itf_augmented_infantry = {
+	era = era_10
+	category = military
+	texture = "gfx/itf/itf_augmented_infantry.dds"
+	unlocking_technologies = { itf_information_infantry itf_command_ai itf_military_foundation_model }
+	modifier = { military_formation_organization_gain_mult = 0.025 }
+	ai_weight = { value = 1 }
+}
+
+itf_joint_platform = {
+	era = era_10
+	category = military
+	texture = "gfx/itf/itf_joint_platform.dds"
+	unlocking_technologies = { itf_command_ai itf_remote_armor itf_unmanned_ship itf_military_embodiment itf_military_liability }
+	modifier = { unit_army_offense_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_app_arms = {
+	era = era_7
+	category = military
+	texture = "gfx/itf/pm_itf_arm1.dds"
+	unlocking_technologies = { itf_assault_rifles itf_military_industrial_arm }
+	ai_weight = { value = 1 }
+}
+
+itf_app_gunbot = {
+	era = era_10
+	category = military
+	texture = "gfx/itf/pm_itf_arm2.dds"
+	unlocking_technologies = { itf_app_arms itf_military_app_factory }
+	ai_weight = { value = 1 }
+}
+
+itf_app_missiles = {
+	era = era_9
+	category = military
+	texture = "gfx/itf/pm_itf_mun1.dds"
+	unlocking_technologies = { itf_guided itf_military_industrial_arm itf_military_vision }
+	ai_weight = { value = 1 }
+}
+
+itf_app_ordnance = {
+	era = era_10
+	category = military
+	texture = "gfx/itf/pm_itf_mun2.dds"
+	unlocking_technologies = { itf_military_app_factory itf_app_missiles }
+	ai_weight = { value = 1 }
+}

@@ -1,0 +1,26 @@
+﻿on_monthly_pulse_country = { on_actions = { itfp_tick } }
+itfp_tick = {
+    trigger = {
+        OR = { has_technology_researched = itf_computer has_variable = itf_abundant_depression_active has_law = law_type:law_itf_digital_surveillance }
+        total_population > 0
+        exists = market
+    }
+    effect = {
+        if = { limit = { NOT = { has_variable = itfp_month } }
+            set_variable = { name = itfp_month value = 1 }
+        }
+        else_if = { limit = { var:itfp_month < 2 }
+            change_variable = { name = itfp_month add = 1 }
+        }
+        else = {
+            remove_variable = itfp_month
+            itfp_quarter = yes
+            if = { limit = { has_variable = itf_abundant_depression_active }
+                itf_abundant_depression_recovery_check = yes
+            }
+            else_if = { limit = { has_technology_researched = itf_agi NOT = { has_variable = itf_abundant_depression_seen } }
+                itf_abundant_depression_onset_check = yes
+            }
+        }
+    }
+}

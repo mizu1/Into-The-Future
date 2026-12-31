@@ -1,0 +1,16 @@
+﻿namespace = itf_currency
+
+itf_currency.1 = {
+	type = country_event
+	placement = ROOT
+	title = itf_currency.1.t
+	desc = itf_currency.1.d
+	flavor = itf_currency.1.f
+	duration = 3
+	event_image = { texture = "gfx/itf/story_11.dds" }
+	icon = "gfx/interface/icons/event_icons/event_industry.dds"
+	trigger = { }
+	option = { name = itf_currency.1.o0 custom_tooltip = itf_currency.1.o0_tt default_option = yes }
+	option = { name = itf_currency.1.o1 custom_tooltip = itf_currency.1.o1_tt }
+	option = { name = itf_currency.1.o2 custom_tooltip = itf_currency.1.o2_tt }
+}

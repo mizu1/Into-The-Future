@@ -1,0 +1,87 @@
+﻿on_acquired_technology = {
+	on_actions = { itf_ai_events_acquired }
+}
+
+itf_ai_events_acquired = {
+	trigger = {
+		OR = {
+			has_technology_researched = itf_foundation_model
+			has_technology_researched = itf_internet
+			has_technology_researched = itf_autonomous_science
+			has_technology_researched = itf_general_robot
+			has_technology_researched = itf_knowledge
+			has_technology_researched = itf_cloud
+			has_technology_researched = itf_autonomous_compute
+		}
+	}
+	effect = {
+		if = {
+			limit = {
+				has_technology_researched = itf_foundation_model
+				NOT = { has_variable = itf_ai_events_machine_think_seen }
+			}
+			set_variable = itf_ai_events_machine_think_seen
+			trigger_event = { id = itf_ai_events.1 days = 1 }
+		}
+		if = {
+			limit = {
+				has_technology_researched = itf_internet
+				NOT = { has_variable = itf_ai_events_open_net_seen }
+			}
+			set_variable = itf_ai_events_open_net_seen
+			trigger_event = { id = itf_ai_events.2 days = 1 }
+		}
+		if = {
+			limit = {
+				has_technology_researched = itf_autonomous_science
+				NOT = { has_variable = itf_ai_events_math_knowledge_seen }
+			}
+			set_variable = itf_ai_events_math_knowledge_seen
+			trigger_event = { id = itf_ai_events.3 days = 1 }
+		}
+		if = {
+			limit = {
+				has_technology_researched = itf_autonomous_science
+				has_technology_researched = itf_general_robot
+				NOT = { has_variable = itf_ai_events_unmanned_lab_seen }
+			}
+			set_variable = itf_ai_events_unmanned_lab_seen
+			trigger_event = { id = itf_ai_events.4 days = 14 }
+		}
+		if = {
+			limit = {
+				has_technology_researched = itf_autonomous_science
+				has_technology_researched = itf_knowledge
+				NOT = { has_variable = itf_ai_events_library_seen }
+			}
+			set_variable = itf_ai_events_library_seen
+			trigger_event = { id = itf_ai_events.5 days = 7 }
+		}
+		if = {
+			limit = {
+				has_technology_researched = itf_general_robot
+				NOT = { has_variable = itf_ai_events_embodied_robot_seen }
+			}
+			set_variable = itf_ai_events_embodied_robot_seen
+			trigger_event = { id = itf_ai_events.6 days = 1 }
+		}
+		if = {
+			limit = {
+				has_technology_researched = itf_foundation_model
+				has_technology_researched = itf_cloud
+				NOT = { has_variable = itf_ai_events_abundant_intelligence_seen }
+			}
+			set_variable = itf_ai_events_abundant_intelligence_seen
+			trigger_event = { id = itf_ai_events.7 days = 1 }
+		}
+		if = {
+			limit = {
+				has_technology_researched = itf_autonomous_compute
+				has_technology_researched = itf_foundation_model
+				NOT = { has_variable = itf_ai_events_singularity_seen }
+			}
+			set_variable = itf_ai_events_singularity_seen
+			trigger_event = { id = itf_ai_events.8 days = 1 }
+		}
+	}
+}

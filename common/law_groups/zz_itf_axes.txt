@@ -1,0 +1,5 @@
+﻿lawgroup_itf_currency = {
+	law_group_category = economy
+	base_enactment_days = 120
+	ideological_opinion_impact = 0.5
+}

@@ -1,0 +1,58 @@
+﻿# In 1.15.3 state_unemployment_rate counts non-workers in the denominator.
+# Count each pop's workforce once per calculation, never once per branch.
+itf_abundant_depression_workforce = {
+	value = 0
+	every_scope_pop = { add = workforce }
+	min = 1
+}
+
+itf_abundant_depression_unemployment_rate = {
+	value = 0
+	every_scope_state = {
+		add = {
+			value = state_unemployment_rate
+			multiply = state_population
+		}
+	}
+	divide = itf_abundant_depression_workforce
+	max = 1
+}
+
+itf_abundant_depression_construction_per_million = {
+	value = modifier:country_construction_add
+	multiply = 1000000
+	if = {
+		limit = { total_population > 0 }
+		divide = total_population
+	}
+}
+
+itf_abundant_depression_lower_strata_population = {
+	value = 0
+	every_scope_pop = {
+		limit = { strata = lower }
+		add = total_size
+	}
+	min = 1
+}
+
+itf_abundant_depression_lower_strata_sol_sum = {
+	value = 0
+	every_scope_pop = {
+		limit = { strata = lower }
+		add = {
+			value = standard_of_living
+			multiply = total_size
+		}
+	}
+}
+
+itf_abundant_depression_lower_strata_sol = {
+	value = itf_abundant_depression_lower_strata_sol_sum
+	divide = itf_abundant_depression_lower_strata_population
+}
+
+itf_abundant_depression_lower_sol_drop_floor = {
+	value = var:itf_abundant_depression_prev_lower_sol
+	multiply = 0.85
+}

@@ -1,0 +1,789 @@
+﻿pmg_itf_automation_building_chemical_plant = {
+	texture = "gfx/itf/pmg_itf_automation_building_chemical_plant.dds"
+	production_methods = {
+		pm_automation_disabled
+		pm_itf_fer1
+		pm_itf_fer2
+		pm_itf_fer3
+	}
+}
+pmg_itf_automation_building_explosives_factory = {
+	texture = "gfx/itf/pmg_itf_automation_building_explosives_factory.dds"
+	production_methods = {
+		pm_automation_disabled
+		pm_itf_exp1
+		pm_itf_exp2
+		pm_itf_exp3
+	}
+}
+pmg_itf_automation_rubber = {
+	texture = "gfx/itf/pmg_itf_automation_rubber.dds"
+	production_methods = {
+		pm_automation_disabled
+		pm_itf_rub1
+		pm_itf_rub2
+	}
+}
+pmg_itf_automation_electrics_industry = {
+	texture = "gfx/itf/pmg_itf_automation_electrics_industry.dds"
+	production_methods = {
+		pm_automation_disabled
+		pm_itf_el1
+		pm_itf_el2
+	}
+}
+pmg_itf_automation_power_plant = {
+	texture = "gfx/itf/pmg_itf_automation_power_plant.dds"
+	production_methods = {
+		pm_automation_disabled
+		pm_itf_pg1
+		pm_itf_pg2
+		pm_itf_pn1
+		pm_itf_pn2
+		pm_itf_ps1
+		pm_itf_ps2
+		pm_itf_fusion_auto
+	}
+}
+pmg_itf_chips = {
+	texture = "gfx/itf/pmg_itf_chips.dds"
+	production_methods = {
+		pm_itf_c1
+		pm_itf_c2
+		pm_itf_c3
+		pm_itf_c4
+		pm_itf_c5
+	}
+}
+pmg_itf_computers = {
+	texture = "gfx/itf/pmg_itf_computers.dds"
+	production_methods = {
+		pm_itf_d1
+		pm_itf_d2
+		pm_itf_d3
+		pm_itf_d4
+		pm_itf_d5
+	}
+}
+pmg_itf_robotics = {
+	texture = "gfx/itf/pmg_itf_robotics.dds"
+	production_methods = {
+		pm_itf_r1
+		pm_itf_r2
+		pm_itf_r3
+		pm_itf_r4
+		pm_itf_r5
+	}
+}
+pmg_itf_datacenter = {
+	texture = "gfx/itf/pmg_itf_datacenter.dds"
+	production_methods = {
+		pm_itf_k1
+		pm_itf_k2
+		pm_itf_k3
+		pm_itf_k4
+		pm_itf_k5
+	}
+}
+pmg_itf_models = {
+	texture = "gfx/itf/pmg_itf_models.dds"
+	production_methods = {
+		pm_itf_a0
+		pm_itf_a1
+		pm_itf_a2
+	}
+}
+pmg_itf_fuel = {
+	texture = "gfx/itf/pmg_itf_fuel.dds"
+	production_methods = {
+		pm_itf_u1
+	}
+}
+INJECT:pmg_base_building_power_plant = {
+	production_methods = {
+		pm_itf_e1
+		pm_itf_e2
+		pm_itf_e3
+		pm_itf_g1
+		pm_itf_g2
+		pm_itf_g3
+		pm_itf_fusion
+	}
+}
+INJECT:pmg_automation_building_furniture_manufactory = {
+	production_methods = {
+		pm_itf_f1
+		pm_itf_f2
+		pm_itf_f3
+	}
+}
+INJECT:pmg_amenities = {
+	production_methods = {
+		pm_itf_s1
+		pm_itf_s2
+		pm_itf_s3
+		pm_itf_s4
+		pm_itf_s5
+		pm_itf_s6
+	}
+}
+pmg_itf_business = {
+	texture = "gfx/itf/pmg_itf_business.dds"
+	production_methods = {
+		pm_itf_v1
+		pm_itf_v2
+		pm_itf_v3
+	}
+}
+INJECT:pmg_base_building_government_administration = {
+	production_methods = {
+		pm_itf_h1
+		pm_itf_h2
+		pm_itf_h3
+		pm_itf_h4
+		pm_itf_h5
+		pm_itf_h6
+		pm_itf_h7
+	}
+}
+INJECT:pmg_base_building_university = {
+	production_methods = {
+		pm_itf_b1
+		pm_itf_b2
+		pm_itf_b3
+	}
+}
+INJECT:pmg_ownership_building_financial_district = {
+	production_methods = {
+		pm_itf_q1
+		pm_itf_q2
+		pm_itf_q3
+		pm_itf_q4
+	}
+}
+INJECT:pmg_base_building_tooling_workshop = {
+	production_methods = {
+		pm_itf_t1
+		pm_itf_t2
+	}
+}
+INJECT:pmg_steelmaking_process = {
+	production_methods = {
+		pm_itf_l1
+	}
+}
+INJECT:pmg_automation_building_steel_mill = {
+	production_methods = {
+		pm_itf_l2
+		pm_itf_l3
+	}
+}
+INJECT:pmg_steam_automation_building_coal_mine = {
+	production_methods = {
+		pm_itf_m1
+		pm_itf_m2
+	}
+}
+INJECT:pmg_harvesting_process_building_wheat_farm = {
+	production_methods = {
+		pm_itf_w1
+		pm_itf_w2
+		pm_itf_w3
+	}
+}
+INJECT:pmg_automation_building_textile_mill = {
+	production_methods = {
+		pm_itf_y1
+	}
+}
+INJECT:pmg_base_building_food_industry = {
+	production_methods = {
+		pm_itf_p1
+	}
+}
+INJECT:pmg_base_building_port = {
+	production_methods = {
+		pm_itf_n1
+		pm_itf_n2
+		pm_itf_n3
+	}
+}
+INJECT:pmg_base_building_railway = {
+	production_methods = {
+		pm_itf_j1
+		pm_itf_j2
+		pm_itf_j3
+	}
+}
+pmg_itf_freight = {
+	texture = "gfx/itf/pmg_itf_freight.dds"
+	production_methods = {
+		pm_itf_z1
+		pm_itf_z2
+	}
+}
+INJECT:pmg_base_building_construction_sector = {
+	production_methods = {
+		pm_itf_x1
+		pm_itf_x2
+		pm_itf_x3
+		pm_itf_x4
+	}
+}
+INJECT:pmg_radios_category = {
+	production_methods = {
+		pm_itf_i1
+		pm_itf_i2
+		pm_itf_i3
+	}
+}
+INJECT:pmg_automation_building_automotive_industry = {
+	production_methods = {
+		pm_itf_o1
+		pm_itf_o2
+	}
+}
+INJECT:pmg_base_building_motor_industry = {
+	production_methods = {
+		pm_itf_d01
+	}
+}
+INJECT:pmg_firearms_manufacturing = {
+	production_methods = {
+		pm_itf_a01
+	}
+}
+INJECT:pmg_base_building_munition_plant = {
+	production_methods = {
+		pm_itf_a11
+	}
+}
+INJECT:pmg_tanks = {
+	production_methods = {
+		pm_itf_a21
+		pm_itf_a22
+	}
+}
+INJECT:pmg_aeroplanes = {
+	production_methods = {
+		pm_itf_a31
+	}
+}
+pmg_itf_rubber = {
+	texture = "gfx/itf/pmg_itf_rubber.dds"
+	production_methods = {
+		pm_itf_sr1
+		pm_itf_sr2
+	}
+}
+INJECT:pmg_automation_building_tooling_workshop = {
+	production_methods = {
+		pm_itf_t3
+	}
+}
+INJECT:pmg_steam_automation_building_iron_mine = {
+	production_methods = {
+		pm_itf_fe1
+		pm_itf_fe2
+	}
+}
+INJECT:pmg_steam_automation_building_copper_mine = {
+	production_methods = {
+		pm_itf_cu1
+		pm_itf_cu2
+	}
+}
+INJECT:pmg_steam_automation_building_lead_mine = {
+	production_methods = {
+		pm_itf_pb1
+		pm_itf_pb2
+	}
+}
+INJECT:pmg_steam_automation_building_sulfur_mine = {
+	production_methods = {
+		pm_itf_su1
+		pm_itf_su2
+	}
+}
+INJECT:pmg_base_building_logging_camp = {
+	production_methods = {
+		pm_itf_wd1
+	}
+}
+INJECT:pmg_base_building_oil_rig = {
+	production_methods = {
+		pm_itf_cr1
+	}
+}
+pmg_itf_software = {
+	texture = "gfx/itf/pmg_itf_software.dds"
+	production_methods = {
+		pm_itf_sw1
+		pm_itf_sw2
+		pm_itf_sw3
+		pm_itf_sw4
+		pm_itf_sw5
+		pm_itf_sw6
+		pm_itf_sw7
+	}
+}
+INJECT:pmg_automation_building_paper_mill = {
+	production_methods = {
+		pm_itf_pap1
+		pm_itf_pap2
+		pm_itf_pap3
+	}
+}
+INJECT:pmg_automation_building_motor_industry = {
+	production_methods = {
+		pm_itf_mot1
+		pm_itf_mot2
+	}
+}
+INJECT:pmg_automation_building_arms_industry = {
+	production_methods = {
+		pm_itf_arm1
+		pm_itf_arm2
+	}
+}
+INJECT:pmg_automation_building_munition_plant = {
+	production_methods = {
+		pm_itf_mun1
+		pm_itf_mun2
+	}
+}
+INJECT:pmg_harvesting_process_building_maize_farm = {
+	production_methods = {
+		pm_itf_gz1
+		pm_itf_gz2
+		pm_itf_gz3
+	}
+}
+INJECT:pmg_harvesting_process_building_rye_farm = {
+	production_methods = {
+		pm_itf_ky1
+		pm_itf_ky2
+		pm_itf_ky3
+	}
+}
+INJECT:pmg_harvesting_process_building_millet_farm = {
+	production_methods = {
+		pm_itf_im1
+		pm_itf_im2
+		pm_itf_im3
+	}
+}
+INJECT:pmg_harvesting_process_building_rice_farm = {
+	production_methods = {
+		pm_itf_or1
+		pm_itf_or2
+		pm_itf_or3
+	}
+}
+INJECT:pmg_base_building_livestock_ranch = {
+	production_methods = {
+		pm_itf_lv1
+		pm_itf_lv2
+	}
+}
+INJECT:pmg_base_building_coffee_plantation = {
+	production_methods = {
+		pm_itf_cf1
+		pm_itf_cf2
+	}
+}
+INJECT:pmg_base_building_tea_plantation = {
+	production_methods = {
+		pm_itf_ch1
+		pm_itf_ch2
+	}
+}
+INJECT:pmg_base_building_cotton_plantation = {
+	production_methods = {
+		pm_itf_ct1
+		pm_itf_ct2
+	}
+}
+INJECT:pmg_base_building_sugar_plantation = {
+	production_methods = {
+		pm_itf_dg1
+		pm_itf_dg2
+	}
+}
+INJECT:pmg_base_building_tobacco_plantation = {
+	production_methods = {
+		pm_itf_ub1
+		pm_itf_ub2
+	}
+}
+INJECT:pmg_base_building_banana_plantation = {
+	production_methods = {
+		pm_itf_uz1
+		pm_itf_uz2
+	}
+}
+INJECT:pmg_base_building_silk_plantation = {
+	production_methods = {
+		pm_itf_uo1
+		pm_itf_uo2
+	}
+}
+INJECT:pmg_base_building_dye_plantation = {
+	production_methods = {
+		pm_itf_dy1
+		pm_itf_dy2
+	}
+}
+INJECT:pmg_base_building_opium_plantation = {
+	production_methods = {
+		pm_itf_op1
+		pm_itf_op2
+	}
+}
+INJECT:pmg_base_building_rubber_plantation = {
+	production_methods = {
+		pm_itf_zr1
+		pm_itf_zr2
+	}
+}
+INJECT:pmg_base_building_fishing_wharf = {
+	production_methods = {
+		pm_itf_uy1
+		pm_itf_uy2
+	}
+}
+pmg_itf_uav = {
+	texture = "gfx/itf/pmg_itf_uav.dds"
+	production_methods = {
+		pm_itf_ua1
+		pm_itf_ua2
+		pm_itf_ua3
+		pm_itf_ua4
+	}
+}
+INJECT:pmg_train_automation_building_coal_mine = {
+	production_methods = {
+		pm_itf_haul_m
+	}
+}
+INJECT:pmg_train_automation_building_iron_mine = {
+	production_methods = {
+		pm_itf_haul_fe
+	}
+}
+INJECT:pmg_train_automation_building_copper_mine = {
+	production_methods = {
+		pm_itf_haul_cu
+	}
+}
+INJECT:pmg_train_automation_building_lead_mine = {
+	production_methods = {
+		pm_itf_haul_pb
+	}
+}
+INJECT:pmg_train_automation_building_sulfur_mine = {
+	production_methods = {
+		pm_itf_haul_su
+	}
+}
+pmg_itf_abatement_arms_industry = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_arms_industry
+	}
+}
+pmg_itf_abatement_artillery_foundry = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_artillery_foundry
+	}
+}
+pmg_itf_abatement_automotive_industry = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_automotive_industry
+	}
+}
+pmg_itf_abatement_banana_plantation = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_banana_plantation
+	}
+}
+pmg_itf_abatement_chemical_plant = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_chemical_plant
+	}
+}
+pmg_itf_abatement_coal_mine = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_coal_mine
+	}
+}
+pmg_itf_abatement_coffee_plantation = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_coffee_plantation
+	}
+}
+pmg_itf_abatement_copper_mine = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_copper_mine
+	}
+}
+pmg_itf_abatement_cotton_plantation = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_cotton_plantation
+	}
+}
+pmg_itf_abatement_dye_plantation = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_dye_plantation
+	}
+}
+pmg_itf_abatement_explosives_factory = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_explosives_factory
+	}
+}
+pmg_itf_abatement_fishing_wharf = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_fishing_wharf
+	}
+}
+pmg_itf_abatement_furniture_manufactory = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_furniture_manufactory
+	}
+}
+pmg_itf_abatement_glassworks = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_glassworks
+	}
+}
+pmg_itf_abatement_iron_mine = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_iron_mine
+	}
+}
+pmg_itf_abatement_itf_rubber = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_itf_rubber
+	}
+}
+pmg_itf_abatement_lead_mine = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_lead_mine
+	}
+}
+pmg_itf_abatement_livestock_ranch = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_livestock_ranch
+	}
+}
+pmg_itf_abatement_logging_camp = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_logging_camp
+	}
+}
+pmg_itf_abatement_maize_farm = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_maize_farm
+	}
+}
+pmg_itf_abatement_millet_farm = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_millet_farm
+	}
+}
+pmg_itf_abatement_motor_industry = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_motor_industry
+	}
+}
+pmg_itf_abatement_munition_plant = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_munition_plant
+	}
+}
+pmg_itf_abatement_oil_rig = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_oil_rig
+	}
+}
+pmg_itf_abatement_opium_plantation = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_opium_plantation
+	}
+}
+pmg_itf_abatement_paper_mill = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_paper_mill
+	}
+}
+pmg_itf_abatement_power_plant = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_power_plant
+	}
+}
+pmg_itf_abatement_railway = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_railway
+	}
+}
+pmg_itf_abatement_rice_farm = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_rice_farm
+	}
+}
+pmg_itf_abatement_rubber_plantation = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_rubber_plantation
+	}
+}
+pmg_itf_abatement_rye_farm = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_rye_farm
+	}
+}
+pmg_itf_abatement_shipyard = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_shipyard
+	}
+}
+pmg_itf_abatement_silk_plantation = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_silk_plantation
+	}
+}
+pmg_itf_abatement_steel_mill = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_steel_mill
+	}
+}
+pmg_itf_abatement_sugar_plantation = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_sugar_plantation
+	}
+}
+pmg_itf_abatement_synthetics_plant = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_synthetics_plant
+	}
+}
+pmg_itf_abatement_tea_plantation = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_tea_plantation
+	}
+}
+pmg_itf_abatement_tobacco_plantation = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_tobacco_plantation
+	}
+}
+pmg_itf_abatement_tooling_workshop = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_tooling_workshop
+	}
+}
+pmg_itf_abatement_urban_center = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_urban_center
+	}
+}
+pmg_itf_abatement_vineyard = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_vineyard
+	}
+}
+pmg_itf_abatement_whaling_station = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_whaling_station
+	}
+}
+pmg_itf_abatement_wheat_farm = {
+	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
+	production_methods = {
+		pm_itf_abatement_none
+		pm_itf_abatement_wheat_farm
+	}
+}

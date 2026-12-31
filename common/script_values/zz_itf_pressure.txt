@@ -1,0 +1,48 @@
+﻿itfp_level = {
+    value = 0
+    if = {
+        limit = { has_law = law_type:law_itf_digital_surveillance }
+        if = { limit = { institution_investment_level = { institution = institution_home_affairs value >= 5 } } value = 5 }
+        else_if = { limit = { institution_investment_level = { institution = institution_home_affairs value >= 4 } } value = 4 }
+        else_if = { limit = { institution_investment_level = { institution = institution_home_affairs value >= 3 } } value = 3 }
+        else_if = { limit = { institution_investment_level = { institution = institution_home_affairs value >= 2 } } value = 2 }
+        else_if = { limit = { institution_investment_level = { institution = institution_home_affairs value >= 1 } } value = 1 }
+
+    }
+}
+itfp_online = {
+    value = var:itfp_level
+    max = { value = var:itfp_power divide = 10 divide = var:itfp_millions }
+    # Piecewise linear capacity. Each successively richer service needs more compute.
+    max = {
+        value = var:itfp_density divide = 0.02 max = 1
+        add = { value = var:itfp_density subtract = 0.02 divide = 0.08 min = 0 max = 1 }
+        add = { value = var:itfp_density subtract = 0.10 divide = 0.40 min = 0 max = 1 }
+        add = { value = var:itfp_density subtract = 0.50 divide = 1.50 min = 0 max = 1 }
+        add = { value = var:itfp_density subtract = 2 divide = 3 min = 0 max = 1 }
+    }
+    if = { limit = { net_total_income < 0 scaled_debt > 0.75 } multiply = 0.5 }
+    min = 0
+}
+itfp_dissatisfaction = {
+    value = var:itfp_unemployment
+    multiply = 0.30
+    add = { value = var:itfp_radical_share multiply = 0.25 }
+    add = { value = var:itfp_shortfall multiply = 0.25 }
+    add = { value = var:itfp_prices multiply = 0.20 }
+    min = 0 max = 100
+}
+itfp_mobilization = {
+    value = 70
+    add = { value = var:itfp_unemployment multiply = 0.20 }
+    subtract = { value = var:itfp_level multiply = 6 }
+    subtract = { value = var:itfp_connected multiply = 4 }
+    min = 0 max = 100
+}
+itfp_latent_next = {
+    value = var:itfp_latent
+    multiply = 0.97
+    add = { value = var:itfp_d multiply = var:itfp_strength multiply = 0.04 }
+    subtract = { value = var:itfp_service multiply = 0.03 }
+    min = 0 max = 100
+}

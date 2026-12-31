@@ -1,0 +1,5 @@
+﻿era_6 = { technology_cost = 18000 }
+era_7 = { technology_cost = 19000 }
+era_8 = { technology_cost = 20000 }
+era_9 = { technology_cost = 21000 }
+era_10 = { technology_cost = 22000 }

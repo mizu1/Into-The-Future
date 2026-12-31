@@ -1,0 +1,48 @@
+﻿law_itf_synthetic = {
+	group = lawgroup_governance_principles
+	icon = "gfx/itf/law_itf_synthetic.dds"
+	progressiveness = 70
+	unlocking_technologies = { itf_liability itf_ai_safety itf_agi }
+	can_enact = { has_law = law_type:law_itf_person }
+    modifier = {
+        country_legitimacy_headofstate_add = 20
+        country_bureaucracy_mult = 0.12
+        country_authority_add = 100
+        country_law_enactment_speed_mult = 0.10
+    }
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_anchor_metal = {
+	group = lawgroup_itf_currency
+	icon = "gfx/itf/law_itf_anchor_metal.dds"
+	progressiveness = 0
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_anchor_fiat = {
+	group = lawgroup_itf_currency
+	icon = "gfx/itf/law_itf_anchor_fiat.dds"
+	progressiveness = 15
+	unlocking_technologies = { itf_modern_banking }
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_anchor_power = {
+	group = lawgroup_itf_currency
+	icon = "gfx/itf/law_itf_anchor_power.dds"
+	progressiveness = 30
+	unlocking_technologies = { itf_modern_banking itf_smart_grid }
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_anchor_compute = {
+	group = lawgroup_itf_currency
+	icon = "gfx/itf/law_itf_anchor_compute.dds"
+	progressiveness = 45
+	unlocking_technologies = { itf_modern_banking itf_compute_cluster }
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_anchor_output = {
+	group = lawgroup_itf_currency
+	icon = "gfx/itf/law_itf_anchor_output.dds"
+	progressiveness = 60
+	unlocking_technologies = { itf_modern_banking itf_smart_grid itf_compute_cluster itf_agi itf_automation_economics }
+	ai_enact_weight_modifier = { value = 0 }
+}

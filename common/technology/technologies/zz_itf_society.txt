@@ -1,0 +1,446 @@
+﻿itf_structuralism = {
+	era = era_6
+	category = society
+	texture = "gfx/itf/itf_structuralism.dds"
+	unlocking_technologies = { analytical_philosophy }
+	modifier = { country_tech_spread_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_critical_theory = {
+	era = era_6
+	category = society
+	texture = "gfx/itf/itf_critical_theory.dds"
+	unlocking_technologies = { dialectics psychoanalysis }
+	modifier = { country_weekly_innovation_add = 1 }
+	ai_weight = { value = 1 }
+}
+
+itf_rights = {
+	era = era_6
+	category = society
+	texture = "gfx/itf/itf_rights.dds"
+	unlocking_technologies = { human_rights multilateral_alliances }
+	modifier = { state_radicals_from_political_movements_mult = -0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_welfare_state = {
+	era = era_6
+	category = society
+	texture = "gfx/itf/itf_welfare_state.dds"
+	unlocking_technologies = { labor_movement macroeconomics }
+	modifier = { state_welfare_payments_mult = 0.03 state_building_itf_board_center_max_level_add = 1 }
+	ai_weight = { value = 1 }
+}
+
+itf_development = {
+	era = era_6
+	category = society
+	texture = "gfx/itf/itf_development.dds"
+	unlocking_technologies = { macroeconomics }
+	modifier = { building_electrics_industry_throughput_add = 0.03 }
+	ai_weight = { value = 1 }
+}
+
+itf_operations = {
+	era = era_6
+	category = society
+	texture = "gfx/itf/itf_operations.dds"
+	unlocking_technologies = { corporate_management }
+	modifier = { country_bureaucracy_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_mass_market = {
+	era = era_6
+	category = society
+	texture = "gfx/itf/itf_mass_market.dds"
+	unlocking_technologies = { film corporate_management elevator itf_society_electrical_generation }
+	ai_weight = { value = 1 }
+}
+
+itf_modern_banking = {
+	era = era_6
+	category = society
+	texture = "gfx/itf/itf_modern_banking.dds"
+	unlocking_technologies = { modern_financial_instruments }
+	ai_weight = { value = 1 }
+}
+
+itf_deconstruction = {
+	era = era_7
+	category = society
+	texture = "gfx/itf/itf_deconstruction.dds"
+	unlocking_technologies = { itf_structuralism }
+	modifier = { country_weekly_innovation_add = 1 }
+	ai_weight = { value = 1 }
+}
+
+itf_identity_politics = {
+	era = era_7
+	category = society
+	texture = "gfx/itf/itf_identity_politics.dds"
+	unlocking_technologies = { feminism itf_rights }
+	modifier = { country_law_enactment_speed_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_postindustrial = {
+	era = era_7
+	category = society
+	texture = "gfx/itf/itf_postindustrial.dds"
+	unlocking_technologies = { itf_mass_market }
+	ai_weight = { value = 1 }
+}
+
+itf_systems = {
+	era = era_7
+	category = society
+	texture = "gfx/itf/itf_systems.dds"
+	unlocking_technologies = { itf_operations }
+	ai_weight = { value = 1 }
+}
+
+itf_securitization = {
+	era = era_7
+	category = society
+	texture = "gfx/itf/itf_securitization.dds"
+	unlocking_technologies = { itf_modern_banking }
+	ai_weight = { value = 1 }
+}
+
+itf_human_capital = {
+	era = era_7
+	category = society
+	texture = "gfx/itf/itf_human_capital.dds"
+	unlocking_technologies = { itf_development }
+	modifier = { state_pop_qualifications_mult = 0.05 }
+	ai_weight = { value = 1 }
+}
+
+itf_dependency = {
+	era = era_7
+	category = society
+	texture = "gfx/itf/itf_dependency.dds"
+	unlocking_technologies = { itf_development }
+	modifier = { country_production_tech_research_speed_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_ecology = {
+	era = era_7
+	category = society
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { medical_degrees mass_communication }
+	modifier = { state_mortality_mult = -0.01 }
+	ai_weight = { value = 1 }
+}
+
+itf_network_society = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/itf_network_society.dds"
+	unlocking_technologies = { itf_mass_market itf_systems itf_society_internet }
+	modifier = { country_tech_spread_mult = 0.03 state_pop_qualifications_mult = 0.05 state_education_access_add = 0.05 }
+	ai_weight = { value = 1 }
+}
+
+itf_intersectionality = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/itf_intersectionality.dds"
+	unlocking_technologies = { itf_identity_politics }
+	modifier = { state_education_access_add = 0.01 }
+	ai_weight = { value = 1 }
+}
+
+itf_lifelong = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/itf_lifelong.dds"
+	unlocking_technologies = { itf_human_capital itf_postindustrial }
+	modifier = { state_literacy_growth_add = 0.0001 }
+	ai_weight = { value = 1 }
+}
+
+itf_knowledge = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/itf_knowledge.dds"
+	unlocking_technologies = { itf_human_capital itf_systems itf_society_internet }
+	modifier = { country_weekly_innovation_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_digital_state = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/itf_digital_state.dds"
+	unlocking_technologies = { itf_systems identification_documents itf_society_internet }
+	modifier = { country_institution_home_affairs_max_investment_add = 1 }
+	ai_weight = { value = 1 }
+}
+
+itf_global_finance = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/itf_global_finance.dds"
+	unlocking_technologies = { itf_modern_banking itf_society_switching }
+	modifier = { country_loan_interest_rate_mult = -0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_trade_liberalization = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/itf_trade_liberalization.dds"
+	unlocking_technologies = { international_trade multilateral_alliances }
+	modifier = { country_tech_spread_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_accelerationism = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/itf_accelerationism.dds"
+	unlocking_technologies = { itf_critical_theory itf_network_society }
+	modifier = { country_production_tech_research_speed_mult = 0.03 }
+	ai_weight = { value = 1 }
+}
+
+itf_privacy = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/itf_privacy.dds"
+	unlocking_technologies = { itf_rights itf_network_society }
+	modifier = { state_radicals_from_political_movements_mult = -0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_post_work = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/itf_post_work.dds"
+	unlocking_technologies = { itf_postindustrial itf_welfare_state }
+	modifier = { state_welfare_payments_mult = 0.03 }
+	ai_weight = { value = 1 }
+}
+
+itf_platform = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/itf_platform.dds"
+	unlocking_technologies = { itf_network_society itf_knowledge itf_society_distributed_computing itf_postindustrial }
+	ai_weight = { value = 1 }
+}
+
+itf_algorithms = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/itf_algorithms.dds"
+	unlocking_technologies = { itf_digital_state itf_society_expert_system }
+	ai_weight = { value = 1 }
+}
+
+itf_fintech = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/itf_fintech.dds"
+	unlocking_technologies = { itf_securitization itf_systems itf_society_machine_learning itf_society_switching }
+	ai_weight = { value = 1 }
+}
+
+itf_ethics = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/itf_ethics.dds"
+	unlocking_technologies = { itf_functionalism itf_society_expert_system }
+	modifier = { country_society_tech_research_speed_mult = 0.02 }
+	ai_weight = { value = 1 }
+}
+
+itf_ai_safety = {
+	era = era_10
+	category = society
+	texture = "gfx/itf/itf_ai_safety.dds"
+	unlocking_technologies = { itf_ethics itf_privacy itf_society_deep_learning }
+	ai_weight = { value = 1 }
+}
+
+itf_automation_economics = {
+	era = era_10
+	category = society
+	texture = "gfx/itf/itf_automation_economics.dds"
+	unlocking_technologies = { itf_postindustrial itf_platform itf_society_flexible_manufacturing }
+	modifier = { state_pop_qualifications_mult = 0.05 }
+	ai_weight = { value = 1 }
+}
+
+itf_social_dividend = {
+	era = era_10
+	category = society
+	texture = "gfx/itf/itf_social_dividend.dds"
+	unlocking_technologies = { itf_post_work itf_automation_economics }
+	ai_weight = { value = 1 }
+}
+
+itf_ai_state = {
+	era = era_10
+	category = society
+	texture = "gfx/itf/itf_ai_state.dds"
+	unlocking_technologies = { itf_algorithms itf_ai_safety itf_society_foundation_model itf_liability }
+	ai_weight = { value = 1 }
+}
+
+itf_ai_finance = {
+	era = era_10
+	category = society
+	texture = "gfx/itf/itf_ai_finance.dds"
+	unlocking_technologies = { itf_fintech itf_society_foundation_model itf_liability itf_app_credit }
+	ai_weight = { value = 1 }
+}
+
+itf_liability = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/itf_liability.dds"
+	unlocking_technologies = { itf_rights itf_ethics itf_algorithms }
+	ai_weight = { value = 1 }
+}
+
+itf_functionalism = {
+	era = era_7
+	category = society
+	texture = "gfx/itf/itf_functionalism.dds"
+	unlocking_technologies = { analytical_philosophy behaviorism itf_society_computer }
+	ai_weight = { value = 1 }
+}
+
+itf_app_data = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/pm_itfd_data.dds"
+	unlocking_technologies = { itf_society_cloud itf_digital_state }
+	ai_weight = { value = 1 }
+}
+
+itf_app_dispatch = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/pm_itfd_learn.dds"
+	unlocking_technologies = { itf_app_data itf_society_foundation_model }
+	ai_weight = { value = 1 }
+}
+
+itf_app_allocation = {
+	era = era_10
+	category = society
+	texture = "gfx/itf/pm_itfd_agi.dds"
+	unlocking_technologies = { itf_app_agent itf_app_dispatch }
+	ai_weight = { value = 1 }
+}
+
+itf_app_agent = {
+	era = era_10
+	category = society
+	texture = "gfx/itf/pm_itf_k5.dds"
+	unlocking_technologies = { itf_society_agi itf_society_app_ops }
+	ai_weight = { value = 1 }
+}
+
+itf_app_retail = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/pm_itf_s2.dds"
+	unlocking_technologies = { itf_society_distributed_computing itf_society_machine_learning itf_mass_market }
+	ai_weight = { value = 1 }
+}
+
+itf_app_store = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/pm_itf_s3.dds"
+	unlocking_technologies = { itf_mass_market itf_society_mobile_internet }
+	ai_weight = { value = 1 }
+}
+
+itf_app_service = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/pm_itf_s4.dds"
+	unlocking_technologies = { itf_society_foundation_model itf_mass_market }
+	ai_weight = { value = 1 }
+}
+
+itf_app_selfservice = {
+	era = era_10
+	category = society
+	texture = "gfx/itf/pm_itf_s5.dds"
+	unlocking_technologies = { itf_app_agent itf_app_service itf_platform }
+	ai_weight = { value = 1 }
+}
+
+itf_app_forms = {
+	era = era_6
+	category = society
+	texture = "gfx/itf/pm_itf_h1.dds"
+	unlocking_technologies = { central_planning itf_society_computer }
+	ai_weight = { value = 1 }
+}
+
+itf_app_rules = {
+	era = era_7
+	category = society
+	texture = "gfx/itf/pm_itf_h2.dds"
+	unlocking_technologies = { itf_app_forms itf_society_expert_system }
+	ai_weight = { value = 1 }
+}
+
+itf_app_tax = {
+	era = era_8
+	category = society
+	texture = "gfx/itf/pm_itf_h3.dds"
+	unlocking_technologies = { itf_app_forms itf_digital_state }
+	ai_weight = { value = 1 }
+}
+
+itf_app_review = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/pm_itf_h4.dds"
+	unlocking_technologies = { itf_app_rules itf_app_tax itf_society_foundation_model itf_liability }
+	ai_weight = { value = 1 }
+}
+
+itf_app_limited = {
+	era = era_10
+	category = society
+	texture = "gfx/itf/pm_itf_h5.dds"
+	unlocking_technologies = { itf_ai_safety itf_app_review }
+	ai_weight = { value = 1 }
+}
+
+itf_app_state = {
+	era = era_10
+	category = society
+	texture = "gfx/itf/pm_itf_h6.dds"
+	unlocking_technologies = { itf_ai_state itf_app_agent itf_app_limited }
+	ai_weight = { value = 1 }
+}
+
+itf_app_campus = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/pm_itf_b3.dds"
+	unlocking_technologies = { itf_society_app_lab itf_society_cloud itf_lifelong }
+	ai_weight = { value = 1 }
+}
+
+itf_app_credit = {
+	era = era_9
+	category = society
+	texture = "gfx/itf/pm_itf_q3.dds"
+	unlocking_technologies = { itf_fintech itf_liability }
+	ai_weight = { value = 1 }
+}

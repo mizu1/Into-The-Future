@@ -1,0 +1,21 @@
+﻿flowcontainer = {
+    name = "widget_je_itfr_receipts"
+    direction = vertical
+    widget = {
+        size = { 498 340 }
+text_single = { using = Font_Size_Small position = { 5 0 } size = { 488 27 } visible = "[Not(GetScriptedGui('itfr_linked').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End))]" raw_text = "[Localize('itfr_ui_off')]" }
+text_single = { using = Font_Size_Small position = { 5 0 } size = { 488 27 } visible = "[GetScriptedGui('itfr_linked').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]" raw_text = "[Localize('itfr_ui_on')]" }
+text_single = { using = Font_Size_Small position = { 5 30 } size = { 488 27 } visible = "[GetScriptedGui('itfr_running').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]" raw_text = "[Localize('itfr_ui_active')]" }
+text_single = { using = Font_Size_Small position = { 5 30 } size = { 488 27 } visible = "[And(Not(GetScriptedGui('itfr_running').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)),Not(GetScriptedGui('itfr_fault').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)))]" raw_text = "[Localize('itfr_ui_inactive')]" }
+text_single = { using = Font_Size_Small position = { 5 30 } size = { 488 27 } visible = "[GetScriptedGui('itfr_fault').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]" raw_text = "[Localize('itfr_ui_fault')]" }
+text_single = { using = Font_Size_Small position = { 5 72 } size = { 488 27 } raw_text = "[Localize('itfr_ui_net')]    £[JournalEntry.GetCountry.MakeScope.Var('itfr_net').GetValue|2]" }
+text_single = { using = Font_Size_Small position = { 5 103 } size = { 488 27 } raw_text = "[Localize('itfr_ui_paid')]    £[JournalEntry.GetCountry.MakeScope.Var('itfr_paid').GetValue|2]" }
+text_single = { using = Font_Size_Small position = { 5 134 } size = { 488 27 } raw_text = "[Localize('itfr_ui_after')]    £[JournalEntry.GetCountry.MakeScope.Var('itfr_after').GetValue|2]" }
+text_single = { using = Font_Size_Small position = { 5 165 } size = { 488 27 } raw_text = "[Localize('itfr_ui_new')]    £[JournalEntry.GetCountry.MakeScope.Var('itfr_new').GetValue|2]" }
+text_single = { using = Font_Size_Small position = { 5 196 } size = { 488 27 } raw_text = "[Localize('itfr_ui_pool')]    £[JournalEntry.GetCountry.MakeScope.Var('itfr_pool').GetValue|2]" }
+text_single = { using = Font_Size_Small position = { 5 234 } size = { 488 27 } raw_text = "[Localize('itfr_ui_help')]" }
+text_single = { using = Font_Size_Small position = { 5 262 } size = { 488 27 } raw_text = "[Localize('itfr_ui_note')]" }
+button_standard = { position = { 5 300 } size = { 235 38 } text = "itfr_ui_start" enabled = "[GetScriptedGui('itfr_start').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]" onclick = "[GetScriptedGui('itfr_start').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]" }
+button_standard = { position = { 254 300 } size = { 235 38 } text = "itfr_ui_stop" enabled = "[GetScriptedGui('itfr_stop').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]" onclick = "[GetScriptedGui('itfr_stop').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]" }
+    }
+}

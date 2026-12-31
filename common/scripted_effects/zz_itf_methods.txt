@@ -1,0 +1,370 @@
+﻿itf_reconcile_methods = {
+	set_variable = itf_in_method_check
+	if = { limit = { has_variable = itf_methods_v140 NOT = { has_variable = itf_methods_v150 } } itf_upgrade_routes = yes }
+	if = {
+		limit = {
+		    has_technology_researched = gantry_cranes
+		    NOT = { has_technology_researched = itf_production_gantry_cranes }
+		}
+		add_technology_researched = itf_production_gantry_cranes
+	}
+	if = {
+		limit = {
+		    has_technology_researched = concrete_dockyards
+		    NOT = { has_technology_researched = itf_production_concrete_dockyards }
+		}
+		add_technology_researched = itf_production_concrete_dockyards
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_systems
+		    NOT = { has_technology_researched = itf_production_systems }
+		}
+		add_technology_researched = itf_production_systems
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_knowledge
+		    NOT = { has_technology_researched = itf_production_knowledge }
+		}
+		add_technology_researched = itf_production_knowledge
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_satnav
+		    NOT = { has_technology_researched = itf_production_satnav }
+		}
+		add_technology_researched = itf_production_satnav
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_trucking
+		    NOT = { has_technology_researched = itf_military_trucking }
+		}
+		add_technology_researched = itf_military_trucking
+	}
+	if = {
+		limit = {
+		    has_technology_researched = combustion_engine
+		    NOT = { has_technology_researched = itf_military_combustion_engine }
+		}
+		add_technology_researched = itf_military_combustion_engine
+	}
+	if = {
+		limit = {
+		    has_technology_researched = radio
+		    NOT = { has_technology_researched = itf_military_radio }
+		}
+		add_technology_researched = itf_military_radio
+	}
+	if = {
+		limit = {
+		    has_technology_researched = steam_turbine
+		    NOT = { has_technology_researched = itf_military_steam_turbine }
+		}
+		add_technology_researched = itf_military_steam_turbine
+	}
+	if = {
+		limit = {
+		    has_technology_researched = compression_ignition
+		    NOT = { has_technology_researched = itf_military_compression_ignition }
+		}
+		add_technology_researched = itf_military_compression_ignition
+	}
+	if = {
+		limit = {
+		    has_technology_researched = rubber_mastication
+		    NOT = { has_technology_researched = itf_military_rubber_mastication }
+		}
+		add_technology_researched = itf_military_rubber_mastication
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_computer
+		    NOT = { has_technology_researched = itf_military_computer }
+		}
+		add_technology_researched = itf_military_computer
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_transistor
+		    NOT = { has_technology_researched = itf_military_transistor }
+		}
+		add_technology_researched = itf_military_transistor
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_fission
+		    NOT = { has_technology_researched = itf_military_fission }
+		}
+		add_technology_researched = itf_military_fission
+	}
+	if = {
+		limit = {
+		    has_technology_researched = plastics
+		    NOT = { has_technology_researched = itf_military_plastics }
+		}
+		add_technology_researched = itf_military_plastics
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_integrated_circuit
+		    NOT = { has_technology_researched = itf_military_integrated_circuit }
+		}
+		add_technology_researched = itf_military_integrated_circuit
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_instrumentation
+		    NOT = { has_technology_researched = itf_military_instrumentation }
+		}
+		add_technology_researched = itf_military_instrumentation
+	}
+	if = {
+		limit = {
+		    has_technology_researched = dynamite
+		    NOT = { has_technology_researched = itf_military_dynamite }
+		}
+		add_technology_researched = itf_military_dynamite
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_cnc
+		    NOT = { has_technology_researched = itf_military_cnc }
+		}
+		add_technology_researched = itf_military_cnc
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_mobile_radio
+		    NOT = { has_technology_researched = itf_military_mobile_radio }
+		}
+		add_technology_researched = itf_military_mobile_radio
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_microprocessor
+		    NOT = { has_technology_researched = itf_military_microprocessor }
+		}
+		add_technology_researched = itf_military_microprocessor
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_switching
+		    NOT = { has_technology_researched = itf_military_switching }
+		}
+		add_technology_researched = itf_military_switching
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_distributed_computing
+		    NOT = { has_technology_researched = itf_military_distributed_computing }
+		}
+		add_technology_researched = itf_military_distributed_computing
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_systems
+		    NOT = { has_technology_researched = itf_military_systems }
+		}
+		add_technology_researched = itf_military_systems
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_industrial_control
+		    NOT = { has_technology_researched = itf_military_industrial_control }
+		}
+		add_technology_researched = itf_military_industrial_control
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_industrial_arm
+		    NOT = { has_technology_researched = itf_military_industrial_arm }
+		}
+		add_technology_researched = itf_military_industrial_arm
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_machine_learning
+		    NOT = { has_technology_researched = itf_military_machine_learning }
+		}
+		add_technology_researched = itf_military_machine_learning
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_compute_cluster
+		    NOT = { has_technology_researched = itf_military_compute_cluster }
+		}
+		add_technology_researched = itf_military_compute_cluster
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_foundation_model
+		    NOT = { has_technology_researched = itf_military_foundation_model }
+		}
+		add_technology_researched = itf_military_foundation_model
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_embodiment
+		    NOT = { has_technology_researched = itf_military_embodiment }
+		}
+		add_technology_researched = itf_military_embodiment
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_liability
+		    NOT = { has_technology_researched = itf_military_liability }
+		}
+		add_technology_researched = itf_military_liability
+	}
+	if = {
+		limit = {
+		    has_technology_researched = electrical_generation
+		    NOT = { has_technology_researched = itf_society_electrical_generation }
+		}
+		add_technology_researched = itf_society_electrical_generation
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_internet
+		    NOT = { has_technology_researched = itf_society_internet }
+		}
+		add_technology_researched = itf_society_internet
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_switching
+		    NOT = { has_technology_researched = itf_society_switching }
+		}
+		add_technology_researched = itf_society_switching
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_distributed_computing
+		    NOT = { has_technology_researched = itf_society_distributed_computing }
+		}
+		add_technology_researched = itf_society_distributed_computing
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_expert_system
+		    NOT = { has_technology_researched = itf_society_expert_system }
+		}
+		add_technology_researched = itf_society_expert_system
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_machine_learning
+		    NOT = { has_technology_researched = itf_society_machine_learning }
+		}
+		add_technology_researched = itf_society_machine_learning
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_deep_learning
+		    NOT = { has_technology_researched = itf_society_deep_learning }
+		}
+		add_technology_researched = itf_society_deep_learning
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_flexible_manufacturing
+		    NOT = { has_technology_researched = itf_society_flexible_manufacturing }
+		}
+		add_technology_researched = itf_society_flexible_manufacturing
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_foundation_model
+		    NOT = { has_technology_researched = itf_society_foundation_model }
+		}
+		add_technology_researched = itf_society_foundation_model
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_computer
+		    NOT = { has_technology_researched = itf_society_computer }
+		}
+		add_technology_researched = itf_society_computer
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_cloud
+		    NOT = { has_technology_researched = itf_society_cloud }
+		}
+		add_technology_researched = itf_society_cloud
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_agi
+		    NOT = { has_technology_researched = itf_society_agi }
+		}
+		add_technology_researched = itf_society_agi
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_app_ops
+		    NOT = { has_technology_researched = itf_society_app_ops }
+		}
+		add_technology_researched = itf_society_app_ops
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_app_agent
+		    NOT = { has_technology_researched = itf_production_app_agent }
+		}
+		add_technology_researched = itf_production_app_agent
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_app_retail
+		    NOT = { has_technology_researched = itf_production_app_retail }
+		}
+		add_technology_researched = itf_production_app_retail
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_mobile_internet
+		    NOT = { has_technology_researched = itf_society_mobile_internet }
+		}
+		add_technology_researched = itf_society_mobile_internet
+	}
+	if = {
+		limit = {
+		    has_technology_researched = analytical_philosophy
+		    NOT = { has_technology_researched = itf_production_analytical_philosophy }
+		}
+		add_technology_researched = itf_production_analytical_philosophy
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_app_lab
+		    NOT = { has_technology_researched = itf_society_app_lab }
+		}
+		add_technology_researched = itf_society_app_lab
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_liability
+		    NOT = { has_technology_researched = itf_production_liability }
+		}
+		add_technology_researched = itf_production_liability
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_app_factory
+		    NOT = { has_technology_researched = itf_military_app_factory }
+		}
+		add_technology_researched = itf_military_app_factory
+	}
+	if = {
+		limit = {
+		    has_technology_researched = itf_vision
+		    NOT = { has_technology_researched = itf_military_vision }
+		}
+		add_technology_researched = itf_military_vision
+	}
+	remove_variable = itf_in_method_check
+	set_variable = itf_methods_v150
+}

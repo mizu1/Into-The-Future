@@ -1,0 +1,27 @@
+﻿itf_grant_industrial_eras = {
+	add_era_researched = era_1
+	add_era_researched = era_2
+	add_era_researched = era_3
+	add_era_researched = era_4
+	add_era_researched = era_5
+	# add_era_researched skips technologies with can_research = no.
+	if = { limit = { NOT = { has_technology_researched = sericulture } } add_technology_researched = sericulture }
+	set_variable = itf_industrial_eras_granted
+}
+
+itf_apply_technology_rule = {
+    if = {
+        limit = { has_game_rule = itf_players }
+        every_country = {
+            limit = { is_player = yes NOT = { has_variable = itf_industrial_eras_granted } }
+            itf_grant_industrial_eras = yes
+        }
+    }
+    else_if = {
+        limit = { has_game_rule = itf_world }
+        every_country = {
+            limit = { NOT = { has_variable = itf_industrial_eras_granted } }
+            itf_grant_industrial_eras = yes
+        }
+    }
+}

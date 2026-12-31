@@ -1,0 +1,5 @@
+﻿lawgroup_itf_liability = {
+	law_group_category = power_structure
+	base_enactment_days = 140
+	ideological_opinion_impact = 0.5
+}

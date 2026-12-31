@@ -1,0 +1,22 @@
+﻿on_game_started = {
+    on_actions = { itf_schedule_technology }
+}
+
+# Some direct starts bypass the lobby. Delay on a country, never on an empty scope.
+itf_schedule_technology = {
+    trigger = { OR = { has_game_rule = itf_players has_game_rule = itf_world } }
+    effect = {
+        random_country = {
+            limit = { is_country_alive = yes }
+            trigger_event = { id = itf_start.1 days = 1 }
+        }
+    }
+}
+
+on_game_started_after_lobby = {
+    on_actions = { itf_start_technology }
+}
+
+itf_start_technology = {
+    effect = { itf_apply_technology_rule = yes }
+}

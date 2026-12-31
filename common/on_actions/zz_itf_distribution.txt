@@ -1,0 +1,37 @@
+﻿on_monthly_pulse_country = { on_actions = { itfd_recheck_dividends itfd_monthly } }
+itfd_recheck_dividends = {
+    trigger = { OR = { has_modifier = itfd_share_topup AND = { has_law = law_type:law_itf_dividend OR = { NOT = { has_technology_researched = central_planning } NOT = { has_technology_researched = modern_financial_instruments } } } } }
+    effect = { itfd_dividends = yes }
+}
+itfd_monthly = {
+    trigger = { OR = { AND = { has_law = law_type:law_itf_services OR = { is_player = yes has_variable = itfd_ready has_building = building_itf_board_center } } has_modifier = itfd_outlay OR = { has_building = building_itf_material_board has_building = building_itfd_life has_building = building_itfd_comfort has_building = building_itfd_reserve has_building = building_itfd_wear } } }
+    effect = { itfd_month = yes }
+}
+on_law_activated = { on_actions = { itfd_law itfd_law_dividend } }
+itfd_law_dividend = {
+    trigger = { law_type = { is_same_law_group_as = law_type:law_itf_dividend } }
+    effect = { owner = { itfd_dividends = yes } }
+}
+itfd_law = {
+    trigger = { law_type = { is_same_law_group_as = law_type:law_itf_services } }
+    effect = { owner = {
+        if = { limit = { NOT = { has_law = law_type:law_itf_services } }
+            itfd_stop = yes
+            every_scope_state = {
+limit = { has_active_building = building_itf_board_center }
+itfd_center_stop = yes
+deactivate_building = { building = building_itf_board_center }
+}
+
+        }
+        else_if = { limit = { is_player = yes in_default = no } itfr_enroll = yes
+if = { limit = { is_player = yes NOT = { has_journal_entry = je_itfd_distribution } }
+add_journal_entry = { type = je_itfd_distribution }
+}
+ itfd_review = yes }
+    } }
+}
+on_country_default = { on_actions = { itfd_default } }
+itfd_default = { trigger = { OR = { has_variable = itfr_active has_variable = itfd_ready has_modifier = itfd_outlay } } effect = { itfd_stop = yes } }
+on_state_owner_change = { on_actions = { itfd_transfer } }
+itfd_transfer = { trigger = { OR = { has_variable = itfd_sampled has_modifier = itfd_benefit has_modifier = itfd_cash } } effect = { itfd_detach = yes } }

@@ -1,0 +1,12 @@
+﻿pmg_itfd_copper = {
+	texture = "gfx/itf/pmg_itfd_copper.dds"
+	production_methods = { pm_itfd_ore_normal pm_itfd_ore_deep pm_itfd_ore_complex }
+}
+pmg_itfd_center = {
+	texture = "gfx/itf/pmg_itfd_center.dds"
+	production_methods = { pm_itfd_sleep pm_itfd_desk pm_itfd_net pm_itfd_data pm_itfd_learn pm_itfd_agi }
+}
+pmg_itfd_maintenance = {
+	texture = "gfx/itf/pmg_itfd_maintenance.dds"
+	production_methods = { pm_itfd_maint_off pm_itfd_maint_hand pm_itfd_maint_mech pm_itfd_maint_ctrl pm_itfd_maint_arms pm_itfd_maint_auto }
+}

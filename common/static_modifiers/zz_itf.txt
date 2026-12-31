@@ -1,0 +1,21 @@
+﻿itf_expand = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	country_minting_mult = 0.2
+	country_loan_interest_rate_mult = 0.1
+	state_tax_collection_mult = -0.03
+}
+itf_reserve = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	country_minting_mult = -0.15
+	country_loan_interest_rate_mult = -0.08
+}
+itf_cut = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	country_loan_interest_rate_mult = -0.2
+	country_minting_mult = -0.05
+}
+itf_raise = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	country_loan_interest_rate_mult = 0.2
+	state_capitalists_investment_pool_efficiency_mult = 0.05
+}

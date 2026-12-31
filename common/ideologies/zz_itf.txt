@@ -1,0 +1,145 @@
+﻿INJECT:ideology_liberal = {
+	lawgroup_governance_principles = {
+		law_itf_synthetic = disapprove
+	}
+	lawgroup_itf_currency = {
+		law_itf_anchor_metal = neutral
+		law_itf_anchor_fiat = strongly_approve
+		law_itf_anchor_power = approve
+		law_itf_anchor_compute = neutral
+		law_itf_anchor_output = neutral
+	}
+	lawgroup_itf_liability = {
+		law_itf_manual = neutral
+		law_itf_review = strongly_approve
+		law_itf_system = approve
+		law_itf_corporate = disapprove
+		law_itf_person = strongly_disapprove
+	}
+	lawgroup_welfare = {
+		law_itf_income_support = strongly_approve
+		law_itf_services = approve
+	}
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}
+INJECT:ideology_proletarian = {
+	lawgroup_governance_principles = {
+		law_itf_synthetic = disapprove
+	}
+	lawgroup_itf_currency = {
+		law_itf_anchor_metal = disapprove
+		law_itf_anchor_fiat = approve
+		law_itf_anchor_power = strongly_approve
+		law_itf_anchor_compute = neutral
+		law_itf_anchor_output = approve
+	}
+	lawgroup_itf_liability = {
+		law_itf_manual = neutral
+		law_itf_review = approve
+		law_itf_system = strongly_approve
+		law_itf_corporate = disapprove
+		law_itf_person = strongly_disapprove
+	}
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = disapprove
+	}
+}
+INJECT:ideology_laissez_faire = {
+	lawgroup_governance_principles = {
+		law_itf_synthetic = approve
+	}
+	lawgroup_itf_currency = {
+		law_itf_anchor_metal = approve
+		law_itf_anchor_fiat = strongly_approve
+		law_itf_anchor_power = neutral
+		law_itf_anchor_compute = approve
+		law_itf_anchor_output = disapprove
+	}
+	lawgroup_itf_liability = {
+		law_itf_manual = neutral
+		law_itf_review = approve
+		law_itf_system = disapprove
+		law_itf_corporate = strongly_approve
+		law_itf_person = approve
+	}
+	lawgroup_welfare = {
+		law_itf_income_support = disapprove
+		law_itf_services = neutral
+	}
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = strongly_disapprove
+	}
+}
+INJECT:ideology_paternalistic = {
+	lawgroup_itf_currency = {
+		law_itf_anchor_metal = strongly_approve
+		law_itf_anchor_fiat = disapprove
+		law_itf_anchor_power = disapprove
+		law_itf_anchor_compute = strongly_disapprove
+		law_itf_anchor_output = strongly_disapprove
+	}
+	lawgroup_itf_liability = {
+		law_itf_manual = strongly_approve
+		law_itf_review = neutral
+		law_itf_system = disapprove
+		law_itf_corporate = disapprove
+		law_itf_person = strongly_disapprove
+	}
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = approve
+	}
+}
+INJECT:ideology_materialist = {
+	lawgroup_governance_principles = {
+		law_itf_synthetic = strongly_approve
+	}
+	lawgroup_itf_currency = {
+		law_itf_anchor_metal = disapprove
+		law_itf_anchor_fiat = neutral
+		law_itf_anchor_power = approve
+		law_itf_anchor_compute = strongly_approve
+		law_itf_anchor_output = strongly_approve
+	}
+	lawgroup_itf_liability = {
+		law_itf_manual = disapprove
+		law_itf_review = neutral
+		law_itf_system = approve
+		law_itf_corporate = neutral
+		law_itf_person = strongly_approve
+	}
+	lawgroup_welfare = {
+		law_itf_income_support = approve
+		law_itf_services = neutral
+	}
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = approve
+	}
+}
+INJECT:ideology_interventionist = {
+	lawgroup_governance_principles = {
+		law_itf_synthetic = approve
+	}
+	lawgroup_itf_currency = {
+		law_itf_anchor_metal = disapprove
+		law_itf_anchor_fiat = strongly_approve
+		law_itf_anchor_power = approve
+		law_itf_anchor_compute = neutral
+		law_itf_anchor_output = strongly_approve
+	}
+	lawgroup_itf_liability = {
+		law_itf_manual = neutral
+		law_itf_review = approve
+		law_itf_system = strongly_approve
+		law_itf_corporate = neutral
+		law_itf_person = disapprove
+	}
+	lawgroup_welfare = {
+		law_itf_income_support = approve
+		law_itf_services = strongly_approve
+	}
+	lawgroup_internal_security = {
+		law_itf_digital_surveillance = approve
+	}
+}

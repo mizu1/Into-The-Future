@@ -1,0 +1,245 @@
+﻿namespace = itf_ai_events
+
+itf_ai_events.1 = {
+	type = country_event
+	placement = ROOT
+	title = itf_ai_events.1.t
+	desc = itf_ai_events.1.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_1.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_technology_researched = itf_foundation_model
+	}
+
+	option = {
+		name = itf_ai_events.1.a
+		hidden_effect = {
+			set_variable = { name = itf_ai_machine_think_stance value = 1 }
+		}
+		ai_chance = { base = 50 }
+	}
+	option = {
+		name = itf_ai_events.1.b
+		default_option = yes
+		hidden_effect = {
+			set_variable = { name = itf_ai_machine_think_stance value = 2 }
+		}
+		ai_chance = { base = 50 }
+	}
+}
+
+itf_ai_events.2 = {
+	type = country_event
+	placement = ROOT
+	title = itf_ai_events.2.t
+	desc = itf_ai_events.2.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_2.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_technology_researched = itf_internet
+	}
+
+	option = {
+		name = itf_ai_events.2.a
+		hidden_effect = {
+			set_variable = { name = itf_ai_open_net_stance value = 1 }
+		}
+		ai_chance = { base = 50 }
+	}
+	option = {
+		name = itf_ai_events.2.b
+		default_option = yes
+		hidden_effect = {
+			set_variable = { name = itf_ai_open_net_stance value = 2 }
+		}
+		ai_chance = { base = 50 }
+	}
+}
+
+itf_ai_events.3 = {
+	type = country_event
+	placement = ROOT
+	title = itf_ai_events.3.t
+	desc = itf_ai_events.3.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_3.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_technology_researched = itf_autonomous_science
+	}
+
+	option = {
+		name = itf_ai_events.3.a
+		hidden_effect = {
+			set_variable = { name = itf_ai_math_knowledge_stance value = 1 }
+		}
+		ai_chance = { base = 50 }
+	}
+	option = {
+		name = itf_ai_events.3.b
+		default_option = yes
+		hidden_effect = {
+			set_variable = { name = itf_ai_math_knowledge_stance value = 2 }
+		}
+		ai_chance = { base = 50 }
+	}
+}
+
+itf_ai_events.4 = {
+	type = country_event
+	placement = ROOT
+	title = itf_ai_events.4.t
+	desc = itf_ai_events.4.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_4.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_technology_researched = itf_autonomous_science
+		has_technology_researched = itf_general_robot
+	}
+
+	option = {
+		name = itf_ai_events.4.a
+		default_option = yes
+		custom_tooltip = itf_ai_events.4.a_tt
+		hidden_effect = {
+			add_modifier = { name = itf_ai_unmanned_lab days = 1825 }
+		}
+	}
+}
+
+itf_ai_events.5 = {
+	type = country_event
+	placement = ROOT
+	title = itf_ai_events.5.t
+	desc = itf_ai_events.5.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_5.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_technology_researched = itf_autonomous_science
+		has_technology_researched = itf_knowledge
+	}
+
+	option = {
+		name = itf_ai_events.5.a
+		hidden_effect = {
+			set_variable = { name = itf_ai_library_stance value = 1 }
+		}
+		ai_chance = { base = 50 }
+	}
+	option = {
+		name = itf_ai_events.5.b
+		default_option = yes
+		hidden_effect = {
+			set_variable = { name = itf_ai_library_stance value = 2 }
+		}
+		ai_chance = { base = 50 }
+	}
+}
+
+itf_ai_events.6 = {
+	type = country_event
+	placement = ROOT
+	title = itf_ai_events.6.t
+	desc = itf_ai_events.6.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_6.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_technology_researched = itf_general_robot
+	}
+
+	option = {
+		name = itf_ai_events.6.a
+		default_option = yes
+		custom_tooltip = itf_ai_events.6.a_tt
+		hidden_effect = {
+			add_modifier = { name = itf_ai_embodied_robot days = 1825 }
+		}
+	}
+}
+
+itf_ai_events.7 = {
+	type = country_event
+	placement = ROOT
+	title = itf_ai_events.7.t
+	desc = itf_ai_events.7.d
+	duration = 3
+	event_image = { texture = "gfx/itf/story_7.dds" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_technology_researched = itf_foundation_model
+		has_technology_researched = itf_cloud
+	}
+
+	option = {
+		name = itf_ai_events.7.a
+		custom_tooltip = itf_ai_events.7.a_tt
+		hidden_effect = {
+			set_variable = { name = itf_ai_abundant_intel_stance value = 1 }
+			add_modifier = { name = itf_ai_abundant_intelligence days = 1825 }
+		}
+		ai_chance = { base = 50 }
+	}
+	option = {
+		name = itf_ai_events.7.b
+		default_option = yes
+		custom_tooltip = itf_ai_events.7.b_tt
+		hidden_effect = {
+			set_variable = { name = itf_ai_abundant_intel_stance value = 2 }
+			add_modifier = { name = itf_ai_abundant_intelligence days = 1825 }
+		}
+		ai_chance = { base = 50 }
+	}
+}
+
+itf_ai_events.8 = {
+	type = country_event
+	placement = ROOT
+	title = itf_ai_events.8.t
+	desc = itf_ai_events.8.d
+	duration = 3
+	event_image = { video = "asia_politician_parliament_motion" }
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	trigger = {
+		has_technology_researched = itf_autonomous_compute
+		has_technology_researched = itf_foundation_model
+	}
+
+	option = {
+		name = itf_ai_events.8.a
+		custom_tooltip = itf_ai_events.8.a_tt
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_technology_researched = itf_agi } }
+				add_technology_progress = { progress = 5000 technology = itf_agi }
+			}
+		}
+		ai_chance = { base = 50 }
+	}
+	option = {
+		name = itf_ai_events.8.b
+		custom_tooltip = itf_ai_events.8.b_tt
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_technology_researched = itf_ai_safety } }
+				add_technology_progress = { progress = 5000 technology = itf_ai_safety }
+			}
+			else = {
+				add_modifier = { name = itf_ai_governance_ready days = 1825 }
+			}
+		}
+		ai_chance = { base = 50 }
+	}
+}

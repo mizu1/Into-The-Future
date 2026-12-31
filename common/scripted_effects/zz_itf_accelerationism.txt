@@ -1,0 +1,73 @@
+﻿itf_roll_accelerationist_leader = {
+	if = {
+		limit = { NOT = { has_ideology = ideology:ideology_accelerationist } }
+		if = {
+			limit = { interest_group ?= { is_interest_group_type = ig_trade_unions } }
+			random_list = {
+				35 = { set_ideology = ideology:ideology_accelerationist }
+				65 = { }
+			}
+		}
+		else_if = {
+			limit = { interest_group ?= { is_interest_group_type = ig_intelligentsia } }
+			random_list = {
+				40 = { set_ideology = ideology:ideology_accelerationist }
+				60 = { }
+			}
+		}
+		else_if = {
+			limit = { interest_group ?= { is_interest_group_type = ig_industrialists } }
+			random_list = {
+				30 = { set_ideology = ideology:ideology_accelerationist }
+				70 = { }
+			}
+		}
+		else_if = {
+			limit = { interest_group ?= { is_interest_group_type = ig_petty_bourgeoisie } }
+			random_list = {
+				20 = { set_ideology = ideology:ideology_accelerationist }
+				80 = { }
+			}
+		}
+		else_if = {
+			limit = { interest_group ?= { is_interest_group_type = ig_rural_folk } }
+			random_list = {
+				10 = { set_ideology = ideology:ideology_accelerationist }
+				90 = { }
+			}
+		}
+		else_if = {
+			limit = { interest_group ?= { is_interest_group_type = ig_armed_forces } }
+			random_list = {
+				10 = { set_ideology = ideology:ideology_accelerationist }
+				90 = { }
+			}
+		}
+		else_if = {
+			limit = { interest_group ?= { is_interest_group_type = ig_landowners } }
+			random_list = {
+				8 = { set_ideology = ideology:ideology_accelerationist }
+				92 = { }
+			}
+		}
+		else_if = {
+			limit = { interest_group ?= { is_interest_group_type = ig_devout } }
+			random_list = {
+				2 = { set_ideology = ideology:ideology_accelerationist }
+				98 = { }
+			}
+		}
+	}
+}
+
+itf_accelerationism_initial = {
+	set_variable = itf_accel_roll_done
+	every_interest_group = { leader ?= { itf_roll_accelerationist_leader = yes } }
+}
+
+itf_accelerationism_month = {
+	if = {
+		limit = { NOT = { has_variable = itf_accel_roll_done } }
+		itf_accelerationism_initial = yes
+	}
+}

@@ -1,0 +1,17 @@
+﻿itf_ai_unmanned_lab = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	country_tech_research_speed_mult = 0.05
+}
+itf_ai_embodied_robot = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	building_throughput_add = 0.03
+}
+itf_ai_abundant_intelligence = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	state_pop_qualifications_mult = 0.05
+}
+itf_ai_governance_ready = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	country_bureaucracy_mult = 0.03
+	country_legitimacy_base_add = 5
+}

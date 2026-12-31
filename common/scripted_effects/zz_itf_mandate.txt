@@ -1,0 +1,2578 @@
+﻿itf_draw_mandates = {
+	ordered_interest_group = {
+		order_by = ig_clout
+		position = 0
+		check_range_bounds = no
+		save_scope_as = itf_sponsor_1
+	}
+	ordered_interest_group = {
+		order_by = ig_clout
+		position = 1
+		check_range_bounds = no
+		save_scope_as = itf_sponsor_2
+	}
+	ordered_interest_group = {
+		order_by = ig_clout
+		position = 2
+		check_range_bounds = no
+		save_scope_as = itf_sponsor_3
+	}
+	if = {
+		limit = { OR = {
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_internationalist } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_particularist } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_isolationist } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_meritocratic } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_colonialist } } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_malthusian } } }
+		}
+		 }
+		random_list = {
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } }
+				set_variable = { name = itf_ballot_1_1 value = 1 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } }
+				set_variable = { name = itf_ballot_1_1 value = 2 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } }
+				set_variable = { name = itf_ballot_1_1 value = 3 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } }
+				set_variable = { name = itf_ballot_1_1 value = 4 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } }
+				set_variable = { name = itf_ballot_1_1 value = 5 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } }
+				set_variable = { name = itf_ballot_1_1 value = 6 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } }
+				set_variable = { name = itf_ballot_1_1 value = 7 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } }
+				set_variable = { name = itf_ballot_1_1 value = 8 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } }
+				set_variable = { name = itf_ballot_1_1 value = 9 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } }
+				set_variable = { name = itf_ballot_1_1 value = 10 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } }
+				set_variable = { name = itf_ballot_1_1 value = 11 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } }
+				set_variable = { name = itf_ballot_1_1 value = 12 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } }
+				set_variable = { name = itf_ballot_1_1 value = 13 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } }
+				set_variable = { name = itf_ballot_1_1 value = 14 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } }
+				set_variable = { name = itf_ballot_1_1 value = 15 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_internationalist } } }
+				set_variable = { name = itf_ballot_1_1 value = 16 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } }
+				set_variable = { name = itf_ballot_1_1 value = 17 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_particularist } } }
+				set_variable = { name = itf_ballot_1_1 value = 18 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_isolationist } } }
+				set_variable = { name = itf_ballot_1_1 value = 19 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } }
+				set_variable = { name = itf_ballot_1_1 value = 20 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_meritocratic } } }
+				set_variable = { name = itf_ballot_1_1 value = 21 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_colonialist } } }
+				set_variable = { name = itf_ballot_1_1 value = 22 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_malthusian } } }
+				set_variable = { name = itf_ballot_1_1 value = 23 }
+			}
+		}
+	}
+	else = {
+		set_variable = { name = itf_ballot_1_1 value = 24 }
+	}
+	if = {
+		limit = { OR = {
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } NOR = { var:itf_ballot_1_1 = 1 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } NOR = { var:itf_ballot_1_1 = 2 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } NOR = { var:itf_ballot_1_1 = 3 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } NOR = { var:itf_ballot_1_1 = 4 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } NOR = { var:itf_ballot_1_1 = 5 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } NOR = { var:itf_ballot_1_1 = 6 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } NOR = { var:itf_ballot_1_1 = 7 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } NOR = { var:itf_ballot_1_1 = 8 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } NOR = { var:itf_ballot_1_1 = 9 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } NOR = { var:itf_ballot_1_1 = 10 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } NOR = { var:itf_ballot_1_1 = 11 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } NOR = { var:itf_ballot_1_1 = 12 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } NOR = { var:itf_ballot_1_1 = 13 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } NOR = { var:itf_ballot_1_1 = 14 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } NOR = { var:itf_ballot_1_1 = 15 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_internationalist } } NOR = { var:itf_ballot_1_1 = 16 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } NOR = { var:itf_ballot_1_1 = 17 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_particularist } } NOR = { var:itf_ballot_1_1 = 18 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_isolationist } } NOR = { var:itf_ballot_1_1 = 19 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } NOR = { var:itf_ballot_1_1 = 20 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_meritocratic } } NOR = { var:itf_ballot_1_1 = 21 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_colonialist } } NOR = { var:itf_ballot_1_1 = 22 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_malthusian } } NOR = { var:itf_ballot_1_1 = 23 } }
+		}
+		 }
+		random_list = {
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } NOR = { var:itf_ballot_1_1 = 1 } }
+				set_variable = { name = itf_ballot_1_2 value = 1 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } NOR = { var:itf_ballot_1_1 = 2 } }
+				set_variable = { name = itf_ballot_1_2 value = 2 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } NOR = { var:itf_ballot_1_1 = 3 } }
+				set_variable = { name = itf_ballot_1_2 value = 3 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } NOR = { var:itf_ballot_1_1 = 4 } }
+				set_variable = { name = itf_ballot_1_2 value = 4 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } NOR = { var:itf_ballot_1_1 = 5 } }
+				set_variable = { name = itf_ballot_1_2 value = 5 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } NOR = { var:itf_ballot_1_1 = 6 } }
+				set_variable = { name = itf_ballot_1_2 value = 6 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } NOR = { var:itf_ballot_1_1 = 7 } }
+				set_variable = { name = itf_ballot_1_2 value = 7 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } NOR = { var:itf_ballot_1_1 = 8 } }
+				set_variable = { name = itf_ballot_1_2 value = 8 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } NOR = { var:itf_ballot_1_1 = 9 } }
+				set_variable = { name = itf_ballot_1_2 value = 9 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } NOR = { var:itf_ballot_1_1 = 10 } }
+				set_variable = { name = itf_ballot_1_2 value = 10 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } NOR = { var:itf_ballot_1_1 = 11 } }
+				set_variable = { name = itf_ballot_1_2 value = 11 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } NOR = { var:itf_ballot_1_1 = 12 } }
+				set_variable = { name = itf_ballot_1_2 value = 12 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } NOR = { var:itf_ballot_1_1 = 13 } }
+				set_variable = { name = itf_ballot_1_2 value = 13 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } NOR = { var:itf_ballot_1_1 = 14 } }
+				set_variable = { name = itf_ballot_1_2 value = 14 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } NOR = { var:itf_ballot_1_1 = 15 } }
+				set_variable = { name = itf_ballot_1_2 value = 15 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_internationalist } } NOR = { var:itf_ballot_1_1 = 16 } }
+				set_variable = { name = itf_ballot_1_2 value = 16 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } NOR = { var:itf_ballot_1_1 = 17 } }
+				set_variable = { name = itf_ballot_1_2 value = 17 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_particularist } } NOR = { var:itf_ballot_1_1 = 18 } }
+				set_variable = { name = itf_ballot_1_2 value = 18 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_isolationist } } NOR = { var:itf_ballot_1_1 = 19 } }
+				set_variable = { name = itf_ballot_1_2 value = 19 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } NOR = { var:itf_ballot_1_1 = 20 } }
+				set_variable = { name = itf_ballot_1_2 value = 20 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_meritocratic } } NOR = { var:itf_ballot_1_1 = 21 } }
+				set_variable = { name = itf_ballot_1_2 value = 21 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_colonialist } } NOR = { var:itf_ballot_1_1 = 22 } }
+				set_variable = { name = itf_ballot_1_2 value = 22 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_malthusian } } NOR = { var:itf_ballot_1_1 = 23 } }
+				set_variable = { name = itf_ballot_1_2 value = 23 }
+			}
+		}
+	}
+	else = {
+		set_variable = { name = itf_ballot_1_2 value = var:itf_ballot_1_1 }
+	}
+	if = {
+		limit = { OR = {
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } NOR = { var:itf_ballot_1_1 = 1 var:itf_ballot_1_2 = 1 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } NOR = { var:itf_ballot_1_1 = 2 var:itf_ballot_1_2 = 2 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } NOR = { var:itf_ballot_1_1 = 3 var:itf_ballot_1_2 = 3 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } NOR = { var:itf_ballot_1_1 = 4 var:itf_ballot_1_2 = 4 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } NOR = { var:itf_ballot_1_1 = 5 var:itf_ballot_1_2 = 5 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } NOR = { var:itf_ballot_1_1 = 6 var:itf_ballot_1_2 = 6 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } NOR = { var:itf_ballot_1_1 = 7 var:itf_ballot_1_2 = 7 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } NOR = { var:itf_ballot_1_1 = 8 var:itf_ballot_1_2 = 8 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } NOR = { var:itf_ballot_1_1 = 9 var:itf_ballot_1_2 = 9 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } NOR = { var:itf_ballot_1_1 = 10 var:itf_ballot_1_2 = 10 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } NOR = { var:itf_ballot_1_1 = 11 var:itf_ballot_1_2 = 11 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } NOR = { var:itf_ballot_1_1 = 12 var:itf_ballot_1_2 = 12 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } NOR = { var:itf_ballot_1_1 = 13 var:itf_ballot_1_2 = 13 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } NOR = { var:itf_ballot_1_1 = 14 var:itf_ballot_1_2 = 14 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } NOR = { var:itf_ballot_1_1 = 15 var:itf_ballot_1_2 = 15 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_internationalist } } NOR = { var:itf_ballot_1_1 = 16 var:itf_ballot_1_2 = 16 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } NOR = { var:itf_ballot_1_1 = 17 var:itf_ballot_1_2 = 17 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_particularist } } NOR = { var:itf_ballot_1_1 = 18 var:itf_ballot_1_2 = 18 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_isolationist } } NOR = { var:itf_ballot_1_1 = 19 var:itf_ballot_1_2 = 19 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } NOR = { var:itf_ballot_1_1 = 20 var:itf_ballot_1_2 = 20 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_meritocratic } } NOR = { var:itf_ballot_1_1 = 21 var:itf_ballot_1_2 = 21 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_colonialist } } NOR = { var:itf_ballot_1_1 = 22 var:itf_ballot_1_2 = 22 } }
+			AND = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_malthusian } } NOR = { var:itf_ballot_1_1 = 23 var:itf_ballot_1_2 = 23 } }
+		}
+		 }
+		random_list = {
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } NOR = { var:itf_ballot_1_1 = 1 var:itf_ballot_1_2 = 1 } }
+				set_variable = { name = itf_ballot_1_3 value = 1 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } NOR = { var:itf_ballot_1_1 = 2 var:itf_ballot_1_2 = 2 } }
+				set_variable = { name = itf_ballot_1_3 value = 2 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } NOR = { var:itf_ballot_1_1 = 3 var:itf_ballot_1_2 = 3 } }
+				set_variable = { name = itf_ballot_1_3 value = 3 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } NOR = { var:itf_ballot_1_1 = 4 var:itf_ballot_1_2 = 4 } }
+				set_variable = { name = itf_ballot_1_3 value = 4 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } NOR = { var:itf_ballot_1_1 = 5 var:itf_ballot_1_2 = 5 } }
+				set_variable = { name = itf_ballot_1_3 value = 5 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } NOR = { var:itf_ballot_1_1 = 6 var:itf_ballot_1_2 = 6 } }
+				set_variable = { name = itf_ballot_1_3 value = 6 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } NOR = { var:itf_ballot_1_1 = 7 var:itf_ballot_1_2 = 7 } }
+				set_variable = { name = itf_ballot_1_3 value = 7 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } NOR = { var:itf_ballot_1_1 = 8 var:itf_ballot_1_2 = 8 } }
+				set_variable = { name = itf_ballot_1_3 value = 8 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } NOR = { var:itf_ballot_1_1 = 9 var:itf_ballot_1_2 = 9 } }
+				set_variable = { name = itf_ballot_1_3 value = 9 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } NOR = { var:itf_ballot_1_1 = 10 var:itf_ballot_1_2 = 10 } }
+				set_variable = { name = itf_ballot_1_3 value = 10 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } NOR = { var:itf_ballot_1_1 = 11 var:itf_ballot_1_2 = 11 } }
+				set_variable = { name = itf_ballot_1_3 value = 11 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } NOR = { var:itf_ballot_1_1 = 12 var:itf_ballot_1_2 = 12 } }
+				set_variable = { name = itf_ballot_1_3 value = 12 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } NOR = { var:itf_ballot_1_1 = 13 var:itf_ballot_1_2 = 13 } }
+				set_variable = { name = itf_ballot_1_3 value = 13 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } NOR = { var:itf_ballot_1_1 = 14 var:itf_ballot_1_2 = 14 } }
+				set_variable = { name = itf_ballot_1_3 value = 14 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } NOR = { var:itf_ballot_1_1 = 15 var:itf_ballot_1_2 = 15 } }
+				set_variable = { name = itf_ballot_1_3 value = 15 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_internationalist } } NOR = { var:itf_ballot_1_1 = 16 var:itf_ballot_1_2 = 16 } }
+				set_variable = { name = itf_ballot_1_3 value = 16 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } NOR = { var:itf_ballot_1_1 = 17 var:itf_ballot_1_2 = 17 } }
+				set_variable = { name = itf_ballot_1_3 value = 17 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_particularist } } NOR = { var:itf_ballot_1_1 = 18 var:itf_ballot_1_2 = 18 } }
+				set_variable = { name = itf_ballot_1_3 value = 18 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_isolationist } } NOR = { var:itf_ballot_1_1 = 19 var:itf_ballot_1_2 = 19 } }
+				set_variable = { name = itf_ballot_1_3 value = 19 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } NOR = { var:itf_ballot_1_1 = 20 var:itf_ballot_1_2 = 20 } }
+				set_variable = { name = itf_ballot_1_3 value = 20 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_meritocratic } } NOR = { var:itf_ballot_1_1 = 21 var:itf_ballot_1_2 = 21 } }
+				set_variable = { name = itf_ballot_1_3 value = 21 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_colonialist } } NOR = { var:itf_ballot_1_1 = 22 var:itf_ballot_1_2 = 22 } }
+				set_variable = { name = itf_ballot_1_3 value = 22 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_1 = { OR = { has_ideology = ideology:ideology_malthusian } } NOR = { var:itf_ballot_1_1 = 23 var:itf_ballot_1_2 = 23 } }
+				set_variable = { name = itf_ballot_1_3 value = 23 }
+			}
+		}
+	}
+	else = {
+		set_variable = { name = itf_ballot_1_3 value = var:itf_ballot_1_1 }
+	}
+	if = {
+		limit = { OR = {
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_internationalist } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_particularist } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_isolationist } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_meritocratic } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_colonialist } } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_malthusian } } }
+		}
+		 }
+		random_list = {
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } }
+				set_variable = { name = itf_ballot_2_1 value = 1 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } }
+				set_variable = { name = itf_ballot_2_1 value = 2 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } }
+				set_variable = { name = itf_ballot_2_1 value = 3 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } }
+				set_variable = { name = itf_ballot_2_1 value = 4 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } }
+				set_variable = { name = itf_ballot_2_1 value = 5 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } }
+				set_variable = { name = itf_ballot_2_1 value = 6 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } }
+				set_variable = { name = itf_ballot_2_1 value = 7 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } }
+				set_variable = { name = itf_ballot_2_1 value = 8 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } }
+				set_variable = { name = itf_ballot_2_1 value = 9 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } }
+				set_variable = { name = itf_ballot_2_1 value = 10 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } }
+				set_variable = { name = itf_ballot_2_1 value = 11 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } }
+				set_variable = { name = itf_ballot_2_1 value = 12 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } }
+				set_variable = { name = itf_ballot_2_1 value = 13 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } }
+				set_variable = { name = itf_ballot_2_1 value = 14 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } }
+				set_variable = { name = itf_ballot_2_1 value = 15 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_internationalist } } }
+				set_variable = { name = itf_ballot_2_1 value = 16 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } }
+				set_variable = { name = itf_ballot_2_1 value = 17 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_particularist } } }
+				set_variable = { name = itf_ballot_2_1 value = 18 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_isolationist } } }
+				set_variable = { name = itf_ballot_2_1 value = 19 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } }
+				set_variable = { name = itf_ballot_2_1 value = 20 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_meritocratic } } }
+				set_variable = { name = itf_ballot_2_1 value = 21 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_colonialist } } }
+				set_variable = { name = itf_ballot_2_1 value = 22 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_malthusian } } }
+				set_variable = { name = itf_ballot_2_1 value = 23 }
+			}
+		}
+	}
+	else = {
+		set_variable = { name = itf_ballot_2_1 value = 24 }
+	}
+	if = {
+		limit = { OR = {
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } NOR = { var:itf_ballot_2_1 = 1 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } NOR = { var:itf_ballot_2_1 = 2 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } NOR = { var:itf_ballot_2_1 = 3 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } NOR = { var:itf_ballot_2_1 = 4 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } NOR = { var:itf_ballot_2_1 = 5 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } NOR = { var:itf_ballot_2_1 = 6 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } NOR = { var:itf_ballot_2_1 = 7 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } NOR = { var:itf_ballot_2_1 = 8 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } NOR = { var:itf_ballot_2_1 = 9 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } NOR = { var:itf_ballot_2_1 = 10 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } NOR = { var:itf_ballot_2_1 = 11 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } NOR = { var:itf_ballot_2_1 = 12 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } NOR = { var:itf_ballot_2_1 = 13 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } NOR = { var:itf_ballot_2_1 = 14 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } NOR = { var:itf_ballot_2_1 = 15 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_internationalist } } NOR = { var:itf_ballot_2_1 = 16 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } NOR = { var:itf_ballot_2_1 = 17 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_particularist } } NOR = { var:itf_ballot_2_1 = 18 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_isolationist } } NOR = { var:itf_ballot_2_1 = 19 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } NOR = { var:itf_ballot_2_1 = 20 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_meritocratic } } NOR = { var:itf_ballot_2_1 = 21 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_colonialist } } NOR = { var:itf_ballot_2_1 = 22 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_malthusian } } NOR = { var:itf_ballot_2_1 = 23 } }
+		}
+		 }
+		random_list = {
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } NOR = { var:itf_ballot_2_1 = 1 } }
+				set_variable = { name = itf_ballot_2_2 value = 1 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } NOR = { var:itf_ballot_2_1 = 2 } }
+				set_variable = { name = itf_ballot_2_2 value = 2 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } NOR = { var:itf_ballot_2_1 = 3 } }
+				set_variable = { name = itf_ballot_2_2 value = 3 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } NOR = { var:itf_ballot_2_1 = 4 } }
+				set_variable = { name = itf_ballot_2_2 value = 4 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } NOR = { var:itf_ballot_2_1 = 5 } }
+				set_variable = { name = itf_ballot_2_2 value = 5 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } NOR = { var:itf_ballot_2_1 = 6 } }
+				set_variable = { name = itf_ballot_2_2 value = 6 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } NOR = { var:itf_ballot_2_1 = 7 } }
+				set_variable = { name = itf_ballot_2_2 value = 7 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } NOR = { var:itf_ballot_2_1 = 8 } }
+				set_variable = { name = itf_ballot_2_2 value = 8 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } NOR = { var:itf_ballot_2_1 = 9 } }
+				set_variable = { name = itf_ballot_2_2 value = 9 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } NOR = { var:itf_ballot_2_1 = 10 } }
+				set_variable = { name = itf_ballot_2_2 value = 10 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } NOR = { var:itf_ballot_2_1 = 11 } }
+				set_variable = { name = itf_ballot_2_2 value = 11 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } NOR = { var:itf_ballot_2_1 = 12 } }
+				set_variable = { name = itf_ballot_2_2 value = 12 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } NOR = { var:itf_ballot_2_1 = 13 } }
+				set_variable = { name = itf_ballot_2_2 value = 13 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } NOR = { var:itf_ballot_2_1 = 14 } }
+				set_variable = { name = itf_ballot_2_2 value = 14 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } NOR = { var:itf_ballot_2_1 = 15 } }
+				set_variable = { name = itf_ballot_2_2 value = 15 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_internationalist } } NOR = { var:itf_ballot_2_1 = 16 } }
+				set_variable = { name = itf_ballot_2_2 value = 16 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } NOR = { var:itf_ballot_2_1 = 17 } }
+				set_variable = { name = itf_ballot_2_2 value = 17 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_particularist } } NOR = { var:itf_ballot_2_1 = 18 } }
+				set_variable = { name = itf_ballot_2_2 value = 18 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_isolationist } } NOR = { var:itf_ballot_2_1 = 19 } }
+				set_variable = { name = itf_ballot_2_2 value = 19 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } NOR = { var:itf_ballot_2_1 = 20 } }
+				set_variable = { name = itf_ballot_2_2 value = 20 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_meritocratic } } NOR = { var:itf_ballot_2_1 = 21 } }
+				set_variable = { name = itf_ballot_2_2 value = 21 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_colonialist } } NOR = { var:itf_ballot_2_1 = 22 } }
+				set_variable = { name = itf_ballot_2_2 value = 22 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_malthusian } } NOR = { var:itf_ballot_2_1 = 23 } }
+				set_variable = { name = itf_ballot_2_2 value = 23 }
+			}
+		}
+	}
+	else = {
+		set_variable = { name = itf_ballot_2_2 value = var:itf_ballot_2_1 }
+	}
+	if = {
+		limit = { OR = {
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } NOR = { var:itf_ballot_2_1 = 1 var:itf_ballot_2_2 = 1 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } NOR = { var:itf_ballot_2_1 = 2 var:itf_ballot_2_2 = 2 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } NOR = { var:itf_ballot_2_1 = 3 var:itf_ballot_2_2 = 3 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } NOR = { var:itf_ballot_2_1 = 4 var:itf_ballot_2_2 = 4 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } NOR = { var:itf_ballot_2_1 = 5 var:itf_ballot_2_2 = 5 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } NOR = { var:itf_ballot_2_1 = 6 var:itf_ballot_2_2 = 6 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } NOR = { var:itf_ballot_2_1 = 7 var:itf_ballot_2_2 = 7 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } NOR = { var:itf_ballot_2_1 = 8 var:itf_ballot_2_2 = 8 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } NOR = { var:itf_ballot_2_1 = 9 var:itf_ballot_2_2 = 9 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } NOR = { var:itf_ballot_2_1 = 10 var:itf_ballot_2_2 = 10 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } NOR = { var:itf_ballot_2_1 = 11 var:itf_ballot_2_2 = 11 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } NOR = { var:itf_ballot_2_1 = 12 var:itf_ballot_2_2 = 12 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } NOR = { var:itf_ballot_2_1 = 13 var:itf_ballot_2_2 = 13 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } NOR = { var:itf_ballot_2_1 = 14 var:itf_ballot_2_2 = 14 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } NOR = { var:itf_ballot_2_1 = 15 var:itf_ballot_2_2 = 15 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_internationalist } } NOR = { var:itf_ballot_2_1 = 16 var:itf_ballot_2_2 = 16 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } NOR = { var:itf_ballot_2_1 = 17 var:itf_ballot_2_2 = 17 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_particularist } } NOR = { var:itf_ballot_2_1 = 18 var:itf_ballot_2_2 = 18 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_isolationist } } NOR = { var:itf_ballot_2_1 = 19 var:itf_ballot_2_2 = 19 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } NOR = { var:itf_ballot_2_1 = 20 var:itf_ballot_2_2 = 20 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_meritocratic } } NOR = { var:itf_ballot_2_1 = 21 var:itf_ballot_2_2 = 21 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_colonialist } } NOR = { var:itf_ballot_2_1 = 22 var:itf_ballot_2_2 = 22 } }
+			AND = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_malthusian } } NOR = { var:itf_ballot_2_1 = 23 var:itf_ballot_2_2 = 23 } }
+		}
+		 }
+		random_list = {
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } NOR = { var:itf_ballot_2_1 = 1 var:itf_ballot_2_2 = 1 } }
+				set_variable = { name = itf_ballot_2_3 value = 1 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } NOR = { var:itf_ballot_2_1 = 2 var:itf_ballot_2_2 = 2 } }
+				set_variable = { name = itf_ballot_2_3 value = 2 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } NOR = { var:itf_ballot_2_1 = 3 var:itf_ballot_2_2 = 3 } }
+				set_variable = { name = itf_ballot_2_3 value = 3 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } NOR = { var:itf_ballot_2_1 = 4 var:itf_ballot_2_2 = 4 } }
+				set_variable = { name = itf_ballot_2_3 value = 4 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } NOR = { var:itf_ballot_2_1 = 5 var:itf_ballot_2_2 = 5 } }
+				set_variable = { name = itf_ballot_2_3 value = 5 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } NOR = { var:itf_ballot_2_1 = 6 var:itf_ballot_2_2 = 6 } }
+				set_variable = { name = itf_ballot_2_3 value = 6 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } NOR = { var:itf_ballot_2_1 = 7 var:itf_ballot_2_2 = 7 } }
+				set_variable = { name = itf_ballot_2_3 value = 7 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } NOR = { var:itf_ballot_2_1 = 8 var:itf_ballot_2_2 = 8 } }
+				set_variable = { name = itf_ballot_2_3 value = 8 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } NOR = { var:itf_ballot_2_1 = 9 var:itf_ballot_2_2 = 9 } }
+				set_variable = { name = itf_ballot_2_3 value = 9 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } NOR = { var:itf_ballot_2_1 = 10 var:itf_ballot_2_2 = 10 } }
+				set_variable = { name = itf_ballot_2_3 value = 10 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } NOR = { var:itf_ballot_2_1 = 11 var:itf_ballot_2_2 = 11 } }
+				set_variable = { name = itf_ballot_2_3 value = 11 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } NOR = { var:itf_ballot_2_1 = 12 var:itf_ballot_2_2 = 12 } }
+				set_variable = { name = itf_ballot_2_3 value = 12 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } NOR = { var:itf_ballot_2_1 = 13 var:itf_ballot_2_2 = 13 } }
+				set_variable = { name = itf_ballot_2_3 value = 13 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } NOR = { var:itf_ballot_2_1 = 14 var:itf_ballot_2_2 = 14 } }
+				set_variable = { name = itf_ballot_2_3 value = 14 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } NOR = { var:itf_ballot_2_1 = 15 var:itf_ballot_2_2 = 15 } }
+				set_variable = { name = itf_ballot_2_3 value = 15 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_internationalist } } NOR = { var:itf_ballot_2_1 = 16 var:itf_ballot_2_2 = 16 } }
+				set_variable = { name = itf_ballot_2_3 value = 16 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } NOR = { var:itf_ballot_2_1 = 17 var:itf_ballot_2_2 = 17 } }
+				set_variable = { name = itf_ballot_2_3 value = 17 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_particularist } } NOR = { var:itf_ballot_2_1 = 18 var:itf_ballot_2_2 = 18 } }
+				set_variable = { name = itf_ballot_2_3 value = 18 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_isolationist } } NOR = { var:itf_ballot_2_1 = 19 var:itf_ballot_2_2 = 19 } }
+				set_variable = { name = itf_ballot_2_3 value = 19 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } NOR = { var:itf_ballot_2_1 = 20 var:itf_ballot_2_2 = 20 } }
+				set_variable = { name = itf_ballot_2_3 value = 20 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_meritocratic } } NOR = { var:itf_ballot_2_1 = 21 var:itf_ballot_2_2 = 21 } }
+				set_variable = { name = itf_ballot_2_3 value = 21 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_colonialist } } NOR = { var:itf_ballot_2_1 = 22 var:itf_ballot_2_2 = 22 } }
+				set_variable = { name = itf_ballot_2_3 value = 22 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_2 = { OR = { has_ideology = ideology:ideology_malthusian } } NOR = { var:itf_ballot_2_1 = 23 var:itf_ballot_2_2 = 23 } }
+				set_variable = { name = itf_ballot_2_3 value = 23 }
+			}
+		}
+	}
+	else = {
+		set_variable = { name = itf_ballot_2_3 value = var:itf_ballot_2_1 }
+	}
+	if = {
+		limit = { OR = {
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_internationalist } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_particularist } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_isolationist } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_meritocratic } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_colonialist } } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_malthusian } } }
+		}
+		 }
+		random_list = {
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } }
+				set_variable = { name = itf_ballot_3_1 value = 1 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } }
+				set_variable = { name = itf_ballot_3_1 value = 2 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } }
+				set_variable = { name = itf_ballot_3_1 value = 3 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } }
+				set_variable = { name = itf_ballot_3_1 value = 4 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } }
+				set_variable = { name = itf_ballot_3_1 value = 5 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } }
+				set_variable = { name = itf_ballot_3_1 value = 6 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } }
+				set_variable = { name = itf_ballot_3_1 value = 7 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } }
+				set_variable = { name = itf_ballot_3_1 value = 8 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } }
+				set_variable = { name = itf_ballot_3_1 value = 9 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } }
+				set_variable = { name = itf_ballot_3_1 value = 10 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } }
+				set_variable = { name = itf_ballot_3_1 value = 11 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } }
+				set_variable = { name = itf_ballot_3_1 value = 12 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } }
+				set_variable = { name = itf_ballot_3_1 value = 13 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } }
+				set_variable = { name = itf_ballot_3_1 value = 14 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } }
+				set_variable = { name = itf_ballot_3_1 value = 15 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_internationalist } } }
+				set_variable = { name = itf_ballot_3_1 value = 16 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } }
+				set_variable = { name = itf_ballot_3_1 value = 17 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_particularist } } }
+				set_variable = { name = itf_ballot_3_1 value = 18 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_isolationist } } }
+				set_variable = { name = itf_ballot_3_1 value = 19 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } }
+				set_variable = { name = itf_ballot_3_1 value = 20 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_meritocratic } } }
+				set_variable = { name = itf_ballot_3_1 value = 21 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_colonialist } } }
+				set_variable = { name = itf_ballot_3_1 value = 22 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_malthusian } } }
+				set_variable = { name = itf_ballot_3_1 value = 23 }
+			}
+		}
+	}
+	else = {
+		set_variable = { name = itf_ballot_3_1 value = 24 }
+	}
+	if = {
+		limit = { OR = {
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } NOR = { var:itf_ballot_3_1 = 1 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } NOR = { var:itf_ballot_3_1 = 2 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } NOR = { var:itf_ballot_3_1 = 3 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } NOR = { var:itf_ballot_3_1 = 4 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } NOR = { var:itf_ballot_3_1 = 5 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } NOR = { var:itf_ballot_3_1 = 6 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } NOR = { var:itf_ballot_3_1 = 7 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } NOR = { var:itf_ballot_3_1 = 8 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } NOR = { var:itf_ballot_3_1 = 9 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } NOR = { var:itf_ballot_3_1 = 10 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } NOR = { var:itf_ballot_3_1 = 11 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } NOR = { var:itf_ballot_3_1 = 12 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } NOR = { var:itf_ballot_3_1 = 13 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } NOR = { var:itf_ballot_3_1 = 14 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } NOR = { var:itf_ballot_3_1 = 15 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_internationalist } } NOR = { var:itf_ballot_3_1 = 16 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } NOR = { var:itf_ballot_3_1 = 17 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_particularist } } NOR = { var:itf_ballot_3_1 = 18 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_isolationist } } NOR = { var:itf_ballot_3_1 = 19 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } NOR = { var:itf_ballot_3_1 = 20 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_meritocratic } } NOR = { var:itf_ballot_3_1 = 21 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_colonialist } } NOR = { var:itf_ballot_3_1 = 22 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_malthusian } } NOR = { var:itf_ballot_3_1 = 23 } }
+		}
+		 }
+		random_list = {
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } NOR = { var:itf_ballot_3_1 = 1 } }
+				set_variable = { name = itf_ballot_3_2 value = 1 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } NOR = { var:itf_ballot_3_1 = 2 } }
+				set_variable = { name = itf_ballot_3_2 value = 2 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } NOR = { var:itf_ballot_3_1 = 3 } }
+				set_variable = { name = itf_ballot_3_2 value = 3 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } NOR = { var:itf_ballot_3_1 = 4 } }
+				set_variable = { name = itf_ballot_3_2 value = 4 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } NOR = { var:itf_ballot_3_1 = 5 } }
+				set_variable = { name = itf_ballot_3_2 value = 5 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } NOR = { var:itf_ballot_3_1 = 6 } }
+				set_variable = { name = itf_ballot_3_2 value = 6 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } NOR = { var:itf_ballot_3_1 = 7 } }
+				set_variable = { name = itf_ballot_3_2 value = 7 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } NOR = { var:itf_ballot_3_1 = 8 } }
+				set_variable = { name = itf_ballot_3_2 value = 8 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } NOR = { var:itf_ballot_3_1 = 9 } }
+				set_variable = { name = itf_ballot_3_2 value = 9 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } NOR = { var:itf_ballot_3_1 = 10 } }
+				set_variable = { name = itf_ballot_3_2 value = 10 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } NOR = { var:itf_ballot_3_1 = 11 } }
+				set_variable = { name = itf_ballot_3_2 value = 11 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } NOR = { var:itf_ballot_3_1 = 12 } }
+				set_variable = { name = itf_ballot_3_2 value = 12 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } NOR = { var:itf_ballot_3_1 = 13 } }
+				set_variable = { name = itf_ballot_3_2 value = 13 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } NOR = { var:itf_ballot_3_1 = 14 } }
+				set_variable = { name = itf_ballot_3_2 value = 14 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } NOR = { var:itf_ballot_3_1 = 15 } }
+				set_variable = { name = itf_ballot_3_2 value = 15 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_internationalist } } NOR = { var:itf_ballot_3_1 = 16 } }
+				set_variable = { name = itf_ballot_3_2 value = 16 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } NOR = { var:itf_ballot_3_1 = 17 } }
+				set_variable = { name = itf_ballot_3_2 value = 17 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_particularist } } NOR = { var:itf_ballot_3_1 = 18 } }
+				set_variable = { name = itf_ballot_3_2 value = 18 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_isolationist } } NOR = { var:itf_ballot_3_1 = 19 } }
+				set_variable = { name = itf_ballot_3_2 value = 19 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } NOR = { var:itf_ballot_3_1 = 20 } }
+				set_variable = { name = itf_ballot_3_2 value = 20 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_meritocratic } } NOR = { var:itf_ballot_3_1 = 21 } }
+				set_variable = { name = itf_ballot_3_2 value = 21 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_colonialist } } NOR = { var:itf_ballot_3_1 = 22 } }
+				set_variable = { name = itf_ballot_3_2 value = 22 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_malthusian } } NOR = { var:itf_ballot_3_1 = 23 } }
+				set_variable = { name = itf_ballot_3_2 value = 23 }
+			}
+		}
+	}
+	else = {
+		set_variable = { name = itf_ballot_3_2 value = var:itf_ballot_3_1 }
+	}
+	if = {
+		limit = { OR = {
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } NOR = { var:itf_ballot_3_1 = 1 var:itf_ballot_3_2 = 1 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } NOR = { var:itf_ballot_3_1 = 2 var:itf_ballot_3_2 = 2 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } NOR = { var:itf_ballot_3_1 = 3 var:itf_ballot_3_2 = 3 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } NOR = { var:itf_ballot_3_1 = 4 var:itf_ballot_3_2 = 4 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } NOR = { var:itf_ballot_3_1 = 5 var:itf_ballot_3_2 = 5 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } NOR = { var:itf_ballot_3_1 = 6 var:itf_ballot_3_2 = 6 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } NOR = { var:itf_ballot_3_1 = 7 var:itf_ballot_3_2 = 7 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } NOR = { var:itf_ballot_3_1 = 8 var:itf_ballot_3_2 = 8 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } NOR = { var:itf_ballot_3_1 = 9 var:itf_ballot_3_2 = 9 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } NOR = { var:itf_ballot_3_1 = 10 var:itf_ballot_3_2 = 10 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } NOR = { var:itf_ballot_3_1 = 11 var:itf_ballot_3_2 = 11 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } NOR = { var:itf_ballot_3_1 = 12 var:itf_ballot_3_2 = 12 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } NOR = { var:itf_ballot_3_1 = 13 var:itf_ballot_3_2 = 13 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } NOR = { var:itf_ballot_3_1 = 14 var:itf_ballot_3_2 = 14 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } NOR = { var:itf_ballot_3_1 = 15 var:itf_ballot_3_2 = 15 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_internationalist } } NOR = { var:itf_ballot_3_1 = 16 var:itf_ballot_3_2 = 16 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } NOR = { var:itf_ballot_3_1 = 17 var:itf_ballot_3_2 = 17 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_particularist } } NOR = { var:itf_ballot_3_1 = 18 var:itf_ballot_3_2 = 18 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_isolationist } } NOR = { var:itf_ballot_3_1 = 19 var:itf_ballot_3_2 = 19 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } NOR = { var:itf_ballot_3_1 = 20 var:itf_ballot_3_2 = 20 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_meritocratic } } NOR = { var:itf_ballot_3_1 = 21 var:itf_ballot_3_2 = 21 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_colonialist } } NOR = { var:itf_ballot_3_1 = 22 var:itf_ballot_3_2 = 22 } }
+			AND = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_malthusian } } NOR = { var:itf_ballot_3_1 = 23 var:itf_ballot_3_2 = 23 } }
+		}
+		 }
+		random_list = {
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_jingoist has_ideology = ideology:ideology_militant has_ideology = ideology:ideology_military_absolutist has_ideology = ideology:ideology_sikh_militancy } } NOR = { var:itf_ballot_3_1 = 1 var:itf_ballot_3_2 = 1 } }
+				set_variable = { name = itf_ballot_3_3 value = 1 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_defensist has_ideology = ideology:ideology_disciplinarian } } NOR = { var:itf_ballot_3_1 = 2 var:itf_ballot_3_2 = 2 } }
+				set_variable = { name = itf_ballot_3_3 value = 2 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_loyalist has_ideology = ideology:ideology_patriotic has_ideology = ideology:ideology_sovereignist has_ideology = ideology:ideology_austrian_hegemony } } NOR = { var:itf_ballot_3_1 = 3 var:itf_ballot_3_2 = 3 } }
+				set_variable = { name = itf_ballot_3_3 value = 3 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_paternalistic has_ideology = ideology:ideology_republican_paternalistic has_ideology = ideology:ideology_scholar_paternalistic has_ideology = ideology:ideology_junker_paternalistic has_ideology = ideology:ideology_bakufu has_ideology = ideology:ideology_japan_paternalistic has_ideology = ideology:ideology_papal_paternalistic has_ideology = ideology:ideology_confucian } } NOR = { var:itf_ballot_3_1 = 4 var:itf_ballot_3_2 = 4 } }
+				set_variable = { name = itf_ballot_3_3 value = 4 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_hierarchic has_ideology = ideology:ideology_oligarchic has_ideology = ideology:ideology_patriarchal has_ideology = ideology:ideology_russian_patriarchal has_ideology = ideology:ideology_japan_hierarchic has_ideology = ideology:ideology_japan_hierarchic_2 has_ideology = ideology:ideology_tsarist has_ideology = ideology:ideology_autocratic has_ideology = ideology:ideology_magnatial has_ideology = ideology:ideology_pro_slavery has_ideology = ideology:ideology_pro_slavery_colonial } } NOR = { var:itf_ballot_3_1 = 5 var:itf_ballot_3_2 = 5 } }
+				set_variable = { name = itf_ballot_3_3 value = 5 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_pious has_ideology = ideology:ideology_spiritual has_ideology = ideology:ideology_ibadi_imamate has_ideology = ideology:ideology_orthodox_patriarch has_ideology = ideology:ideology_oriental_orthodox_patriarch has_ideology = ideology:ideology_russian_patriarch has_ideology = ideology:ideology_heavenly_kingdom_theocratic } } NOR = { var:itf_ballot_3_1 = 6 var:itf_ballot_3_2 = 6 } }
+				set_variable = { name = itf_ballot_3_3 value = 6 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_moralist has_ideology = ideology:ideology_montenegrin_moralist has_ideology = ideology:ideology_papal_moralist has_ideology = ideology:ideology_shinto_moralist has_ideology = ideology:ideology_buddhist_moralist has_ideology = ideology:ideology_hindu_moralist has_ideology = ideology:ideology_hindu_moralist_british_india has_ideology = ideology:ideology_sikh_moralist } } NOR = { var:itf_ballot_3_1 = 7 var:itf_ballot_3_2 = 7 } }
+				set_variable = { name = itf_ballot_3_3 value = 7 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_laissez_faire has_ideology = ideology:ideology_individualist has_ideology = ideology:ideology_liberal_modern } } NOR = { var:itf_ballot_3_1 = 8 var:itf_ballot_3_2 = 8 } }
+				set_variable = { name = itf_ballot_3_3 value = 8 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_plutocratic has_ideology = ideology:ideology_mercantile has_ideology = ideology:ideology_materialist has_ideology = ideology:ideology_enclavist } } NOR = { var:itf_ballot_3_1 = 9 var:itf_ballot_3_2 = 9 } }
+				set_variable = { name = itf_ballot_3_3 value = 9 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_interventionist has_ideology = ideology:ideology_corporatist has_ideology = ideology:ideology_managerial has_ideology = ideology:ideology_regenerator } } NOR = { var:itf_ballot_3_1 = 10 var:itf_ballot_3_2 = 10 } }
+				set_variable = { name = itf_ballot_3_3 value = 10 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_liberal has_ideology = ideology:ideology_constitutionalist has_ideology = ideology:ideology_republican has_ideology = ideology:ideology_ilustrado has_ideology = ideology:ideology_liberal_praetorian has_ideology = ideology:ideology_ibadi_shura } } NOR = { var:itf_ballot_3_1 = 11 var:itf_ballot_3_2 = 11 } }
+				set_variable = { name = itf_ballot_3_3 value = 11 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_anti_clerical has_ideology = ideology:ideology_utilitarian_millian has_ideology = ideology:ideology_rangaku has_ideology = ideology:ideology_technocratic has_ideology = ideology:ideology_modernizer } } NOR = { var:itf_ballot_3_1 = 12 var:itf_ballot_3_2 = 12 } }
+				set_variable = { name = itf_ballot_3_3 value = 12 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_anti_slavery has_ideology = ideology:ideology_feminist_ig has_ideology = ideology:ideology_egalitarian has_ideology = ideology:ideology_egalitarian_modern has_ideology = ideology:ideology_universalist has_ideology = ideology:ideology_universalist_modern has_ideology = ideology:ideology_patriarchal_suffrage } } NOR = { var:itf_ballot_3_1 = 13 var:itf_ballot_3_2 = 13 } }
+				set_variable = { name = itf_ballot_3_3 value = 13 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_itf_universal_security has_ideology = ideology:ideology_proletarian has_ideology = ideology:ideology_communist } } NOR = { var:itf_ballot_3_1 = 14 var:itf_ballot_3_2 = 14 } }
+				set_variable = { name = itf_ballot_3_3 value = 14 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_populist has_ideology = ideology:ideology_cartist } } NOR = { var:itf_ballot_3_1 = 15 var:itf_ballot_3_2 = 15 } }
+				set_variable = { name = itf_ballot_3_3 value = 15 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_internationalist } } NOR = { var:itf_ballot_3_1 = 16 var:itf_ballot_3_2 = 16 } }
+				set_variable = { name = itf_ballot_3_3 value = 16 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_agrarian has_ideology = ideology:ideology_agrarian_jeffersonian } } NOR = { var:itf_ballot_3_1 = 17 var:itf_ballot_3_2 = 17 } }
+				set_variable = { name = itf_ballot_3_3 value = 17 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_particularist } } NOR = { var:itf_ballot_3_1 = 18 var:itf_ballot_3_2 = 18 } }
+				set_variable = { name = itf_ballot_3_3 value = 18 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_isolationist } } NOR = { var:itf_ballot_3_1 = 19 var:itf_ballot_3_2 = 19 } }
+				set_variable = { name = itf_ballot_3_3 value = 19 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_reactionary has_ideology = ideology:ideology_conservative_praetorian has_ideology = ideology:ideology_caudillismo has_ideology = ideology:ideology_moderantist has_ideology = ideology:ideology_carlist_ig has_ideology = ideology:ideology_carlist_ig_2 } } NOR = { var:itf_ballot_3_1 = 20 var:itf_ballot_3_2 = 20 } }
+				set_variable = { name = itf_ballot_3_3 value = 20 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_meritocratic } } NOR = { var:itf_ballot_3_1 = 21 var:itf_ballot_3_2 = 21 } }
+				set_variable = { name = itf_ballot_3_3 value = 21 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_colonialist } } NOR = { var:itf_ballot_3_1 = 22 var:itf_ballot_3_2 = 22 } }
+				set_variable = { name = itf_ballot_3_3 value = 22 }
+			}
+			1 = {
+				trigger = { scope:itf_sponsor_3 = { OR = { has_ideology = ideology:ideology_malthusian } } NOR = { var:itf_ballot_3_1 = 23 var:itf_ballot_3_2 = 23 } }
+				set_variable = { name = itf_ballot_3_3 value = 23 }
+			}
+		}
+	}
+	else = {
+		set_variable = { name = itf_ballot_3_3 value = var:itf_ballot_3_1 }
+	}
+}
+
+itf_clear_mandates = {
+	remove_variable = itf_ballot_1_1
+	remove_variable = itf_ballot_1_2
+	remove_variable = itf_ballot_1_3
+	remove_variable = itf_ballot_2_1
+	remove_variable = itf_ballot_2_2
+	remove_variable = itf_ballot_2_3
+	remove_variable = itf_ballot_3_1
+	remove_variable = itf_ballot_3_2
+	remove_variable = itf_ballot_3_3
+	remove_variable = itf_ballot_open
+	set_variable = { name = itf_ballot_pause days = 365 }
+}
+
+itf_install_machine_1 = {
+	create_character = {
+	    first_name = itf_ai_name
+	    last_name = itf_ai_model_1
+	    age = 35
+	    interest_group = scope:itf_sponsor_1
+	    ideology = ideology_moderate
+	    save_scope_as = itf_elected
+	    on_created = {
+	        set_variable = itf_machine_ruler
+            set_variable = itf_portrait_1
+	        set_character_as_ruler = yes
+	    }
+	}
+	if = {
+		limit = { var:itf_ballot_1_1 = 1 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_1
+			set_ideology = ideology:ideology_jingoist_leader
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 2 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_2
+			set_ideology = ideology:ideology_authoritarian
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 3 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_3
+			set_ideology = ideology:ideology_royalist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 4 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_4
+			set_ideology = ideology:ideology_traditionalist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 5 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_5
+			set_ideology = ideology:ideology_authoritarian
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 6 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_6
+			set_ideology = ideology:ideology_theocrat
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 7 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_7
+			set_ideology = ideology:ideology_traditionalist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 8 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_8
+			set_ideology = ideology:ideology_market_liberal
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 9 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_9
+			set_ideology = ideology:ideology_market_liberal
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 10 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_10
+			set_ideology = ideology:ideology_protectionist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 11 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_11
+			set_ideology = ideology:ideology_liberal_leader
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 12 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_12
+			set_ideology = ideology:ideology_positivist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 13 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_13
+			set_ideology = ideology:ideology_humanitarian
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 14 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_14
+			set_ideology = ideology:ideology_state_socialist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 15 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_15
+			set_ideology = ideology:ideology_radical
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 16 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_16
+			set_ideology = ideology:ideology_pacifist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 17 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_17
+			set_ideology = ideology:ideology_land_reformer
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 18 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_18
+			set_ideology = ideology:ideology_reformer
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 19 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_19
+			set_ideology = ideology:ideology_protectionist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 20 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_20
+			set_ideology = ideology:ideology_authoritarian
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 21 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_21
+			set_ideology = ideology:ideology_positivist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 22 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_22
+			set_ideology = ideology:ideology_jingoist_leader
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 23 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_23
+			set_ideology = ideology:ideology_moderate
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_1 = 24 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_24
+			set_ideology = ideology:ideology_moderate
+		}
+	}
+	if = {
+		limit = { var:itf_ballot_2_1 = 1 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_1
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 2 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_2
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 3 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_3
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 4 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_4
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 5 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_5
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 6 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_6
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 7 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_7
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 8 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_8
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 9 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_9
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 10 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_10
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 11 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_11
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 12 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_12
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 13 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_13
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 14 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_14
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 15 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_15
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 16 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_16
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 17 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_17
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 18 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_18
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 19 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_19
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 20 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_20
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 21 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_21
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 22 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_22
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 23 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_23
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_1 = 24 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_24
+		}
+	}
+	if = {
+		limit = { var:itf_ballot_3_1 = 1 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_1
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 2 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_2
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 3 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_3
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 4 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_4
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 5 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_5
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 6 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_6
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 7 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_7
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 8 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_8
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 9 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_9
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 10 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_10
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 11 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_11
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 12 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_12
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 13 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_13
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 14 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_14
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 15 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_15
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 16 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_16
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 17 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_17
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 18 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_18
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 19 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_19
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 20 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_20
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 21 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_21
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 22 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_22
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 23 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_23
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_1 = 24 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_24
+		}
+	}
+	itf_clear_mandates = yes
+}
+
+itf_install_machine_2 = {
+	create_character = {
+	    first_name = itf_ai_name
+	    last_name = itf_ai_model_2
+	    age = 35
+	    interest_group = scope:itf_sponsor_2
+	    ideology = ideology_moderate
+	    save_scope_as = itf_elected
+	    on_created = {
+	        set_variable = itf_machine_ruler
+            set_variable = itf_portrait_2
+	        set_character_as_ruler = yes
+	    }
+	}
+	if = {
+		limit = { var:itf_ballot_1_2 = 1 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_1
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 2 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_2
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 3 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_3
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 4 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_4
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 5 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_5
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 6 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_6
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 7 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_7
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 8 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_8
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 9 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_9
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 10 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_10
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 11 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_11
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 12 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_12
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 13 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_13
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 14 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_14
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 15 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_15
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 16 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_16
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 17 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_17
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 18 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_18
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 19 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_19
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 20 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_20
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 21 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_21
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 22 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_22
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 23 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_23
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_2 = 24 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_24
+		}
+	}
+	if = {
+		limit = { var:itf_ballot_2_2 = 1 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_1
+			set_ideology = ideology:ideology_jingoist_leader
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 2 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_2
+			set_ideology = ideology:ideology_authoritarian
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 3 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_3
+			set_ideology = ideology:ideology_royalist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 4 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_4
+			set_ideology = ideology:ideology_traditionalist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 5 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_5
+			set_ideology = ideology:ideology_authoritarian
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 6 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_6
+			set_ideology = ideology:ideology_theocrat
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 7 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_7
+			set_ideology = ideology:ideology_traditionalist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 8 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_8
+			set_ideology = ideology:ideology_market_liberal
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 9 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_9
+			set_ideology = ideology:ideology_market_liberal
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 10 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_10
+			set_ideology = ideology:ideology_protectionist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 11 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_11
+			set_ideology = ideology:ideology_liberal_leader
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 12 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_12
+			set_ideology = ideology:ideology_positivist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 13 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_13
+			set_ideology = ideology:ideology_humanitarian
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 14 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_14
+			set_ideology = ideology:ideology_state_socialist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 15 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_15
+			set_ideology = ideology:ideology_radical
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 16 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_16
+			set_ideology = ideology:ideology_pacifist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 17 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_17
+			set_ideology = ideology:ideology_land_reformer
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 18 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_18
+			set_ideology = ideology:ideology_reformer
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 19 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_19
+			set_ideology = ideology:ideology_protectionist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 20 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_20
+			set_ideology = ideology:ideology_authoritarian
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 21 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_21
+			set_ideology = ideology:ideology_positivist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 22 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_22
+			set_ideology = ideology:ideology_jingoist_leader
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 23 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_23
+			set_ideology = ideology:ideology_moderate
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_2 = 24 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_24
+			set_ideology = ideology:ideology_moderate
+		}
+	}
+	if = {
+		limit = { var:itf_ballot_3_2 = 1 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_1
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 2 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_2
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 3 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_3
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 4 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_4
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 5 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_5
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 6 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_6
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 7 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_7
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 8 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_8
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 9 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_9
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 10 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_10
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 11 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_11
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 12 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_12
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 13 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_13
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 14 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_14
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 15 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_15
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 16 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_16
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 17 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_17
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 18 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_18
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 19 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_19
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 20 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_20
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 21 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_21
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 22 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_22
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 23 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_23
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_2 = 24 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_24
+		}
+	}
+	itf_clear_mandates = yes
+}
+
+itf_install_machine_3 = {
+	create_character = {
+	    first_name = itf_ai_name
+	    last_name = itf_ai_model_3
+	    age = 35
+	    interest_group = scope:itf_sponsor_3
+	    ideology = ideology_moderate
+	    save_scope_as = itf_elected
+	    on_created = {
+	        set_variable = itf_machine_ruler
+            set_variable = itf_portrait_3
+	        set_character_as_ruler = yes
+	    }
+	}
+	if = {
+		limit = { var:itf_ballot_1_3 = 1 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_1
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 2 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_2
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 3 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_3
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 4 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_4
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 5 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_5
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 6 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_6
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 7 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_7
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 8 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_8
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 9 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_9
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 10 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_10
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 11 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_11
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 12 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_12
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 13 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_13
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 14 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_14
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 15 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_15
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 16 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_16
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 17 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_17
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 18 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_18
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 19 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_19
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 20 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_20
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 21 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_21
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 22 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_22
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 23 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_23
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_1_3 = 24 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_1_24
+		}
+	}
+	if = {
+		limit = { var:itf_ballot_2_3 = 1 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_1
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 2 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_2
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 3 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_3
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 4 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_4
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 5 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_5
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 6 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_6
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 7 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_7
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 8 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_8
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 9 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_9
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 10 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_10
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 11 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_11
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 12 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_12
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 13 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_13
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 14 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_14
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 15 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_15
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 16 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_16
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 17 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_17
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 18 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_18
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 19 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_19
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 20 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_20
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 21 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_21
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 22 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_22
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 23 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_23
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_2_3 = 24 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_2_24
+		}
+	}
+	if = {
+		limit = { var:itf_ballot_3_3 = 1 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_1
+			set_ideology = ideology:ideology_jingoist_leader
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 2 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_2
+			set_ideology = ideology:ideology_authoritarian
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 3 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_3
+			set_ideology = ideology:ideology_royalist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 4 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_4
+			set_ideology = ideology:ideology_traditionalist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 5 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_5
+			set_ideology = ideology:ideology_authoritarian
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 6 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_6
+			set_ideology = ideology:ideology_theocrat
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 7 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_7
+			set_ideology = ideology:ideology_traditionalist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 8 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_8
+			set_ideology = ideology:ideology_market_liberal
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 9 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_9
+			set_ideology = ideology:ideology_market_liberal
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 10 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_10
+			set_ideology = ideology:ideology_protectionist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 11 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_11
+			set_ideology = ideology:ideology_liberal_leader
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 12 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_12
+			set_ideology = ideology:ideology_positivist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 13 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_13
+			set_ideology = ideology:ideology_humanitarian
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 14 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_14
+			set_ideology = ideology:ideology_state_socialist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 15 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_15
+			set_ideology = ideology:ideology_radical
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 16 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_16
+			set_ideology = ideology:ideology_pacifist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 17 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_17
+			set_ideology = ideology:ideology_land_reformer
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 18 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_18
+			set_ideology = ideology:ideology_reformer
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 19 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_19
+			set_ideology = ideology:ideology_protectionist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 20 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_20
+			set_ideology = ideology:ideology_authoritarian
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 21 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_21
+			set_ideology = ideology:ideology_positivist
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 22 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_22
+			set_ideology = ideology:ideology_jingoist_leader
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 23 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_23
+			set_ideology = ideology:ideology_moderate
+		}
+	}
+	else_if = {
+		limit = { var:itf_ballot_3_3 = 24 }
+		scope:itf_elected ?= {
+			add_trait = itf_mandate_3_24
+			set_ideology = ideology:ideology_moderate
+		}
+	}
+	itf_clear_mandates = yes
+}

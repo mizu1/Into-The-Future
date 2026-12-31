@@ -1,0 +1,211 @@
+﻿itf_clear_backing = {
+	if = { limit = { has_modifier = itf_cover_metal_0 } remove_modifier = itf_cover_metal_0 }
+	if = { limit = { has_modifier = itf_cover_metal_1 } remove_modifier = itf_cover_metal_1 }
+	if = { limit = { has_modifier = itf_cover_metal_2 } remove_modifier = itf_cover_metal_2 }
+	if = { limit = { has_modifier = itf_cover_metal_3 } remove_modifier = itf_cover_metal_3 }
+	if = { limit = { has_modifier = itf_cover_fiat_0 } remove_modifier = itf_cover_fiat_0 }
+	if = { limit = { has_modifier = itf_cover_fiat_1 } remove_modifier = itf_cover_fiat_1 }
+	if = { limit = { has_modifier = itf_cover_fiat_2 } remove_modifier = itf_cover_fiat_2 }
+	if = { limit = { has_modifier = itf_cover_fiat_3 } remove_modifier = itf_cover_fiat_3 }
+	if = { limit = { has_modifier = itf_cover_power_0 } remove_modifier = itf_cover_power_0 }
+	if = { limit = { has_modifier = itf_cover_power_1 } remove_modifier = itf_cover_power_1 }
+	if = { limit = { has_modifier = itf_cover_power_2 } remove_modifier = itf_cover_power_2 }
+	if = { limit = { has_modifier = itf_cover_power_3 } remove_modifier = itf_cover_power_3 }
+	if = { limit = { has_modifier = itf_cover_compute_0 } remove_modifier = itf_cover_compute_0 }
+	if = { limit = { has_modifier = itf_cover_compute_1 } remove_modifier = itf_cover_compute_1 }
+	if = { limit = { has_modifier = itf_cover_compute_2 } remove_modifier = itf_cover_compute_2 }
+	if = { limit = { has_modifier = itf_cover_compute_3 } remove_modifier = itf_cover_compute_3 }
+	if = { limit = { has_modifier = itf_cover_output_0 } remove_modifier = itf_cover_output_0 }
+	if = { limit = { has_modifier = itf_cover_output_1 } remove_modifier = itf_cover_output_1 }
+	if = { limit = { has_modifier = itf_cover_output_2 } remove_modifier = itf_cover_output_2 }
+	if = { limit = { has_modifier = itf_cover_output_3 } remove_modifier = itf_cover_output_3 }
+}
+itf_update_backing = {
+	if = {
+		limit = { has_law = law_type:law_itf_anchor_metal }
+		set_variable = { name = itf_coverage value = itf_ratio_metal }
+		if = {
+			limit = { var:itf_coverage < 0.45 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_metal_0 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_metal_0 }
+			}
+		}
+		else_if = {
+			limit = { var:itf_coverage < 0.85 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_metal_1 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_metal_1 }
+			}
+		}
+		else_if = {
+			limit = { var:itf_coverage < 1.2 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_metal_2 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_metal_2 }
+			}
+		}
+		else = {
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_metal_3 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_metal_3 }
+			}
+		}
+	}
+	else_if = {
+		limit = { has_law = law_type:law_itf_anchor_fiat }
+		set_variable = { name = itf_coverage value = itf_ratio_fiat }
+		if = {
+			limit = { var:itf_coverage < 0.45 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_fiat_0 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_fiat_0 }
+			}
+		}
+		else_if = {
+			limit = { var:itf_coverage < 0.85 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_fiat_1 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_fiat_1 }
+			}
+		}
+		else_if = {
+			limit = { var:itf_coverage < 1.2 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_fiat_2 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_fiat_2 }
+			}
+		}
+		else = {
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_fiat_3 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_fiat_3 }
+			}
+		}
+	}
+	else_if = {
+		limit = { has_law = law_type:law_itf_anchor_power }
+		set_variable = { name = itf_coverage value = itf_ratio_power }
+		if = {
+			limit = { var:itf_coverage < 0.45 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_power_0 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_power_0 }
+			}
+		}
+		else_if = {
+			limit = { var:itf_coverage < 0.85 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_power_1 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_power_1 }
+			}
+		}
+		else_if = {
+			limit = { var:itf_coverage < 1.2 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_power_2 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_power_2 }
+			}
+		}
+		else = {
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_power_3 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_power_3 }
+			}
+		}
+	}
+	else_if = {
+		limit = { has_law = law_type:law_itf_anchor_compute }
+		set_variable = { name = itf_coverage value = itf_ratio_compute }
+		if = {
+			limit = { var:itf_coverage < 0.45 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_compute_0 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_compute_0 }
+			}
+		}
+		else_if = {
+			limit = { var:itf_coverage < 0.85 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_compute_1 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_compute_1 }
+			}
+		}
+		else_if = {
+			limit = { var:itf_coverage < 1.2 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_compute_2 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_compute_2 }
+			}
+		}
+		else = {
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_compute_3 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_compute_3 }
+			}
+		}
+	}
+	else_if = {
+		limit = { has_law = law_type:law_itf_anchor_output }
+		set_variable = { name = itf_coverage value = itf_ratio_output }
+		if = {
+			limit = { var:itf_coverage < 0.45 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_output_0 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_output_0 }
+			}
+		}
+		else_if = {
+			limit = { var:itf_coverage < 0.85 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_output_1 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_output_1 }
+			}
+		}
+		else_if = {
+			limit = { var:itf_coverage < 1.2 }
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_output_2 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_output_2 }
+			}
+		}
+		else = {
+			if = {
+				limit = { NOT = { has_modifier = itf_cover_output_3 } }
+				itf_clear_backing = yes
+				add_modifier = { name = itf_cover_output_3 }
+			}
+		}
+	}
+}
+itf_check_axes = {
+	if = {
+		limit = { NOR = { has_law = law_type:law_itf_anchor_metal has_law = law_type:law_itf_anchor_fiat has_law = law_type:law_itf_anchor_power has_law = law_type:law_itf_anchor_compute has_law = law_type:law_itf_anchor_output } }
+		activate_law = law_type:law_itf_anchor_metal
+	}
+	if = {
+		limit = { exists = ruler ruler ?= { has_variable = itf_machine_ruler } NOT = { has_law = law_type:law_itf_synthetic has_law = law_type:law_itf_person } }
+		ruler = { retire_character = yes }
+		if = { limit = { has_variable = itf_synthetic_seen } remove_variable = itf_synthetic_seen }
+	}
+	itf_update_backing = yes
+}

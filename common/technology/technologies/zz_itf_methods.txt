@@ -1,0 +1,944 @@
+﻿itf_gate_d2 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_integrated_circuit.dds"
+	can_research = no
+	# requires: itf_computer itf_integrated_circuit
+	ai_weight = { value = 0 }
+}
+itf_gate_d4 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_vision.dds"
+	can_research = no
+	# requires: itf_distributed_computing itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_r3 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_embodiment.dds"
+	can_research = no
+	# requires: itf_distributed_computing itf_embodiment
+	ai_weight = { value = 0 }
+}
+itf_gate_k4 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_autonomous_compute.dds"
+	can_research = no
+	# requires: itf_autonomous_compute itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_a0 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_deep_learning.dds"
+	can_research = no
+	# requires: itf_deep_learning itf_distributed_computing
+	ai_weight = { value = 0 }
+}
+itf_gate_e1 = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_gas_turbine.dds"
+	can_research = no
+	# requires: itf_gas_turbine oil_turbine
+	ai_weight = { value = 0 }
+}
+itf_gate_e2 = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_fission.dds"
+	can_research = no
+	# requires: itf_fission oil_turbine
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_e3 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_solar.dds"
+	can_research = no
+	# requires: itf_computer itf_solar oil_turbine
+	ai_weight = { value = 0 }
+}
+itf_gate_g1 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_smart_grid.dds"
+	can_research = no
+	# requires: itf_gas_turbine itf_smart_grid oil_turbine
+	ai_weight = { value = 0 }
+}
+itf_gate_g2 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_smart_grid.dds"
+	can_research = no
+	# requires: itf_fission itf_smart_grid oil_turbine
+	ai_weight = { value = 0 }
+}
+itf_gate_g3 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_smart_grid.dds"
+	can_research = no
+	# requires: itf_smart_grid itf_solar oil_turbine
+	ai_weight = { value = 0 }
+}
+itf_gate_pg1 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_smart_grid.dds"
+	can_research = no
+	# requires: itf_gas_turbine itf_industrial_arm itf_industrial_control itf_instrumentation itf_machine_learning itf_smart_grid oil_turbine
+	ai_weight = { value = 0 }
+}
+itf_gate_pg2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_gas_turbine itf_general_robot itf_instrumentation itf_liability itf_machine_learning itf_smart_grid itf_vision oil_turbine
+	ai_weight = { value = 0 }
+}
+itf_gate_pn1 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_smart_grid.dds"
+	can_research = no
+	# requires: itf_fission itf_industrial_arm itf_industrial_control itf_instrumentation itf_machine_learning itf_smart_grid oil_turbine
+	ai_weight = { value = 0 }
+}
+itf_gate_pn2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_fission itf_general_robot itf_instrumentation itf_liability itf_machine_learning itf_smart_grid itf_vision oil_turbine
+	ai_weight = { value = 0 }
+}
+itf_gate_ps1 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_smart_grid.dds"
+	can_research = no
+	# requires: itf_industrial_arm itf_industrial_control itf_instrumentation itf_machine_learning itf_smart_grid itf_solar oil_turbine
+	ai_weight = { value = 0 }
+}
+itf_gate_ps2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_general_robot itf_instrumentation itf_liability itf_machine_learning itf_smart_grid itf_solar itf_vision oil_turbine
+	ai_weight = { value = 0 }
+}
+itf_gate_f1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_industrial_arm.dds"
+	can_research = no
+	# requires: conveyors itf_industrial_arm
+	ai_weight = { value = 0 }
+}
+itf_gate_f2 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_flexible_manufacturing.dds"
+	can_research = no
+	# requires: conveyors itf_flexible_manufacturing
+	ai_weight = { value = 0 }
+}
+itf_gate_f3 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: conveyors itf_general_robot itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_s1 = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_mass_market.dds"
+	can_research = no
+	# requires: electrical_generation elevator itf_mass_market
+	ai_weight = { value = 0 }
+}
+itf_gate_s2 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_distributed_computing.dds"
+	can_research = no
+	# requires: elevator itf_distributed_computing itf_machine_learning itf_mass_market
+	ai_weight = { value = 0 }
+}
+itf_gate_s3 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_mobile_internet.dds"
+	can_research = no
+	# requires: elevator itf_mass_market itf_mobile_internet
+	ai_weight = { value = 0 }
+}
+itf_gate_s4 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_foundation_model.dds"
+	can_research = no
+	# requires: elevator itf_foundation_model itf_mass_market
+	ai_weight = { value = 0 }
+}
+itf_gate_s5 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_agi.dds"
+	can_research = no
+	# requires: elevator itf_agi itf_liability itf_mass_market
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_v1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_postindustrial.dds"
+	can_research = no
+	# requires: electrical_generation itf_postindustrial
+	ai_weight = { value = 0 }
+}
+itf_gate_v2 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_platform.dds"
+	can_research = no
+	# requires: itf_computer itf_platform itf_postindustrial
+	ai_weight = { value = 0 }
+}
+itf_gate_v3 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_agi.dds"
+	can_research = no
+	# requires: itf_agi itf_liability itf_platform itf_postindustrial
+	ai_weight = { value = 0 }
+}
+itf_gate_h1 = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_computer.dds"
+	can_research = no
+	# requires: central_planning itf_computer
+	ai_weight = { value = 0 }
+}
+itf_gate_h2 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_expert_system.dds"
+	can_research = no
+	# requires: central_planning itf_expert_system
+	ai_weight = { value = 0 }
+}
+itf_gate_h3 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_digital_state.dds"
+	can_research = no
+	# requires: central_planning itf_computer itf_digital_state
+	ai_weight = { value = 0 }
+}
+itf_gate_h4 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_algorithms.dds"
+	can_research = no
+	# requires: central_planning itf_algorithms itf_foundation_model itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_h5 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_ai_safety.dds"
+	can_research = no
+	# requires: central_planning itf_ai_safety itf_algorithms itf_foundation_model itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_h6 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_agi.dds"
+	can_research = no
+	# requires: central_planning itf_agi itf_ai_state itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_b1 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_distributed_computing.dds"
+	can_research = no
+	# requires: analytical_philosophy itf_distributed_computing
+	ai_weight = { value = 0 }
+}
+itf_gate_b2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_autonomous_science.dds"
+	can_research = no
+	# requires: analytical_philosophy itf_autonomous_science itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_q3 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_fintech.dds"
+	can_research = no
+	# requires: itf_fintech itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_q4 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_ai_finance.dds"
+	can_research = no
+	# requires: itf_ai_finance itf_foundation_model itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_t1 = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_cnc.dds"
+	can_research = no
+	# requires: itf_cnc vulcanization
+	ai_weight = { value = 0 }
+}
+itf_gate_t2 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_vision.dds"
+	can_research = no
+	# requires: itf_cnc itf_distributed_computing itf_vision vulcanization
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_l1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_instrumentation.dds"
+	can_research = no
+	# requires: electric_arc_process itf_computer itf_instrumentation
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_l2 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_smart_grid.dds"
+	can_research = no
+	# requires: electric_arc_process itf_industrial_arm itf_instrumentation itf_smart_grid
+	ai_weight = { value = 0 }
+}
+itf_gate_m1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_industrial_arm.dds"
+	can_research = no
+	# requires: compression_ignition itf_industrial_arm
+	ai_weight = { value = 0 }
+}
+itf_gate_w1 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_machine_learning.dds"
+	can_research = no
+	# requires: itf_industrial_control itf_instrumentation itf_machine_learning nitrogen_fixation
+	ai_weight = { value = 0 }
+}
+itf_gate_y1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_industrial_arm.dds"
+	can_research = no
+	# requires: electrical_capacitors itf_industrial_arm
+	ai_weight = { value = 0 }
+}
+itf_gate_p1 = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_cold_chain.dds"
+	can_research = no
+	# requires: baking_powder itf_cold_chain
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_n1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_container.dds"
+	can_research = no
+	# requires: concrete_dockyards itf_computer itf_container
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_n2 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_container.dds"
+	can_research = no
+	# requires: concrete_dockyards itf_computer itf_container itf_industrial_arm itf_warehouse
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_n3 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_smart_logistics.dds"
+	can_research = no
+	# requires: concrete_dockyards itf_industrial_arm itf_smart_logistics
+	ai_weight = { value = 0 }
+}
+itf_gate_j1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_switching.dds"
+	can_research = no
+	# requires: electric_railway itf_switching
+	ai_weight = { value = 0 }
+}
+itf_gate_j2 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_switching.dds"
+	can_research = no
+	# requires: electric_railway itf_switching itf_systems
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_j3 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_autonomous_transport.dds"
+	can_research = no
+	# requires: electric_railway itf_autonomous_transport itf_distributed_computing itf_liability itf_systems
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_z2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_autonomous_transport.dds"
+	can_research = no
+	# requires: itf_autonomous_transport itf_distributed_computing itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_x1 = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_computer.dds"
+	can_research = no
+	# requires: arc_welding intensive_agriculture itf_computer itf_industrial_control
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_x2 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_industrial_arm.dds"
+	can_research = no
+	# requires: arc_welding intensive_agriculture itf_industrial_arm itf_industrial_control
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_i1 = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_transistor.dds"
+	can_research = no
+	# requires: itf_transistor radio rubber_mastication
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_i2 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_mobile_radio.dds"
+	can_research = no
+	# requires: itf_mobile_radio radio rubber_mastication
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_i3 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_internet.dds"
+	can_research = no
+	# requires: itf_internet itf_mobile_radio radio rubber_mastication
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_el1 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_vision.dds"
+	can_research = no
+	# requires: itf_industrial_arm itf_industrial_control itf_integrated_circuit itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_el2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_flexible_manufacturing itf_general_robot itf_liability itf_machine_learning itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_d01 = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_cnc.dds"
+	can_research = no
+	# requires: compression_ignition itf_cnc itf_computer
+	ai_weight = { value = 0 }
+}
+itf_gate_a01 = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_assault_rifles.dds"
+	can_research = no
+	# requires: bolt_action_rifles itf_assault_rifles
+	ai_weight = { value = 0 }
+}
+itf_gate_a11 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_guided.dds"
+	can_research = no
+	# requires: dynamite itf_guided
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_a21 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_composite.dds"
+	can_research = no
+	# requires: compression_ignition itf_composite mobile_armor rubber_mastication
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_a22 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_remote_armor.dds"
+	can_research = no
+	# requires: compression_ignition itf_composite itf_remote_armor mobile_armor
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_a31 = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_jets.dds"
+	can_research = no
+	# requires: compression_ignition itf_jets military_aviation rubber_mastication
+	ai_weight = { value = 0 }
+}
+itf_gate_h7 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_digital_state.dds"
+	can_research = no
+	# requires: central_planning itf_digital_state itf_internet
+	ai_weight = { value = 0 }
+}
+itf_gate_b3 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_cloud.dds"
+	can_research = no
+	# requires: analytical_philosophy itf_cloud itf_lifelong
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_s6 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_deep_learning.dds"
+	can_research = no
+	# requires: elevator itf_deep_learning itf_distributed_computing itf_mass_market
+	ai_weight = { value = 0 }
+}
+itf_gate_r4 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_joint_platform.dds"
+	can_research = no
+	# requires: itf_flexible_manufacturing itf_joint_platform itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_sr1 = {
+	era = era_6
+	category = production
+	texture = "gfx/itf/itf_synthetic_rubber.dds"
+	can_research = no
+	# requires: electrical_generation itf_synthetic_rubber
+	ai_weight = { value = 0 }
+}
+itf_gate_sr2 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_instrumentation.dds"
+	can_research = no
+	# requires: itf_instrumentation itf_synthetic_rubber
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_c5 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_agi.dds"
+	can_research = no
+	# requires: itf_accelerators itf_agi itf_industrial_arm itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_d5 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_general_robot itf_liability itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_r5 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_general_robot itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_k5 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_agi.dds"
+	can_research = no
+	# requires: itf_agi itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_l3 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: electric_arc_process itf_general_robot itf_instrumentation itf_liability itf_smart_grid
+	ai_weight = { value = 0 }
+}
+itf_gate_m2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_autonomous_transport.dds"
+	can_research = no
+	# requires: compression_ignition itf_autonomous_transport itf_general_robot itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_o2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: compression_ignition itf_flexible_manufacturing itf_general_robot itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_x3 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_vision.dds"
+	can_research = no
+	# requires: arc_welding intensive_agriculture itf_distributed_computing itf_industrial_arm itf_smart_logistics itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_x4 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_autonomous_transport.dds"
+	can_research = no
+	# requires: arc_welding intensive_agriculture itf_autonomous_transport itf_general_robot itf_liability itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_t3 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_cnc itf_general_robot itf_liability itf_vision vulcanization
+	ai_weight = { value = 0 }
+}
+itf_gate_wd1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_industrial_arm.dds"
+	can_research = no
+	# requires: electrical_generation itf_industrial_arm itf_instrumentation
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_cr1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_instrumentation.dds"
+	can_research = no
+	# requires: combustion_engine itf_computer itf_instrumentation
+	ai_weight = { value = 0 }
+}
+itf_gate_sw4 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_cloud.dds"
+	can_research = no
+	# requires: itf_cloud itf_foundation_model
+	ai_weight = { value = 0 }
+}
+itf_gate_sw5 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_autonomous_compute.dds"
+	can_research = no
+	# requires: itf_autonomous_compute itf_cloud itf_foundation_model itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_sw6 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_agi.dds"
+	can_research = no
+	# requires: itf_agi itf_cloud itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_sw7 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_agi.dds"
+	can_research = no
+	# requires: itf_agi itf_autonomous_science itf_cloud itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_pap1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_instrumentation.dds"
+	can_research = no
+	# requires: chemical_bleaching itf_computer itf_industrial_control itf_instrumentation
+	ai_weight = { value = 0 }
+}
+itf_gate_pap2 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_vision.dds"
+	can_research = no
+	# requires: chemical_bleaching itf_flexible_manufacturing itf_industrial_arm itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_pap3 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: chemical_bleaching itf_flexible_manufacturing itf_general_robot itf_instrumentation itf_liability itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_fer1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_instrumentation.dds"
+	can_research = no
+	# requires: itf_computer itf_industrial_control itf_instrumentation nitrogen_fixation
+	ai_weight = { value = 0 }
+}
+itf_gate_fer2 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_vision.dds"
+	can_research = no
+	# requires: itf_distributed_computing itf_industrial_arm itf_machine_learning itf_vision nitrogen_fixation
+	ai_weight = { value = 0 }
+}
+itf_gate_fer3 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_general_robot itf_instrumentation itf_liability itf_machine_learning itf_vision nitrogen_fixation
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_exp1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_instrumentation.dds"
+	can_research = no
+	# requires: electrical_capacitors intensive_agriculture itf_computer itf_industrial_control itf_instrumentation
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_exp2 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_vision.dds"
+	can_research = no
+	# requires: electrical_capacitors intensive_agriculture itf_flexible_manufacturing itf_industrial_arm itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_exp3 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: electrical_capacitors intensive_agriculture itf_flexible_manufacturing itf_general_robot itf_instrumentation itf_liability itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_mot1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_industrial_arm.dds"
+	can_research = no
+	# requires: compression_ignition itf_cnc itf_computer itf_industrial_arm itf_industrial_control
+	ai_weight = { value = 0 }
+}
+itf_gate_mot2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: compression_ignition itf_cnc itf_computer itf_flexible_manufacturing itf_general_robot itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_arm1 = {
+	era = era_7
+	category = production
+	texture = "gfx/itf/itf_industrial_arm.dds"
+	can_research = no
+	# requires: bolt_action_rifles itf_assault_rifles itf_cnc itf_industrial_arm itf_industrial_control
+	ai_weight = { value = 0 }
+}
+itf_gate_arm2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: bolt_action_rifles itf_assault_rifles itf_flexible_manufacturing itf_general_robot itf_liability itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_mun1 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_vision.dds"
+	can_research = no
+	# requires: dynamite itf_guided itf_industrial_arm itf_industrial_control itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_mun2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: dynamite itf_flexible_manufacturing itf_general_robot itf_guided itf_liability itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_rub1 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_distributed_computing.dds"
+	can_research = no
+	# requires: itf_distributed_computing itf_industrial_arm itf_instrumentation itf_machine_learning itf_synthetic_rubber
+	ai_weight = { value = 0 }
+}
+itf_gate_rub2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_general_robot itf_instrumentation itf_liability itf_machine_learning itf_synthetic_rubber itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_w2 = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_vision.dds"
+	can_research = no
+	# requires: itf_industrial_arm itf_machine_learning itf_smart_logistics itf_vision nitrogen_fixation
+	ai_weight = { value = 0 }
+}
+itf_gate_w3 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_general_robot itf_liability itf_machine_learning itf_vision nitrogen_fixation
+	ai_weight = { value = 0 }
+}
+itf_gate_lv1 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_machine_learning.dds"
+	can_research = no
+	# requires: itf_industrial_arm itf_instrumentation itf_machine_learning mechanized_farming
+	ai_weight = { value = 0 }
+}
+itf_gate_lv2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_general_robot itf_liability itf_machine_learning itf_vision mechanized_farming
+	ai_weight = { value = 0 }
+}
+itf_gate_cf1 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_machine_learning.dds"
+	can_research = no
+	# requires: itf_industrial_arm itf_instrumentation itf_machine_learning mechanized_workshops
+	ai_weight = { value = 0 }
+}
+itf_gate_cf2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_general_robot itf_liability itf_machine_learning itf_vision mechanized_workshops
+	ai_weight = { value = 0 }
+}
+itf_gate_ch1 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_machine_learning.dds"
+	can_research = no
+	# requires: itf_industrial_arm itf_instrumentation itf_machine_learning pumpjacks
+	ai_weight = { value = 0 }
+}
+itf_gate_ch2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: itf_general_robot itf_liability itf_machine_learning itf_vision pumpjacks
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_uy1 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_machine_learning.dds"
+	can_research = no
+	# requires: gantry_cranes itf_industrial_arm itf_industrial_control itf_instrumentation itf_machine_learning
+	ai_weight = { value = 0 }
+}
+itf_gate_uy2 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_general_robot.dds"
+	can_research = no
+	# requires: gantry_cranes itf_general_robot itf_liability itf_machine_learning itf_vision
+	ai_weight = { value = 0 }
+}
+itf_gate_supply_ua2 = {
+	era = era_8
+	category = production
+	texture = "gfx/itf/itf_machine_learning.dds"
+	can_research = no
+	# requires: itf_instrumentation itf_machine_learning itf_microprocessor
+	ai_weight = { value = 0 }
+}
+itf_gate_ua4 = {
+	era = era_10
+	category = production
+	texture = "gfx/itf/itf_embodiment.dds"
+	can_research = no
+	# requires: itf_embodiment itf_general_robot itf_liability
+	ai_weight = { value = 0 }
+}
+itf_gate_planning = {
+	era = era_9
+	category = production
+	texture = "gfx/itf/itf_operations.dds"
+	can_research = no
+	# requires: itf_foundation_model itf_machine_learning itf_operations
+	ai_weight = { value = 0 }
+}

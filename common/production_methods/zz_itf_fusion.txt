@@ -1,0 +1,40 @@
+﻿pm_itf_fusion = {
+	texture = "gfx/itf/itf_fission.dds"
+	unlocking_technologies = { itf_app_fusion }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+	    workforce_scaled = {
+	        goods_input_steel_add = 24
+	        goods_input_copper_add = 18
+	        goods_input_engines_add = 20
+	        goods_input_itf_computers_add = 8
+	        goods_input_itf_compute_add = 5
+	        goods_input_itf_software_add = 4
+	        goods_output_electricity_add = 720
+	    }
+	    level_scaled = {
+	        building_employment_machinists_add = 420
+	        building_employment_engineers_add = 300
+	    }
+	}
+}
+pm_itf_fusion_auto = {
+	texture = "gfx/itf/pm_itf_pn2.dds"
+	unlocking_technologies = { itf_app_fusion_auto }
+	unlocking_production_methods = { pm_itf_fusion }
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+	    workforce_scaled = {
+	        goods_input_itf_robots_add = 4
+	        goods_input_itf_ai_services_add = 4
+	        goods_input_itf_compute_add = 4
+	        goods_input_itf_software_add = 2
+	        goods_output_electricity_add = 240
+	    }
+	    level_scaled = {
+	        building_employment_machinists_add = -360
+	        building_employment_engineers_add = -240
+	    }
+	}
+}

@@ -1,0 +1,9 @@
+﻿je_itfp_pressure = {
+    icon = "gfx/itf/law_itf_digital_surveillance.dds"
+    group = je_group_internal_affairs
+    is_shown_when_inactive = { has_variable = itfp_d }
+    possible = { has_variable = itfp_d }
+    activation_description = { always = yes }
+    can_deactivate = yes
+    weight = 80
+}

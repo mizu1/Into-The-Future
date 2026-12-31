@@ -1,0 +1,5 @@
+﻿state_building_itf_board_center_max_level_add = {
+	decimals = 2
+	color = good
+	game_data = { ai_value = 0 }
+}

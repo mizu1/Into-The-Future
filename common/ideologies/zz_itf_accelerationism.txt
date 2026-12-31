@@ -1,0 +1,17 @@
+﻿ideology_accelerationist = {
+	icon = "gfx/itf/itf_accelerationism.dds"
+	character_ideology = yes
+	lawgroup_governance_principles = {
+		law_itf_synthetic = strongly_approve
+	}
+	lawgroup_distribution_of_power = {
+		law_technocracy = strongly_approve
+	}
+	lawgroup_itf_liability = {
+		law_itf_manual = strongly_disapprove
+		law_itf_review = approve
+		law_itf_system = strongly_approve
+		law_itf_corporate = strongly_approve
+		law_itf_person = strongly_approve
+	}
+}

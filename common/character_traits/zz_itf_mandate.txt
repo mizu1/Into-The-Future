@@ -1,0 +1,575 @@
+﻿itf_mandate_1_1 = {
+	type = skill
+	texture = "gfx/itf/itf_armor_group.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { unit_army_offense_mult = 0.025 }
+}
+
+itf_mandate_2_1 = {
+	type = skill
+	texture = "gfx/itf/itf_armor_group.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { unit_army_offense_mult = 0.025 }
+}
+
+itf_mandate_3_1 = {
+	type = skill
+	texture = "gfx/itf/itf_armor_group.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { unit_army_offense_mult = 0.025 }
+}
+
+itf_mandate_1_2 = {
+	type = skill
+	texture = "gfx/itf/itf_active_protection.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { unit_army_defense_mult = 0.025 }
+}
+
+itf_mandate_2_2 = {
+	type = skill
+	texture = "gfx/itf/itf_active_protection.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { unit_army_defense_mult = 0.025 }
+}
+
+itf_mandate_3_2 = {
+	type = skill
+	texture = "gfx/itf/itf_active_protection.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { unit_army_defense_mult = 0.025 }
+}
+
+itf_mandate_1_3 = {
+	type = skill
+	texture = "gfx/itf/itf_joint_command.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_authority_add = 35 }
+}
+
+itf_mandate_2_3 = {
+	type = skill
+	texture = "gfx/itf/itf_joint_command.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_authority_add = 35 }
+}
+
+itf_mandate_3_3 = {
+	type = skill
+	texture = "gfx/itf/itf_joint_command.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_authority_add = 35 }
+}
+
+itf_mandate_1_4 = {
+	type = skill
+	texture = "gfx/itf/itf_human_capital.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_legitimacy_base_add = 2 }
+}
+
+itf_mandate_2_4 = {
+	type = skill
+	texture = "gfx/itf/itf_human_capital.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_legitimacy_base_add = 2 }
+}
+
+itf_mandate_3_4 = {
+	type = skill
+	texture = "gfx/itf/itf_human_capital.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_legitimacy_base_add = 2 }
+}
+
+itf_mandate_1_5 = {
+	type = skill
+	texture = "gfx/itf/itf_systems.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_authority_mult = 0.04 }
+}
+
+itf_mandate_2_5 = {
+	type = skill
+	texture = "gfx/itf/itf_systems.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_authority_mult = 0.04 }
+}
+
+itf_mandate_3_5 = {
+	type = skill
+	texture = "gfx/itf/itf_systems.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_authority_mult = 0.04 }
+}
+
+itf_mandate_1_6 = {
+	type = skill
+	texture = "gfx/itf/itf_identity_politics.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_prestige_mult = 0.03 }
+}
+
+itf_mandate_2_6 = {
+	type = skill
+	texture = "gfx/itf/itf_identity_politics.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_prestige_mult = 0.03 }
+}
+
+itf_mandate_3_6 = {
+	type = skill
+	texture = "gfx/itf/itf_identity_politics.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_prestige_mult = 0.03 }
+}
+
+itf_mandate_1_7 = {
+	type = skill
+	texture = "gfx/itf/itf_ethics.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_legitimacy_base_add = 2 }
+}
+
+itf_mandate_2_7 = {
+	type = skill
+	texture = "gfx/itf/itf_ethics.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_legitimacy_base_add = 2 }
+}
+
+itf_mandate_3_7 = {
+	type = skill
+	texture = "gfx/itf/itf_ethics.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_legitimacy_base_add = 2 }
+}
+
+itf_mandate_1_8 = {
+	type = skill
+	texture = "gfx/itf/itf_trade_liberalization.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_loan_interest_rate_mult = -0.04 }
+}
+
+itf_mandate_2_8 = {
+	type = skill
+	texture = "gfx/itf/itf_trade_liberalization.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_loan_interest_rate_mult = -0.04 }
+}
+
+itf_mandate_3_8 = {
+	type = skill
+	texture = "gfx/itf/itf_trade_liberalization.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_loan_interest_rate_mult = -0.04 }
+}
+
+itf_mandate_1_9 = {
+	type = skill
+	texture = "gfx/itf/itf_modern_banking.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_prestige_mult = 0.03 }
+}
+
+itf_mandate_2_9 = {
+	type = skill
+	texture = "gfx/itf/itf_modern_banking.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_prestige_mult = 0.03 }
+}
+
+itf_mandate_3_9 = {
+	type = skill
+	texture = "gfx/itf/itf_modern_banking.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_prestige_mult = 0.03 }
+}
+
+itf_mandate_1_10 = {
+	type = skill
+	texture = "gfx/itf/itf_operations.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_construction_goods_cost_mult = -0.02 }
+}
+
+itf_mandate_2_10 = {
+	type = skill
+	texture = "gfx/itf/itf_operations.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_construction_goods_cost_mult = -0.02 }
+}
+
+itf_mandate_3_10 = {
+	type = skill
+	texture = "gfx/itf/itf_operations.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_construction_goods_cost_mult = -0.02 }
+}
+
+itf_mandate_1_11 = {
+	type = skill
+	texture = "gfx/itf/itf_rights.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_tech_spread_mult = 0.04 }
+}
+
+itf_mandate_2_11 = {
+	type = skill
+	texture = "gfx/itf/itf_rights.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_tech_spread_mult = 0.04 }
+}
+
+itf_mandate_3_11 = {
+	type = skill
+	texture = "gfx/itf/itf_rights.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_tech_spread_mult = 0.04 }
+}
+
+itf_mandate_1_12 = {
+	type = skill
+	texture = "gfx/itf/itf_knowledge.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { state_education_access_add = 0.015 }
+}
+
+itf_mandate_2_12 = {
+	type = skill
+	texture = "gfx/itf/itf_knowledge.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { state_education_access_add = 0.015 }
+}
+
+itf_mandate_3_12 = {
+	type = skill
+	texture = "gfx/itf/itf_knowledge.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { state_education_access_add = 0.015 }
+}
+
+itf_mandate_1_13 = {
+	type = skill
+	texture = "gfx/itf/itf_intersectionality.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { state_pop_qualifications_mult = 0.04 }
+}
+
+itf_mandate_2_13 = {
+	type = skill
+	texture = "gfx/itf/itf_intersectionality.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { state_pop_qualifications_mult = 0.04 }
+}
+
+itf_mandate_3_13 = {
+	type = skill
+	texture = "gfx/itf/itf_intersectionality.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { state_pop_qualifications_mult = 0.04 }
+}
+
+itf_mandate_1_14 = {
+	type = skill
+	texture = "gfx/itf/itf_welfare_state.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { state_welfare_payments_mult = 0.04 }
+}
+
+itf_mandate_2_14 = {
+	type = skill
+	texture = "gfx/itf/itf_welfare_state.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { state_welfare_payments_mult = 0.04 }
+}
+
+itf_mandate_3_14 = {
+	type = skill
+	texture = "gfx/itf/itf_welfare_state.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { state_welfare_payments_mult = 0.04 }
+}
+
+itf_mandate_1_15 = {
+	type = skill
+	texture = "gfx/itf/itf_social_dividend.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_law_enactment_speed_mult = 0.04 }
+}
+
+itf_mandate_2_15 = {
+	type = skill
+	texture = "gfx/itf/itf_social_dividend.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_law_enactment_speed_mult = 0.04 }
+}
+
+itf_mandate_3_15 = {
+	type = skill
+	texture = "gfx/itf/itf_social_dividend.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_law_enactment_speed_mult = 0.04 }
+}
+
+itf_mandate_1_16 = {
+	type = skill
+	texture = "gfx/itf/itf_global_finance.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_influence_mult = 0.04 }
+}
+
+itf_mandate_2_16 = {
+	type = skill
+	texture = "gfx/itf/itf_global_finance.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_influence_mult = 0.04 }
+}
+
+itf_mandate_3_16 = {
+	type = skill
+	texture = "gfx/itf/itf_global_finance.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_influence_mult = 0.04 }
+}
+
+itf_mandate_1_17 = {
+	type = skill
+	texture = "gfx/itf/itf_ecology.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { building_group_bg_agriculture_throughput_add = 0.03 }
+}
+
+itf_mandate_2_17 = {
+	type = skill
+	texture = "gfx/itf/itf_ecology.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { building_group_bg_agriculture_throughput_add = 0.03 }
+}
+
+itf_mandate_3_17 = {
+	type = skill
+	texture = "gfx/itf/itf_ecology.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { building_group_bg_agriculture_throughput_add = 0.03 }
+}
+
+itf_mandate_1_18 = {
+	type = skill
+	texture = "gfx/itf/itf_network_society.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_bureaucracy_mult = 0.025 }
+}
+
+itf_mandate_2_18 = {
+	type = skill
+	texture = "gfx/itf/itf_network_society.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_bureaucracy_mult = 0.025 }
+}
+
+itf_mandate_3_18 = {
+	type = skill
+	texture = "gfx/itf/itf_network_society.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_bureaucracy_mult = 0.025 }
+}
+
+itf_mandate_1_19 = {
+	type = skill
+	texture = "gfx/itf/itf_development.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_construction_goods_cost_mult = -0.02 }
+}
+
+itf_mandate_2_19 = {
+	type = skill
+	texture = "gfx/itf/itf_development.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_construction_goods_cost_mult = -0.02 }
+}
+
+itf_mandate_3_19 = {
+	type = skill
+	texture = "gfx/itf/itf_development.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_construction_goods_cost_mult = -0.02 }
+}
+
+itf_mandate_1_20 = {
+	type = skill
+	texture = "gfx/itf/itf_ai_safety.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_authority_add = 35 }
+}
+
+itf_mandate_2_20 = {
+	type = skill
+	texture = "gfx/itf/itf_ai_safety.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_authority_add = 35 }
+}
+
+itf_mandate_3_20 = {
+	type = skill
+	texture = "gfx/itf/itf_ai_safety.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_authority_add = 35 }
+}
+
+itf_mandate_1_21 = {
+	type = skill
+	texture = "gfx/itf/itf_lifelong.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_weekly_innovation_mult = 0.03 }
+}
+
+itf_mandate_2_21 = {
+	type = skill
+	texture = "gfx/itf/itf_lifelong.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_weekly_innovation_mult = 0.03 }
+}
+
+itf_mandate_3_21 = {
+	type = skill
+	texture = "gfx/itf/itf_lifelong.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_weekly_innovation_mult = 0.03 }
+}
+
+itf_mandate_1_22 = {
+	type = skill
+	texture = "gfx/itf/itf_satnav.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_influence_mult = 0.04 }
+}
+
+itf_mandate_2_22 = {
+	type = skill
+	texture = "gfx/itf/itf_satnav.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_influence_mult = 0.04 }
+}
+
+itf_mandate_3_22 = {
+	type = skill
+	texture = "gfx/itf/itf_satnav.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_influence_mult = 0.04 }
+}
+
+itf_mandate_1_23 = {
+	type = skill
+	texture = "gfx/itf/itf_smart_grid.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_bureaucracy_mult = 0.02 }
+}
+
+itf_mandate_2_23 = {
+	type = skill
+	texture = "gfx/itf/itf_smart_grid.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_bureaucracy_mult = 0.02 }
+}
+
+itf_mandate_3_23 = {
+	type = skill
+	texture = "gfx/itf/itf_smart_grid.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_bureaucracy_mult = 0.02 }
+}
+
+itf_mandate_1_24 = {
+	type = skill
+	texture = "gfx/itf/itf_liability.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_legitimacy_base_add = 1 }
+}
+
+itf_mandate_2_24 = {
+	type = skill
+	texture = "gfx/itf/itf_liability.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_legitimacy_base_add = 1 }
+}
+
+itf_mandate_3_24 = {
+	type = skill
+	texture = "gfx/itf/itf_liability.dds"
+	weight = 0
+	possible = { always = no }
+	country_modifier = { country_legitimacy_base_add = 1 }
+}

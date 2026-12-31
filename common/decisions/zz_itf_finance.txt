@@ -1,0 +1,24 @@
+﻿itf_policy_expand = {
+	is_shown = { is_player = yes has_technology_researched = itf_modern_banking }
+	possible = { NOR = { has_modifier = itf_expand has_modifier = itf_reserve } }
+	when_taken = { add_modifier = { name = itf_expand days = 180 } }
+	ai_chance = { value = 0 }
+}
+itf_policy_reserve = {
+	is_shown = { is_player = yes has_technology_researched = itf_modern_banking }
+	possible = { NOR = { has_modifier = itf_expand has_modifier = itf_reserve } }
+	when_taken = { add_modifier = { name = itf_reserve days = 180 } }
+	ai_chance = { value = 0 }
+}
+itf_policy_cut = {
+	is_shown = { is_player = yes has_technology_researched = itf_modern_banking }
+	possible = { NOR = { has_modifier = itf_cut has_modifier = itf_raise } }
+	when_taken = { add_modifier = { name = itf_cut days = 180 } }
+	ai_chance = { value = 0 }
+}
+itf_policy_raise = {
+	is_shown = { is_player = yes has_technology_researched = itf_modern_banking }
+	possible = { NOR = { has_modifier = itf_cut has_modifier = itf_raise } }
+	when_taken = { add_modifier = { name = itf_raise days = 180 } }
+	ai_chance = { value = 0 }
+}

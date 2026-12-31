@@ -1,0 +1,80 @@
+﻿goods_input_itf_chips_add = {
+	decimals = 1
+	color = bad
+	game_data = { ai_value = 0 }
+}
+goods_output_itf_chips_add = {
+	decimals = 1
+	color = good
+	game_data = { ai_value = 0 }
+}
+goods_input_itf_computers_add = {
+	decimals = 1
+	color = bad
+	game_data = { ai_value = 0 }
+}
+goods_output_itf_computers_add = {
+	decimals = 1
+	color = good
+	game_data = { ai_value = 0 }
+}
+goods_input_itf_robots_add = {
+	decimals = 1
+	color = bad
+	game_data = { ai_value = 0 }
+}
+goods_output_itf_robots_add = {
+	decimals = 1
+	color = good
+	game_data = { ai_value = 0 }
+}
+goods_input_itf_compute_add = {
+	decimals = 1
+	color = bad
+	game_data = { ai_value = 0 }
+}
+goods_output_itf_compute_add = {
+	decimals = 1
+	color = good
+	game_data = { ai_value = 0 }
+}
+goods_input_itf_ai_services_add = {
+	decimals = 1
+	color = bad
+	game_data = { ai_value = 0 }
+}
+goods_output_itf_ai_services_add = {
+	decimals = 1
+	color = good
+	game_data = { ai_value = 0 }
+}
+goods_input_itf_nuclear_fuel_add = {
+	decimals = 1
+	color = bad
+	game_data = { ai_value = 0 }
+}
+goods_output_itf_nuclear_fuel_add = {
+	decimals = 1
+	color = good
+	game_data = { ai_value = 0 }
+}
+goods_input_itf_software_add = {
+	decimals = 1
+	color = bad
+	game_data = { ai_value = 0 }
+}
+goods_output_itf_software_add = {
+	decimals = 1
+	color = good
+	game_data = { ai_value = 0 }
+}
+goods_input_itf_uav_add = {
+	decimals = 1
+	color = bad
+	game_data = { ai_value = 0 }
+}
+goods_output_itf_uav_add = {
+	decimals = 1
+	color = good
+	game_data = { ai_value = 0 }
+}

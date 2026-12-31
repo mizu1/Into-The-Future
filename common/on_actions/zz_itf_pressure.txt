@@ -1,0 +1,5 @@
+﻿on_law_activated = { on_actions = { itfp_security_changed } }
+itfp_security_changed = {
+    trigger = { law_type = { is_same_law_group_as = law_type:law_itf_digital_surveillance } }
+    effect = { owner = { itfp_disconnect = yes } }
+}

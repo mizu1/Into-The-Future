@@ -1,0 +1,22 @@
+﻿on_law_enactment_started = {
+	on_actions = { itf_liability_events_enact }
+}
+
+itf_liability_events_enact = {
+	trigger = {
+		OR = {
+			is_enacting_law = law_type:law_itf_review
+			is_enacting_law = law_type:law_itf_system
+			is_enacting_law = law_type:law_itf_corporate
+			is_enacting_law = law_type:law_itf_person
+		}
+	}
+	effect = {
+		if = {
+			limit = { NOT = { has_variable = itf_liability_5_seen } }
+			set_variable = { name = itf_liability_5_seen days = 1825 }
+			trigger_event = { id = itf_liability_events.5 days = 1 }
+		}
+		itf_liability_events_pick = yes
+	}
+}

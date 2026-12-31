@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>自动化与政治选择 · 季度实验室</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#0b1922;color:#edf3ef;font:15px/1.68 "Microsoft YaHei",sans-serif;max-width:1550px;padding:2vw}header,nav,.row,label,.chips{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header,label{justify-content:space-between}b,output,a{color:#68e2bd}small,p,summary{color:#b0c6cd}small{font-size:13px}h1{font-size:clamp(23px,3.1vw,42px);margin:6px 0}h2{font-size:22px;margin:4px 0 10px}h3{margin:10px 0}p{margin:6px 0 14px}button,select{font:inherit;cursor:pointer;background:#1d3644;border:1px solid #375360;border-radius:8px;color:#edf3ef;padding:6px 12px}button:hover,button.on{color:#062326;background:#68e2bd}main{display:grid;grid-template-columns:288px minmax(0,1fr);gap:16px;margin:18px 0}aside,article,section{background:#112633;padding:18px;border-radius:15px;min-width:0;border:1px solid #243d49}aside{max-height:1500px;overflow:auto}details{border-top:1px solid #355064;padding:10px 0;margin-top:10px}summary{cursor:pointer;color:#e4d6ff}input[type=range]{width:100%;accent-color:#68e2bd}label{margin-top:8px}nav{margin-bottom:12px}em{color:#ffb776;font-style:normal}svg{width:100%;display:block}.chips>*{flex:1;min-width:110px;text-align:left}.chips strong{display:block;font-size:23px}.note{border-left:3px solid #bdabff;padding:10px 15px;background:#1d3246;margin:13px 0}.wide{overflow:auto;max-height:390px}table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap}th,td{padding:6px 10px;border-bottom:1px solid #304654}td:first-child,th:first-child{text-align:left}th{position:sticky;top:0;background:#1b3645}tr:hover{background:#274150}.timeline{display:grid;grid-template-columns:auto 1fr auto;gap:14px;margin:12px 0;align-items:center}.flow{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:8px 0}.flow button{padding:6px 9px}footer{color:#a7bbc3}article h3{margin-top:23px}.dash{border:1px dashed #7e9ca7;border-radius:8px;padding:8px}.map{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.map>div{padding:12px;background:#1d3644;border-radius:9px}#plot{touch-action:pan-y;cursor:crosshair}#plot svg{min-width:550px}#plot{overflow:auto} @media(max-width:850px){main,.map{grid-template-columns:1fr}aside{max-height:405px}body{font-size:14px}aside,article,section{padding:12px}button{padding:6px 9px}}
+</style>
+<header><b>INTO THE FUTURE　/　政治经济实验室</b><small>独立沙盘　·　季度步长　·　无存档读写</small></header>
+<h1>岗位消失以后，谁支持哪条路？</h1>
+<p>用同一个国家比较六条政策路线，也可以把下季度的决定交给工业家。全部数字来自模型假设。金额与物资按季计，劳动力总数设为 100。</p>
+<nav id="cases"></nav>
+<main><aside>
+<h2>实验条件</h2><div class=row><select id="mode"></select><select id="years"><option>10</option><option selected>30</option><option>50</option></select> 年</div>
+<div id="levers"></div>
+<div class=row><button id="pin">固定当前为对照</button><button id="unpin">取消固定</button><button id="save">导出 CSV</button></div>
+<p>拖动参数会从第一季重算。预设会重置全部参数和对照。固定对照后可切换路线，比较单个改动。</p>
+</aside>
+<article>
+<div class=row><select id="metric"></select><b id="when"></b><span id="status"></span></div>
+<div class=timeline><button id="play">播放</button><input id="time" aria-label="观察季度" type=range min=1><button id="step">下一季</button></div>
+<div id="cards" class=chips></div><div id="plot"></div><div id="legend" class=row></div>
+<div id="focus" class=note></div>
+<div id="compare"></div>
+<h3>反馈路径</h3>
+<small>点变量切换曲线。＋ 表示其他条件相同下的同向作用，− 表示反向作用，虚线框提示延迟。具体大小随预算与供给约束变化。</small>
+<div id="flow"></div><div id="diagnosis" class=note></div>
+<h3>工业家下季度会投给谁？</h3><div id="vote"></div>
+<details><summary>查看每一项指标的当季值与环比</summary><div class=wide id="ledger"></div></details>
+</article></main>
+<section><h2>如何读这张表</h2><div class=map>
+<div><b>不满 D</b><br>按失业、资本收入份额、基本品缺口、价格压力加权。监控没有直接减不满的效果。</div>
+<div><b>动员 M</b><br>失业者有组织需求。监控压低运动活跃度、活跃度增长和革命每次推进量。激进派人数不直接减少。</div>
+<div><b>潜在危机 P</b><br>不满受到压制时可能累积，实际到手的保障有缓冲作用。半年才检查一次，触发时下季产能暂减 12%。</div>
+</div>
+<details open><summary>计算顺序与公式</summary>
+<p>每年只推进四次。实际状态每季结算一次，季度结束时从同一份季末快照分别估算六种政策的下一季收益，不递归、不会改写实际状态。第 2、4 季检查危机。页面拖动和播放只用于查看。</p>
+<ol><li>技术前沿每季增加年进度的四分之一，最高 95%。本季采用量 = 前沿差距 × 35% × 采用系数 × 供电 × min(1,期初资本/100) × max(0.15,1−上季公开动员压力/110)。放缓组系数 0.15，其余 1。资本每季折旧 1.5%，加再投资，封顶 250。新岗位每季消失 2%，再加投资创造的岗位，存量封顶 55。技术进步、资本与新增任务的系数均为情景假设。</li>
+<li>产能 = (100 + 65 × 自动化比例 + 0.25 × 超出初值的资本) × 供电 × 冲突剩余比例。就业目标 = min(预期订单,产能) × 未替代比例 + 上季新岗位存量，最高 100。按用工速度调整。每岗工资 0.8。预期按当季总订单修正 40%。实际产出还受人手折算产能与 4 份缓冲限制，未售货物当季报损。价格按供需差额除以 max(产出,30) 的比例调整，限制在 55 到 160，基价为 100。</li>
+<li>消费订单 = (税后工资和补偿 × 消费倾向 + 上季私人净分红 × 35%) ÷ 相对价格。销售取总需求与产出的较小值。利润 = 销售额 − 工资 − 0.17 × 产出 − 2。正利润按再投资、公共分红、私人分红税、私人净分红分配。国库按期初国库 − 旧欠款 + 税与公共分红 − 利息 − 固定支出 − 监控 − 现金与采购结算。超出信用下限部分记未付账款，按季付息。没有模拟企业破产、信贷创造或海外资金回流。</li>
+<li>监控每级用 9 点算力，成本按季初预期产值（数量最低 10）的一定比例计算。供电、预算与可用算力三者共同限制有效等级。断供期供电乘 45%。先保障常规支出与利息，再付监控，剩余供公共采购。现金与服务互斥。采购只在价格指数 ≤103 时从余货中进行，受预算、上限与算力限制，每份用 4 点。供给不足时家庭和其他民间需求等比例满足。基本品目标 60，先满足实际缺口，多余采购留库，库存上限 40，每季损耗 4%。这里是单一商品的季度近似，与游戏按月的多品种配给账本分开。</li>
+<li>D = 0.30U + 0.25I + 0.25S + 0.20E。U 为失业率，I 为正利润占工资与正利润之和的比例，S 为发放后仍缺少的基本品比例，E 为高于基价的涨幅除以 50%，均按 0–100 计。W 为实际保障，以现金可购量加实际发放量除以失去的工资基准（分母至少 1），封顶 100。</li>
+<li>L 为机构等级，N 为联网等级，R = 0.12L + 0.08N。M = 限幅(基础组织能力 + 0.2U − 6L − 4N)。公开动员压力 = D × M ÷ 100。活跃度增长剩余百分比 = 100 − 9L − 6N。革命每次推进剩余百分比 = 100 − 14L − 4N。这两项单列，未叠加游戏其他修正。P = 限幅(0.97 × 上季 P + 0.04 × D × R − 0.03 × W)，范围 0–100。半年检查值 = min(100,公开动员压力 + P × M ÷ 100)，达到 45 则下一季短暂减产，可重复触发。P 为设计扩展，没有历史概率含义。</li></ol></details>
+<details><summary>工业家评分与模型边界</summary><p>每条路线共用的基础分为私人净分红 + 0.45 × 投资 − 预期政治损失 − 财政压力。政治损失 = 损失权重 × 季末资本 × (公开动员压力 + 0.35 × P × M / 100) / 100。财政压力 = (0.18 + 0.65 × 信用使用比例) × 赤字 + 0.06 × min(50,欠款)。这是一个季度的偏好比较，不是选票、百分比或长期最优值。</p>
+<p>内销企业另看订单，加 0.24 × (国内订单 + 公购)。外向企业加 0.21 × 自动化率。平台企业加 0.12 × 自动化率 + 0.27 × 监控支出 + 0.06 × 监控算力。按面板权重汇总。跟随模式从自由采用起步，领先优势必须超过门槛，下一季才换路线。固定组只显示建议。劳工侧以不满与动员反馈表示，未求解个体参与博弈。</p></details>
+<p>参考 <a href="https://www.nber.org/papers/w35336">Automation and Repression（2026）</a> 的政治激励问题。这里使用手设系数和离散情景，未复现论文均衡。0.16 版游戏复用原版经济，按季读取各州和全国指标。游戏中工业家比较内需与秩序，网页保留六路线对照实验。</p></section>
+<script>
+/*ENGINE*/
+

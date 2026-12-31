@@ -1,0 +1,6 @@
+﻿itf_technology_start = {
+    default = itf_historical
+    itf_historical = {}
+    itf_players = { flag = blocks_achievements }
+    itf_world = { flag = blocks_achievements }
+}

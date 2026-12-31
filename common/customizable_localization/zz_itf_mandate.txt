@@ -1,0 +1,251 @@
+﻿itf_ballot_1_1 = {
+	type = country
+	text = { trigger = { var:itf_ballot_1_1 = 1 } localization_key = itf_value_1 }
+	text = { trigger = { var:itf_ballot_1_1 = 2 } localization_key = itf_value_2 }
+	text = { trigger = { var:itf_ballot_1_1 = 3 } localization_key = itf_value_3 }
+	text = { trigger = { var:itf_ballot_1_1 = 4 } localization_key = itf_value_4 }
+	text = { trigger = { var:itf_ballot_1_1 = 5 } localization_key = itf_value_5 }
+	text = { trigger = { var:itf_ballot_1_1 = 6 } localization_key = itf_value_6 }
+	text = { trigger = { var:itf_ballot_1_1 = 7 } localization_key = itf_value_7 }
+	text = { trigger = { var:itf_ballot_1_1 = 8 } localization_key = itf_value_8 }
+	text = { trigger = { var:itf_ballot_1_1 = 9 } localization_key = itf_value_9 }
+	text = { trigger = { var:itf_ballot_1_1 = 10 } localization_key = itf_value_10 }
+	text = { trigger = { var:itf_ballot_1_1 = 11 } localization_key = itf_value_11 }
+	text = { trigger = { var:itf_ballot_1_1 = 12 } localization_key = itf_value_12 }
+	text = { trigger = { var:itf_ballot_1_1 = 13 } localization_key = itf_value_13 }
+	text = { trigger = { var:itf_ballot_1_1 = 14 } localization_key = itf_value_14 }
+	text = { trigger = { var:itf_ballot_1_1 = 15 } localization_key = itf_value_15 }
+	text = { trigger = { var:itf_ballot_1_1 = 16 } localization_key = itf_value_16 }
+	text = { trigger = { var:itf_ballot_1_1 = 17 } localization_key = itf_value_17 }
+	text = { trigger = { var:itf_ballot_1_1 = 18 } localization_key = itf_value_18 }
+	text = { trigger = { var:itf_ballot_1_1 = 19 } localization_key = itf_value_19 }
+	text = { trigger = { var:itf_ballot_1_1 = 20 } localization_key = itf_value_20 }
+	text = { trigger = { var:itf_ballot_1_1 = 21 } localization_key = itf_value_21 }
+	text = { trigger = { var:itf_ballot_1_1 = 22 } localization_key = itf_value_22 }
+	text = { trigger = { var:itf_ballot_1_1 = 23 } localization_key = itf_value_23 }
+	text = { trigger = { var:itf_ballot_1_1 = 24 } localization_key = itf_value_24 }
+}
+
+itf_ballot_1_2 = {
+	type = country
+	text = { trigger = { var:itf_ballot_1_2 = 1 } localization_key = itf_value_1 }
+	text = { trigger = { var:itf_ballot_1_2 = 2 } localization_key = itf_value_2 }
+	text = { trigger = { var:itf_ballot_1_2 = 3 } localization_key = itf_value_3 }
+	text = { trigger = { var:itf_ballot_1_2 = 4 } localization_key = itf_value_4 }
+	text = { trigger = { var:itf_ballot_1_2 = 5 } localization_key = itf_value_5 }
+	text = { trigger = { var:itf_ballot_1_2 = 6 } localization_key = itf_value_6 }
+	text = { trigger = { var:itf_ballot_1_2 = 7 } localization_key = itf_value_7 }
+	text = { trigger = { var:itf_ballot_1_2 = 8 } localization_key = itf_value_8 }
+	text = { trigger = { var:itf_ballot_1_2 = 9 } localization_key = itf_value_9 }
+	text = { trigger = { var:itf_ballot_1_2 = 10 } localization_key = itf_value_10 }
+	text = { trigger = { var:itf_ballot_1_2 = 11 } localization_key = itf_value_11 }
+	text = { trigger = { var:itf_ballot_1_2 = 12 } localization_key = itf_value_12 }
+	text = { trigger = { var:itf_ballot_1_2 = 13 } localization_key = itf_value_13 }
+	text = { trigger = { var:itf_ballot_1_2 = 14 } localization_key = itf_value_14 }
+	text = { trigger = { var:itf_ballot_1_2 = 15 } localization_key = itf_value_15 }
+	text = { trigger = { var:itf_ballot_1_2 = 16 } localization_key = itf_value_16 }
+	text = { trigger = { var:itf_ballot_1_2 = 17 } localization_key = itf_value_17 }
+	text = { trigger = { var:itf_ballot_1_2 = 18 } localization_key = itf_value_18 }
+	text = { trigger = { var:itf_ballot_1_2 = 19 } localization_key = itf_value_19 }
+	text = { trigger = { var:itf_ballot_1_2 = 20 } localization_key = itf_value_20 }
+	text = { trigger = { var:itf_ballot_1_2 = 21 } localization_key = itf_value_21 }
+	text = { trigger = { var:itf_ballot_1_2 = 22 } localization_key = itf_value_22 }
+	text = { trigger = { var:itf_ballot_1_2 = 23 } localization_key = itf_value_23 }
+	text = { trigger = { var:itf_ballot_1_2 = 24 } localization_key = itf_value_24 }
+}
+
+itf_ballot_1_3 = {
+	type = country
+	text = { trigger = { var:itf_ballot_1_3 = 1 } localization_key = itf_value_1 }
+	text = { trigger = { var:itf_ballot_1_3 = 2 } localization_key = itf_value_2 }
+	text = { trigger = { var:itf_ballot_1_3 = 3 } localization_key = itf_value_3 }
+	text = { trigger = { var:itf_ballot_1_3 = 4 } localization_key = itf_value_4 }
+	text = { trigger = { var:itf_ballot_1_3 = 5 } localization_key = itf_value_5 }
+	text = { trigger = { var:itf_ballot_1_3 = 6 } localization_key = itf_value_6 }
+	text = { trigger = { var:itf_ballot_1_3 = 7 } localization_key = itf_value_7 }
+	text = { trigger = { var:itf_ballot_1_3 = 8 } localization_key = itf_value_8 }
+	text = { trigger = { var:itf_ballot_1_3 = 9 } localization_key = itf_value_9 }
+	text = { trigger = { var:itf_ballot_1_3 = 10 } localization_key = itf_value_10 }
+	text = { trigger = { var:itf_ballot_1_3 = 11 } localization_key = itf_value_11 }
+	text = { trigger = { var:itf_ballot_1_3 = 12 } localization_key = itf_value_12 }
+	text = { trigger = { var:itf_ballot_1_3 = 13 } localization_key = itf_value_13 }
+	text = { trigger = { var:itf_ballot_1_3 = 14 } localization_key = itf_value_14 }
+	text = { trigger = { var:itf_ballot_1_3 = 15 } localization_key = itf_value_15 }
+	text = { trigger = { var:itf_ballot_1_3 = 16 } localization_key = itf_value_16 }
+	text = { trigger = { var:itf_ballot_1_3 = 17 } localization_key = itf_value_17 }
+	text = { trigger = { var:itf_ballot_1_3 = 18 } localization_key = itf_value_18 }
+	text = { trigger = { var:itf_ballot_1_3 = 19 } localization_key = itf_value_19 }
+	text = { trigger = { var:itf_ballot_1_3 = 20 } localization_key = itf_value_20 }
+	text = { trigger = { var:itf_ballot_1_3 = 21 } localization_key = itf_value_21 }
+	text = { trigger = { var:itf_ballot_1_3 = 22 } localization_key = itf_value_22 }
+	text = { trigger = { var:itf_ballot_1_3 = 23 } localization_key = itf_value_23 }
+	text = { trigger = { var:itf_ballot_1_3 = 24 } localization_key = itf_value_24 }
+}
+
+itf_ballot_2_1 = {
+	type = country
+	text = { trigger = { var:itf_ballot_2_1 = 1 } localization_key = itf_value_1 }
+	text = { trigger = { var:itf_ballot_2_1 = 2 } localization_key = itf_value_2 }
+	text = { trigger = { var:itf_ballot_2_1 = 3 } localization_key = itf_value_3 }
+	text = { trigger = { var:itf_ballot_2_1 = 4 } localization_key = itf_value_4 }
+	text = { trigger = { var:itf_ballot_2_1 = 5 } localization_key = itf_value_5 }
+	text = { trigger = { var:itf_ballot_2_1 = 6 } localization_key = itf_value_6 }
+	text = { trigger = { var:itf_ballot_2_1 = 7 } localization_key = itf_value_7 }
+	text = { trigger = { var:itf_ballot_2_1 = 8 } localization_key = itf_value_8 }
+	text = { trigger = { var:itf_ballot_2_1 = 9 } localization_key = itf_value_9 }
+	text = { trigger = { var:itf_ballot_2_1 = 10 } localization_key = itf_value_10 }
+	text = { trigger = { var:itf_ballot_2_1 = 11 } localization_key = itf_value_11 }
+	text = { trigger = { var:itf_ballot_2_1 = 12 } localization_key = itf_value_12 }
+	text = { trigger = { var:itf_ballot_2_1 = 13 } localization_key = itf_value_13 }
+	text = { trigger = { var:itf_ballot_2_1 = 14 } localization_key = itf_value_14 }
+	text = { trigger = { var:itf_ballot_2_1 = 15 } localization_key = itf_value_15 }
+	text = { trigger = { var:itf_ballot_2_1 = 16 } localization_key = itf_value_16 }
+	text = { trigger = { var:itf_ballot_2_1 = 17 } localization_key = itf_value_17 }
+	text = { trigger = { var:itf_ballot_2_1 = 18 } localization_key = itf_value_18 }
+	text = { trigger = { var:itf_ballot_2_1 = 19 } localization_key = itf_value_19 }
+	text = { trigger = { var:itf_ballot_2_1 = 20 } localization_key = itf_value_20 }
+	text = { trigger = { var:itf_ballot_2_1 = 21 } localization_key = itf_value_21 }
+	text = { trigger = { var:itf_ballot_2_1 = 22 } localization_key = itf_value_22 }
+	text = { trigger = { var:itf_ballot_2_1 = 23 } localization_key = itf_value_23 }
+	text = { trigger = { var:itf_ballot_2_1 = 24 } localization_key = itf_value_24 }
+}
+
+itf_ballot_2_2 = {
+	type = country
+	text = { trigger = { var:itf_ballot_2_2 = 1 } localization_key = itf_value_1 }
+	text = { trigger = { var:itf_ballot_2_2 = 2 } localization_key = itf_value_2 }
+	text = { trigger = { var:itf_ballot_2_2 = 3 } localization_key = itf_value_3 }
+	text = { trigger = { var:itf_ballot_2_2 = 4 } localization_key = itf_value_4 }
+	text = { trigger = { var:itf_ballot_2_2 = 5 } localization_key = itf_value_5 }
+	text = { trigger = { var:itf_ballot_2_2 = 6 } localization_key = itf_value_6 }
+	text = { trigger = { var:itf_ballot_2_2 = 7 } localization_key = itf_value_7 }
+	text = { trigger = { var:itf_ballot_2_2 = 8 } localization_key = itf_value_8 }
+	text = { trigger = { var:itf_ballot_2_2 = 9 } localization_key = itf_value_9 }
+	text = { trigger = { var:itf_ballot_2_2 = 10 } localization_key = itf_value_10 }
+	text = { trigger = { var:itf_ballot_2_2 = 11 } localization_key = itf_value_11 }
+	text = { trigger = { var:itf_ballot_2_2 = 12 } localization_key = itf_value_12 }
+	text = { trigger = { var:itf_ballot_2_2 = 13 } localization_key = itf_value_13 }
+	text = { trigger = { var:itf_ballot_2_2 = 14 } localization_key = itf_value_14 }
+	text = { trigger = { var:itf_ballot_2_2 = 15 } localization_key = itf_value_15 }
+	text = { trigger = { var:itf_ballot_2_2 = 16 } localization_key = itf_value_16 }
+	text = { trigger = { var:itf_ballot_2_2 = 17 } localization_key = itf_value_17 }
+	text = { trigger = { var:itf_ballot_2_2 = 18 } localization_key = itf_value_18 }
+	text = { trigger = { var:itf_ballot_2_2 = 19 } localization_key = itf_value_19 }
+	text = { trigger = { var:itf_ballot_2_2 = 20 } localization_key = itf_value_20 }
+	text = { trigger = { var:itf_ballot_2_2 = 21 } localization_key = itf_value_21 }
+	text = { trigger = { var:itf_ballot_2_2 = 22 } localization_key = itf_value_22 }
+	text = { trigger = { var:itf_ballot_2_2 = 23 } localization_key = itf_value_23 }
+	text = { trigger = { var:itf_ballot_2_2 = 24 } localization_key = itf_value_24 }
+}
+
+itf_ballot_2_3 = {
+	type = country
+	text = { trigger = { var:itf_ballot_2_3 = 1 } localization_key = itf_value_1 }
+	text = { trigger = { var:itf_ballot_2_3 = 2 } localization_key = itf_value_2 }
+	text = { trigger = { var:itf_ballot_2_3 = 3 } localization_key = itf_value_3 }
+	text = { trigger = { var:itf_ballot_2_3 = 4 } localization_key = itf_value_4 }
+	text = { trigger = { var:itf_ballot_2_3 = 5 } localization_key = itf_value_5 }
+	text = { trigger = { var:itf_ballot_2_3 = 6 } localization_key = itf_value_6 }
+	text = { trigger = { var:itf_ballot_2_3 = 7 } localization_key = itf_value_7 }
+	text = { trigger = { var:itf_ballot_2_3 = 8 } localization_key = itf_value_8 }
+	text = { trigger = { var:itf_ballot_2_3 = 9 } localization_key = itf_value_9 }
+	text = { trigger = { var:itf_ballot_2_3 = 10 } localization_key = itf_value_10 }
+	text = { trigger = { var:itf_ballot_2_3 = 11 } localization_key = itf_value_11 }
+	text = { trigger = { var:itf_ballot_2_3 = 12 } localization_key = itf_value_12 }
+	text = { trigger = { var:itf_ballot_2_3 = 13 } localization_key = itf_value_13 }
+	text = { trigger = { var:itf_ballot_2_3 = 14 } localization_key = itf_value_14 }
+	text = { trigger = { var:itf_ballot_2_3 = 15 } localization_key = itf_value_15 }
+	text = { trigger = { var:itf_ballot_2_3 = 16 } localization_key = itf_value_16 }
+	text = { trigger = { var:itf_ballot_2_3 = 17 } localization_key = itf_value_17 }
+	text = { trigger = { var:itf_ballot_2_3 = 18 } localization_key = itf_value_18 }
+	text = { trigger = { var:itf_ballot_2_3 = 19 } localization_key = itf_value_19 }
+	text = { trigger = { var:itf_ballot_2_3 = 20 } localization_key = itf_value_20 }
+	text = { trigger = { var:itf_ballot_2_3 = 21 } localization_key = itf_value_21 }
+	text = { trigger = { var:itf_ballot_2_3 = 22 } localization_key = itf_value_22 }
+	text = { trigger = { var:itf_ballot_2_3 = 23 } localization_key = itf_value_23 }
+	text = { trigger = { var:itf_ballot_2_3 = 24 } localization_key = itf_value_24 }
+}
+
+itf_ballot_3_1 = {
+	type = country
+	text = { trigger = { var:itf_ballot_3_1 = 1 } localization_key = itf_value_1 }
+	text = { trigger = { var:itf_ballot_3_1 = 2 } localization_key = itf_value_2 }
+	text = { trigger = { var:itf_ballot_3_1 = 3 } localization_key = itf_value_3 }
+	text = { trigger = { var:itf_ballot_3_1 = 4 } localization_key = itf_value_4 }
+	text = { trigger = { var:itf_ballot_3_1 = 5 } localization_key = itf_value_5 }
+	text = { trigger = { var:itf_ballot_3_1 = 6 } localization_key = itf_value_6 }
+	text = { trigger = { var:itf_ballot_3_1 = 7 } localization_key = itf_value_7 }
+	text = { trigger = { var:itf_ballot_3_1 = 8 } localization_key = itf_value_8 }
+	text = { trigger = { var:itf_ballot_3_1 = 9 } localization_key = itf_value_9 }
+	text = { trigger = { var:itf_ballot_3_1 = 10 } localization_key = itf_value_10 }
+	text = { trigger = { var:itf_ballot_3_1 = 11 } localization_key = itf_value_11 }
+	text = { trigger = { var:itf_ballot_3_1 = 12 } localization_key = itf_value_12 }
+	text = { trigger = { var:itf_ballot_3_1 = 13 } localization_key = itf_value_13 }
+	text = { trigger = { var:itf_ballot_3_1 = 14 } localization_key = itf_value_14 }
+	text = { trigger = { var:itf_ballot_3_1 = 15 } localization_key = itf_value_15 }
+	text = { trigger = { var:itf_ballot_3_1 = 16 } localization_key = itf_value_16 }
+	text = { trigger = { var:itf_ballot_3_1 = 17 } localization_key = itf_value_17 }
+	text = { trigger = { var:itf_ballot_3_1 = 18 } localization_key = itf_value_18 }
+	text = { trigger = { var:itf_ballot_3_1 = 19 } localization_key = itf_value_19 }
+	text = { trigger = { var:itf_ballot_3_1 = 20 } localization_key = itf_value_20 }
+	text = { trigger = { var:itf_ballot_3_1 = 21 } localization_key = itf_value_21 }
+	text = { trigger = { var:itf_ballot_3_1 = 22 } localization_key = itf_value_22 }
+	text = { trigger = { var:itf_ballot_3_1 = 23 } localization_key = itf_value_23 }
+	text = { trigger = { var:itf_ballot_3_1 = 24 } localization_key = itf_value_24 }
+}
+
+itf_ballot_3_2 = {
+	type = country
+	text = { trigger = { var:itf_ballot_3_2 = 1 } localization_key = itf_value_1 }
+	text = { trigger = { var:itf_ballot_3_2 = 2 } localization_key = itf_value_2 }
+	text = { trigger = { var:itf_ballot_3_2 = 3 } localization_key = itf_value_3 }
+	text = { trigger = { var:itf_ballot_3_2 = 4 } localization_key = itf_value_4 }
+	text = { trigger = { var:itf_ballot_3_2 = 5 } localization_key = itf_value_5 }
+	text = { trigger = { var:itf_ballot_3_2 = 6 } localization_key = itf_value_6 }
+	text = { trigger = { var:itf_ballot_3_2 = 7 } localization_key = itf_value_7 }
+	text = { trigger = { var:itf_ballot_3_2 = 8 } localization_key = itf_value_8 }
+	text = { trigger = { var:itf_ballot_3_2 = 9 } localization_key = itf_value_9 }
+	text = { trigger = { var:itf_ballot_3_2 = 10 } localization_key = itf_value_10 }
+	text = { trigger = { var:itf_ballot_3_2 = 11 } localization_key = itf_value_11 }
+	text = { trigger = { var:itf_ballot_3_2 = 12 } localization_key = itf_value_12 }
+	text = { trigger = { var:itf_ballot_3_2 = 13 } localization_key = itf_value_13 }
+	text = { trigger = { var:itf_ballot_3_2 = 14 } localization_key = itf_value_14 }
+	text = { trigger = { var:itf_ballot_3_2 = 15 } localization_key = itf_value_15 }
+	text = { trigger = { var:itf_ballot_3_2 = 16 } localization_key = itf_value_16 }
+	text = { trigger = { var:itf_ballot_3_2 = 17 } localization_key = itf_value_17 }
+	text = { trigger = { var:itf_ballot_3_2 = 18 } localization_key = itf_value_18 }
+	text = { trigger = { var:itf_ballot_3_2 = 19 } localization_key = itf_value_19 }
+	text = { trigger = { var:itf_ballot_3_2 = 20 } localization_key = itf_value_20 }
+	text = { trigger = { var:itf_ballot_3_2 = 21 } localization_key = itf_value_21 }
+	text = { trigger = { var:itf_ballot_3_2 = 22 } localization_key = itf_value_22 }
+	text = { trigger = { var:itf_ballot_3_2 = 23 } localization_key = itf_value_23 }
+	text = { trigger = { var:itf_ballot_3_2 = 24 } localization_key = itf_value_24 }
+}
+
+itf_ballot_3_3 = {
+	type = country
+	text = { trigger = { var:itf_ballot_3_3 = 1 } localization_key = itf_value_1 }
+	text = { trigger = { var:itf_ballot_3_3 = 2 } localization_key = itf_value_2 }
+	text = { trigger = { var:itf_ballot_3_3 = 3 } localization_key = itf_value_3 }
+	text = { trigger = { var:itf_ballot_3_3 = 4 } localization_key = itf_value_4 }
+	text = { trigger = { var:itf_ballot_3_3 = 5 } localization_key = itf_value_5 }
+	text = { trigger = { var:itf_ballot_3_3 = 6 } localization_key = itf_value_6 }
+	text = { trigger = { var:itf_ballot_3_3 = 7 } localization_key = itf_value_7 }
+	text = { trigger = { var:itf_ballot_3_3 = 8 } localization_key = itf_value_8 }
+	text = { trigger = { var:itf_ballot_3_3 = 9 } localization_key = itf_value_9 }
+	text = { trigger = { var:itf_ballot_3_3 = 10 } localization_key = itf_value_10 }
+	text = { trigger = { var:itf_ballot_3_3 = 11 } localization_key = itf_value_11 }
+	text = { trigger = { var:itf_ballot_3_3 = 12 } localization_key = itf_value_12 }
+	text = { trigger = { var:itf_ballot_3_3 = 13 } localization_key = itf_value_13 }
+	text = { trigger = { var:itf_ballot_3_3 = 14 } localization_key = itf_value_14 }
+	text = { trigger = { var:itf_ballot_3_3 = 15 } localization_key = itf_value_15 }
+	text = { trigger = { var:itf_ballot_3_3 = 16 } localization_key = itf_value_16 }
+	text = { trigger = { var:itf_ballot_3_3 = 17 } localization_key = itf_value_17 }
+	text = { trigger = { var:itf_ballot_3_3 = 18 } localization_key = itf_value_18 }
+	text = { trigger = { var:itf_ballot_3_3 = 19 } localization_key = itf_value_19 }
+	text = { trigger = { var:itf_ballot_3_3 = 20 } localization_key = itf_value_20 }
+	text = { trigger = { var:itf_ballot_3_3 = 21 } localization_key = itf_value_21 }
+	text = { trigger = { var:itf_ballot_3_3 = 22 } localization_key = itf_value_22 }
+	text = { trigger = { var:itf_ballot_3_3 = 23 } localization_key = itf_value_23 }
+	text = { trigger = { var:itf_ballot_3_3 = 24 } localization_key = itf_value_24 }
+}

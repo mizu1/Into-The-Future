@@ -1,0 +1,1267 @@
+﻿flowcontainer = {
+    name = "widget_je_itfd_ledger"
+    direction = vertical
+    widget = {
+        size = { 498 484 }
+text_single = { using = Font_Size_Small position = { 5 0 } size = { 240 25 } raw_text = "[Localize('itfd_ui_bill')]  £[JournalEntry.GetCountry.MakeScope.Var('itfd_bill').GetValue|1]" }
+text_single = { using = Font_Size_Small position = { 248 0 } size = { 245 25 } raw_text = "[Localize('itfd_ui_estimate')]  £[JournalEntry.GetCountry.MakeScope.Var('itfd_estimate').GetValue|1]" }
+text_single = { using = Font_Size_Small position = { 5 26 } size = { 490 25 } raw_text = "[Localize('itfd_ui_help')]" }
+text_single = { using = Font_Size_Small position = { 5 52 } size = { 490 25 } raw_text = "[Localize('itfd_ui_lock')]" }
+button_standard = {
+    position = { 3 82 } size = { 79 32 }
+    text = "itfd_ui_tab_1"
+    enabled = "[GetScriptedGui('itfd_ui_tab_1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tab_1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 85 82 } size = { 79 32 }
+    text = "itfd_ui_tab_2"
+    enabled = "[GetScriptedGui('itfd_ui_tab_2').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tab_2').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 167 82 } size = { 79 32 }
+    text = "itfd_ui_tab_3"
+    enabled = "[GetScriptedGui('itfd_ui_tab_3').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tab_3').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 249 82 } size = { 79 32 }
+    text = "itfd_ui_tab_4"
+    enabled = "[GetScriptedGui('itfd_ui_tab_4').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tab_4').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 331 82 } size = { 79 32 }
+    text = "itfd_ui_tab_5"
+    enabled = "[GetScriptedGui('itfd_ui_tab_5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tab_5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 413 82 } size = { 79 32 }
+    text = "itfd_ui_tab_6"
+    enabled = "[GetScriptedGui('itfd_ui_tab_6').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tab_6').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 121 } size = { 80 25 } raw_text = "[Localize('itfd_ui_good')]" }
+text_single = { using = Font_Size_Small position = { 90 121 } size = { 66 25 } raw_text = "[Localize('itfd_ui_unit')]" }
+text_single = { using = Font_Size_Small position = { 160 121 } size = { 47 25 } raw_text = "[Localize('itfd_ui_rate')]" }
+text_single = { using = Font_Size_Small position = { 210 121 } size = { 48 25 } raw_text = "[Localize('itfd_ui_draft')]" }
+text_single = { using = Font_Size_Small position = { 266 121 } size = { 125 25 } raw_text = "[Localize('itfd_ui_step')]" }
+text_single = { using = Font_Size_Small position = { 398 121 } size = { 98 25 } raw_text = "[Localize('itfd_ui_sum')]" }
+widget = {
+    position = { 0 147 } size = { 498 266 }
+    visible = "[GetScriptedGui('itfd_ui_page_1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+text_single = { using = Font_Size_Small position = { 5 3 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_grain')]" }
+text_single = { using = Font_Size_Small position = { 90 3 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_grain').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 3 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_grain').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 3 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_grain').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 3 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_grain').GetValue|1]" }
+button_standard = {
+    position = { 246 0 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_grain_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_grain_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 0 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_grain_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_grain_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 0 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_grain_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_grain_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 0 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_grain_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_grain_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 41 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_fish')]" }
+text_single = { using = Font_Size_Small position = { 90 41 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_fish').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 41 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_fish').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 41 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_fish').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 41 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_fish').GetValue|1]" }
+button_standard = {
+    position = { 246 38 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_fish_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fish_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 38 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_fish_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fish_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 38 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_fish_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fish_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 38 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_fish_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fish_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 79 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_meat')]" }
+text_single = { using = Font_Size_Small position = { 90 79 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_meat').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 79 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_meat').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 79 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_meat').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 79 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_meat').GetValue|1]" }
+button_standard = {
+    position = { 246 76 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_meat_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_meat_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 76 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_meat_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_meat_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 76 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_meat_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_meat_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 76 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_meat_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_meat_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 117 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_fruit')]" }
+text_single = { using = Font_Size_Small position = { 90 117 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_fruit').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 117 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_fruit').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 117 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_fruit').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 117 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_fruit').GetValue|1]" }
+button_standard = {
+    position = { 246 114 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_fruit_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fruit_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 114 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_fruit_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fruit_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 114 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_fruit_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fruit_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 114 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_fruit_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fruit_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 155 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_groceries')]" }
+text_single = { using = Font_Size_Small position = { 90 155 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_groceries').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 155 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_groceries').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 155 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_groceries').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 155 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_groceries').GetValue|1]" }
+button_standard = {
+    position = { 246 152 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_groceries_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_groceries_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 152 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_groceries_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_groceries_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 152 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_groceries_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_groceries_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 152 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_groceries_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_groceries_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 193 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_sugar')]" }
+text_single = { using = Font_Size_Small position = { 90 193 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_sugar').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 193 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_sugar').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 193 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_sugar').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 193 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_sugar').GetValue|1]" }
+button_standard = {
+    position = { 246 190 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_sugar_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_sugar_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 190 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_sugar_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_sugar_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 190 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_sugar_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_sugar_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 190 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_sugar_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_sugar_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+}
+widget = {
+    position = { 0 147 } size = { 498 266 }
+    visible = "[GetScriptedGui('itfd_ui_page_2').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+text_single = { using = Font_Size_Small position = { 5 3 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_clothes')]" }
+text_single = { using = Font_Size_Small position = { 90 3 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_clothes').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 3 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_clothes').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 3 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_clothes').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 3 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_clothes').GetValue|1]" }
+button_standard = {
+    position = { 246 0 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_clothes_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_clothes_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 0 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_clothes_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_clothes_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 0 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_clothes_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_clothes_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 0 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_clothes_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_clothes_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 41 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_fabric')]" }
+text_single = { using = Font_Size_Small position = { 90 41 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_fabric').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 41 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_fabric').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 41 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_fabric').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 41 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_fabric').GetValue|1]" }
+button_standard = {
+    position = { 246 38 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_fabric_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fabric_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 38 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_fabric_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fabric_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 38 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_fabric_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fabric_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 38 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_fabric_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fabric_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 79 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_furniture')]" }
+text_single = { using = Font_Size_Small position = { 90 79 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_furniture').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 79 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_furniture').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 79 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_furniture').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 79 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_furniture').GetValue|1]" }
+button_standard = {
+    position = { 246 76 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_furniture_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_furniture_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 76 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_furniture_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_furniture_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 76 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_furniture_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_furniture_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 76 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_furniture_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_furniture_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 117 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_wood')]" }
+text_single = { using = Font_Size_Small position = { 90 117 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_wood').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 117 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_wood').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 117 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_wood').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 117 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_wood').GetValue|1]" }
+button_standard = {
+    position = { 246 114 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_wood_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_wood_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 114 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_wood_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_wood_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 114 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_wood_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_wood_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 114 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_wood_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_wood_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 155 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_glass')]" }
+text_single = { using = Font_Size_Small position = { 90 155 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_glass').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 155 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_glass').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 155 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_glass').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 155 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_glass').GetValue|1]" }
+button_standard = {
+    position = { 246 152 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_glass_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_glass_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 152 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_glass_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_glass_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 152 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_glass_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_glass_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 152 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_glass_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_glass_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 193 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_paper')]" }
+text_single = { using = Font_Size_Small position = { 90 193 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_paper').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 193 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_paper').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 193 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_paper').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 193 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_paper').GetValue|1]" }
+button_standard = {
+    position = { 246 190 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_paper_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_paper_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 190 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_paper_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_paper_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 190 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_paper_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_paper_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 190 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_paper_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_paper_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+}
+widget = {
+    position = { 0 147 } size = { 498 266 }
+    visible = "[GetScriptedGui('itfd_ui_page_3').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+text_single = { using = Font_Size_Small position = { 5 3 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_services')]" }
+text_single = { using = Font_Size_Small position = { 90 3 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_services').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 3 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_services').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 3 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_services').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 3 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_services').GetValue|1]" }
+button_standard = {
+    position = { 246 0 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_services_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_services_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 0 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_services_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_services_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 0 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_services_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_services_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 0 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_services_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_services_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 41 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_electricity')]" }
+text_single = { using = Font_Size_Small position = { 90 41 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_electricity').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 41 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_electricity').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 41 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_electricity').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 41 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_electricity').GetValue|1]" }
+button_standard = {
+    position = { 246 38 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_electricity_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_electricity_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 38 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_electricity_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_electricity_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 38 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_electricity_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_electricity_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 38 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_electricity_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_electricity_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 79 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_coal')]" }
+text_single = { using = Font_Size_Small position = { 90 79 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_coal').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 79 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_coal').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 79 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_coal').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 79 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_coal').GetValue|1]" }
+button_standard = {
+    position = { 246 76 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_coal_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_coal_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 76 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_coal_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_coal_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 76 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_coal_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_coal_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 76 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_coal_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_coal_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 117 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_oil')]" }
+text_single = { using = Font_Size_Small position = { 90 117 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_oil').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 117 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_oil').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 117 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_oil').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 117 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_oil').GetValue|1]" }
+button_standard = {
+    position = { 246 114 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_oil_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_oil_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 114 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_oil_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_oil_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 114 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_oil_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_oil_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 114 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_oil_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_oil_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 155 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_transportation')]" }
+text_single = { using = Font_Size_Small position = { 90 155 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_transportation').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 155 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_transportation').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 155 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_transportation').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 155 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_transportation').GetValue|1]" }
+button_standard = {
+    position = { 246 152 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_transportation_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_transportation_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 152 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_transportation_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_transportation_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 152 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_transportation_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_transportation_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 152 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_transportation_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_transportation_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 193 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_telephones')]" }
+text_single = { using = Font_Size_Small position = { 90 193 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_telephones').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 193 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_telephones').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 193 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_telephones').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 193 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_telephones').GetValue|1]" }
+button_standard = {
+    position = { 246 190 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_telephones_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_telephones_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 190 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_telephones_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_telephones_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 190 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_telephones_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_telephones_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 190 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_telephones_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_telephones_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 231 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_automobiles')]" }
+text_single = { using = Font_Size_Small position = { 90 231 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_automobiles').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 231 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_automobiles').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 231 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_automobiles').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 231 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_automobiles').GetValue|1]" }
+button_standard = {
+    position = { 246 228 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_automobiles_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_automobiles_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 228 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_automobiles_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_automobiles_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 228 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_automobiles_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_automobiles_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 228 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_automobiles_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_automobiles_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+}
+widget = {
+    position = { 0 147 } size = { 498 266 }
+    visible = "[GetScriptedGui('itfd_ui_page_4').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+text_single = { using = Font_Size_Small position = { 5 3 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_luxury_clothes')]" }
+text_single = { using = Font_Size_Small position = { 90 3 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_luxury_clothes').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 3 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_luxury_clothes').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 3 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_luxury_clothes').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 3 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_luxury_clothes').GetValue|1]" }
+button_standard = {
+    position = { 246 0 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_luxury_clothes_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_luxury_clothes_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 0 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_luxury_clothes_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_luxury_clothes_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 0 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_luxury_clothes_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_luxury_clothes_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 0 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_luxury_clothes_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_luxury_clothes_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 41 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_luxury_furniture')]" }
+text_single = { using = Font_Size_Small position = { 90 41 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_luxury_furniture').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 41 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_luxury_furniture').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 41 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_luxury_furniture').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 41 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_luxury_furniture').GetValue|1]" }
+button_standard = {
+    position = { 246 38 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_luxury_furniture_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_luxury_furniture_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 38 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_luxury_furniture_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_luxury_furniture_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 38 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_luxury_furniture_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_luxury_furniture_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 38 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_luxury_furniture_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_luxury_furniture_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 79 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_porcelain')]" }
+text_single = { using = Font_Size_Small position = { 90 79 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_porcelain').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 79 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_porcelain').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 79 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_porcelain').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 79 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_porcelain').GetValue|1]" }
+button_standard = {
+    position = { 246 76 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_porcelain_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_porcelain_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 76 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_porcelain_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_porcelain_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 76 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_porcelain_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_porcelain_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 76 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_porcelain_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_porcelain_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 117 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_silk')]" }
+text_single = { using = Font_Size_Small position = { 90 117 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_silk').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 117 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_silk').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 117 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_silk').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 117 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_silk').GetValue|1]" }
+button_standard = {
+    position = { 246 114 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_silk_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_silk_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 114 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_silk_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_silk_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 114 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_silk_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_silk_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 114 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_silk_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_silk_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 155 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_radios')]" }
+text_single = { using = Font_Size_Small position = { 90 155 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_radios').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 155 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_radios').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 155 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_radios').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 155 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_radios').GetValue|1]" }
+button_standard = {
+    position = { 246 152 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_radios_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_radios_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 152 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_radios_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_radios_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 152 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_radios_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_radios_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 152 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_radios_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_radios_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 193 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_fine_art')]" }
+text_single = { using = Font_Size_Small position = { 90 193 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_fine_art').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 193 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_fine_art').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 193 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_fine_art').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 193 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_fine_art').GetValue|1]" }
+button_standard = {
+    position = { 246 190 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_fine_art_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fine_art_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 190 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_fine_art_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fine_art_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 190 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_fine_art_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fine_art_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 190 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_fine_art_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_fine_art_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+}
+widget = {
+    position = { 0 147 } size = { 498 266 }
+    visible = "[GetScriptedGui('itfd_ui_page_5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+text_single = { using = Font_Size_Small position = { 5 3 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_tea')]" }
+text_single = { using = Font_Size_Small position = { 90 3 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_tea').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 3 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_tea').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 3 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_tea').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 3 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_tea').GetValue|1]" }
+button_standard = {
+    position = { 246 0 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_tea_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tea_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 0 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_tea_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tea_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 0 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_tea_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tea_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 0 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_tea_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tea_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 41 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_coffee')]" }
+text_single = { using = Font_Size_Small position = { 90 41 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_coffee').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 41 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_coffee').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 41 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_coffee').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 41 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_coffee').GetValue|1]" }
+button_standard = {
+    position = { 246 38 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_coffee_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_coffee_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 38 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_coffee_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_coffee_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 38 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_coffee_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_coffee_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 38 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_coffee_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_coffee_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 79 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_wine')]" }
+text_single = { using = Font_Size_Small position = { 90 79 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_wine').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 79 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_wine').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 79 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_wine').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 79 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_wine').GetValue|1]" }
+button_standard = {
+    position = { 246 76 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_wine_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_wine_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 76 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_wine_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_wine_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 76 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_wine_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_wine_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 76 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_wine_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_wine_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 117 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_liquor')]" }
+text_single = { using = Font_Size_Small position = { 90 117 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_liquor').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 117 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_liquor').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 117 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_liquor').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 117 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_liquor').GetValue|1]" }
+button_standard = {
+    position = { 246 114 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_liquor_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_liquor_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 114 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_liquor_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_liquor_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 114 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_liquor_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_liquor_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 114 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_liquor_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_liquor_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 155 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_tobacco')]" }
+text_single = { using = Font_Size_Small position = { 90 155 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_tobacco').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 155 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_tobacco').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 155 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_tobacco').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 155 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_tobacco').GetValue|1]" }
+button_standard = {
+    position = { 246 152 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_tobacco_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tobacco_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 152 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_tobacco_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tobacco_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 152 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_tobacco_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tobacco_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 152 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_tobacco_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_tobacco_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 193 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_opium')]" }
+text_single = { using = Font_Size_Small position = { 90 193 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_opium').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 193 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_opium').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 193 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_opium').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 193 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_opium').GetValue|1]" }
+button_standard = {
+    position = { 246 190 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_opium_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_opium_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 190 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_opium_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_opium_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 190 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_opium_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_opium_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 190 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_opium_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_opium_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+}
+widget = {
+    position = { 0 147 } size = { 498 266 }
+    visible = "[GetScriptedGui('itfd_ui_page_6').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+text_single = { using = Font_Size_Small position = { 5 3 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_small_arms')]" }
+text_single = { using = Font_Size_Small position = { 90 3 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_small_arms').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 3 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_small_arms').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 3 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_small_arms').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 3 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_small_arms').GetValue|1]" }
+button_standard = {
+    position = { 246 0 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_small_arms_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_small_arms_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 0 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_small_arms_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_small_arms_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 0 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_small_arms_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_small_arms_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 0 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_small_arms_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_small_arms_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 41 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_aeroplanes')]" }
+text_single = { using = Font_Size_Small position = { 90 41 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_aeroplanes').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 41 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_aeroplanes').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 41 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_aeroplanes').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 41 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_aeroplanes').GetValue|1]" }
+button_standard = {
+    position = { 246 38 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_aeroplanes_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_aeroplanes_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 38 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_aeroplanes_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_aeroplanes_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 38 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_aeroplanes_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_aeroplanes_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 38 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_aeroplanes_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_aeroplanes_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 79 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_clippers')]" }
+text_single = { using = Font_Size_Small position = { 90 79 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_clippers').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 79 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_clippers').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 79 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_clippers').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 79 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_clippers').GetValue|1]" }
+button_standard = {
+    position = { 246 76 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_clippers_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_clippers_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 76 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_clippers_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_clippers_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 76 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_clippers_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_clippers_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 76 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_clippers_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_clippers_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+text_single = { using = Font_Size_Small position = { 5 117 } size = { 84 25 } raw_text = "[Localize('itfd_ui_item_steamers')]" }
+text_single = { using = Font_Size_Small position = { 90 117 } size = { 68 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_units_steamers').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 163 117 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_rate_steamers').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 213 117 } size = { 44 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_draft_steamers').GetValue|0]" }
+text_single = { using = Font_Size_Small position = { 398 117 } size = { 98 25 } raw_text = "[JournalEntry.GetCountry.MakeScope.Var('itfd_quote_steamers').GetValue|1]" }
+button_standard = {
+    position = { 246 114 } size = { 36 32 }
+    text = "itfd_step_m5"
+    enabled = "[GetScriptedGui('itfd_ui_steamers_m5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_steamers_m5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 283 114 } size = { 36 32 }
+    text = "itfd_step_m1"
+    enabled = "[GetScriptedGui('itfd_ui_steamers_m1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_steamers_m1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 320 114 } size = { 36 32 }
+    text = "itfd_step_p1"
+    enabled = "[GetScriptedGui('itfd_ui_steamers_p1').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_steamers_p1').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+button_standard = {
+    position = { 357 114 } size = { 36 32 }
+    text = "itfd_step_p5"
+    enabled = "[GetScriptedGui('itfd_ui_steamers_p5').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_steamers_p5').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    buttonText = { text_single = { size = { 100% 100% } autoresize = no margin = { 1 0 } align = center|nobaseline using = Font_Size_Small } }
+}
+}
+button_standard = {
+    position = { 3 418 } size = { 120 32 }
+    text = "itfd_ui_apply"
+    enabled = "[GetScriptedGui('itfd_ui_apply').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_apply').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    
+}
+button_standard = {
+    position = { 126 418 } size = { 120 32 }
+    text = "itfd_ui_undo"
+    enabled = "[GetScriptedGui('itfd_ui_undo').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_undo').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    
+}
+button_standard = {
+    position = { 249 418 } size = { 120 32 }
+    text = "itfd_ui_blank"
+    enabled = "[GetScriptedGui('itfd_ui_blank').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_blank').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    
+}
+button_standard = {
+    position = { 372 418 } size = { 120 32 }
+    text = "itfd_ui_halt"
+    enabled = "[GetScriptedGui('itfd_ui_halt').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    onclick = "[GetScriptedGui('itfd_ui_halt').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    
+}
+text_single = { using = Font_Size_Small position = { 5 455 } size = { 490 25 } raw_text = "[Localize('itfd_ui_reach')] [JournalEntry.GetCountry.MakeScope.Var('itfd_reach').GetValue|0]%    [Localize('itfd_ui_issue')] £[JournalEntry.GetCountry.MakeScope.Var('itfd_issue').GetValue|0]" }
+    }
+}

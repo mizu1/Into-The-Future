@@ -1,0 +1,5360 @@
+﻿pm_itf_c1 = {
+	texture = "gfx/itf/pm_itf_c1.dds"
+	unlocking_technologies = { itf_integrated_circuit }
+	# prior: itf_integrated_circuit
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_copper_add = 6
+			goods_input_glass_add = 5
+			goods_input_electricity_add = 10
+			goods_output_itf_chips_add = 32
+		}
+		level_scaled = {
+			building_employment_machinists_add = 700
+			building_employment_engineers_add = 500
+		}
+	}
+}
+
+pm_itf_c2 = {
+	texture = "gfx/itf/pm_itf_c2.dds"
+	unlocking_technologies = { itf_microprocessor }
+	# prior: itf_microprocessor
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_copper_add = 8
+			goods_input_glass_add = 7
+			goods_input_electricity_add = 15
+			goods_output_itf_chips_add = 54
+		}
+		level_scaled = {
+			building_employment_machinists_add = 700
+			building_employment_engineers_add = 500
+		}
+	}
+}
+
+pm_itf_c3 = {
+	texture = "gfx/itf/pm_itf_c3.dds"
+	unlocking_technologies = { itf_vlsi }
+	# prior: itf_vlsi
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_copper_add = 11
+			goods_input_glass_add = 10
+			goods_input_electricity_add = 24
+			goods_output_itf_chips_add = 90
+		}
+		level_scaled = {
+			building_employment_machinists_add = 700
+			building_employment_engineers_add = 700
+		}
+	}
+}
+
+pm_itf_c4 = {
+	texture = "gfx/itf/pm_itf_c4.dds"
+	unlocking_technologies = { itf_accelerators }
+	# prior: itf_accelerators
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_copper_add = 15
+			goods_input_glass_add = 13
+			goods_input_electricity_add = 36
+			goods_input_itf_computers_add = 4
+			goods_output_itf_chips_add = 142
+		}
+		level_scaled = {
+			building_employment_machinists_add = 600
+			building_employment_engineers_add = 800
+		}
+	}
+}
+
+pm_itf_d1 = {
+	texture = "gfx/itf/pm_itf_d1.dds"
+	unlocking_technologies = { itf_computer }
+	# prior: itf_computer
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_radios_add = 2
+			goods_input_glass_add = 4
+			goods_input_steel_add = 2
+			goods_input_electricity_add = 8
+			goods_output_itf_computers_add = 14
+		}
+		level_scaled = {
+			building_employment_engineers_add = 400
+			building_employment_clerks_add = 200
+		}
+	}
+}
+
+pm_itf_d2 = {
+	texture = "gfx/itf/pm_itf_d2.dds"
+	unlocking_technologies = { itf_integrated_circuit }
+	# prior: itf_computer itf_integrated_circuit
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_chips_add = 10
+			goods_input_steel_add = 6
+			goods_input_electricity_add = 9
+			goods_output_itf_computers_add = 32
+		}
+		level_scaled = {
+			building_employment_machinists_add = 600
+			building_employment_engineers_add = 400
+			building_employment_clerks_add = 200
+		}
+	}
+}
+
+pm_itf_d3 = {
+	texture = "gfx/itf/pm_itf_d3.dds"
+	unlocking_technologies = { itf_microprocessor }
+	# prior: itf_microprocessor
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_chips_add = 15
+			goods_input_steel_add = 8
+			goods_input_electricity_add = 12
+			goods_output_itf_computers_add = 52
+		}
+		level_scaled = {
+			building_employment_machinists_add = 500
+			building_employment_engineers_add = 450
+			building_employment_clerks_add = 150
+		}
+	}
+}
+
+pm_itf_d4 = {
+	texture = "gfx/itf/pm_itf_d4.dds"
+	unlocking_technologies = { itf_vision }
+	# prior: itf_distributed_computing itf_vision
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_chips_add = 20
+			goods_input_steel_add = 10
+			goods_input_electricity_add = 17
+			goods_input_itf_compute_add = 5
+			goods_output_itf_computers_add = 78
+		}
+		level_scaled = {
+			building_employment_machinists_add = 350
+			building_employment_engineers_add = 500
+			building_employment_clerks_add = 150
+		}
+	}
+}
+
+pm_itf_r1 = {
+	texture = "gfx/itf/pm_itf_r1.dds"
+	unlocking_technologies = { itf_industrial_arm }
+	# prior: itf_industrial_arm
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 8
+			goods_input_steel_add = 6
+			goods_input_copper_add = 6
+			goods_input_electricity_add = 4
+			goods_output_itf_robots_add = 26
+		}
+		level_scaled = {
+			building_employment_machinists_add = 800
+			building_employment_engineers_add = 400
+		}
+	}
+}
+
+pm_itf_r2 = {
+	texture = "gfx/itf/pm_itf_r2.dds"
+	unlocking_technologies = { itf_flexible_manufacturing }
+	# prior: itf_flexible_manufacturing
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_chips_add = 10
+			goods_input_steel_add = 10
+			goods_input_itf_computers_add = 5
+			goods_input_electricity_add = 8
+			goods_output_itf_robots_add = 45
+		}
+		level_scaled = {
+			building_employment_machinists_add = 800
+			building_employment_engineers_add = 400
+		}
+	}
+}
+
+pm_itf_r3 = {
+	texture = "gfx/itf/pm_itf_r3.dds"
+	unlocking_technologies = { itf_embodiment }
+	# prior: itf_distributed_computing itf_embodiment
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_chips_add = 16
+			goods_input_steel_add = 15
+			goods_input_itf_computers_add = 8
+			goods_input_electricity_add = 12
+			goods_input_itf_ai_services_add = 4
+			goods_output_itf_robots_add = 76
+		}
+		level_scaled = {
+			building_employment_machinists_add = 800
+			building_employment_engineers_add = 450
+		}
+	}
+}
+
+pm_itf_k1 = {
+	texture = "gfx/itf/pm_itf_k1.dds"
+	unlocking_technologies = { itf_distributed_computing }
+	# prior: itf_distributed_computing
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 6
+			goods_input_electricity_add = 20
+			goods_output_itf_compute_add = 48
+		}
+		level_scaled = {
+			building_employment_engineers_add = 600
+		}
+	}
+}
+
+pm_itf_k2 = {
+	texture = "gfx/itf/pm_itf_k2.dds"
+	unlocking_technologies = { itf_cloud }
+	# prior: itf_cloud
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 9
+			goods_input_electricity_add = 27
+			goods_output_itf_compute_add = 82
+		}
+		level_scaled = {
+			building_employment_engineers_add = 650
+			building_employment_clerks_add = 100
+		}
+	}
+}
+
+pm_itf_k3 = {
+	texture = "gfx/itf/pm_itf_k3.dds"
+	unlocking_technologies = { itf_compute_cluster }
+	# prior: itf_compute_cluster
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 11
+			goods_input_itf_chips_add = 8
+			goods_input_electricity_add = 36
+			goods_output_itf_compute_add = 132
+		}
+		level_scaled = {
+			building_employment_engineers_add = 750
+		}
+	}
+}
+
+pm_itf_k4 = {
+	texture = "gfx/itf/pm_itf_k4.dds"
+	unlocking_technologies = { itf_app_ops }
+	# prior: itf_autonomous_compute itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 15
+			goods_input_itf_chips_add = 11
+			goods_input_electricity_add = 52
+			goods_output_itf_compute_add = 202
+		}
+		level_scaled = {
+			building_employment_engineers_add = 420
+			building_employment_machinists_add = 120
+		}
+	}
+}
+
+pm_itf_a0 = {
+	texture = "gfx/itf/pm_itf_a0.dds"
+	unlocking_technologies = { itf_deep_learning }
+	# prior: itf_deep_learning itf_distributed_computing
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_compute_add = 9
+			goods_input_electricity_add = 3
+			goods_output_itf_ai_services_add = 16
+		}
+		level_scaled = {
+			building_employment_engineers_add = 350
+			building_employment_clerks_add = 150
+		}
+	}
+}
+
+pm_itf_a1 = {
+	texture = "gfx/itf/pm_itf_a1.dds"
+	unlocking_technologies = { itf_foundation_model }
+	# prior: itf_foundation_model
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_compute_add = 18
+			goods_input_electricity_add = 5
+			goods_output_itf_ai_services_add = 38
+		}
+		level_scaled = {
+			building_employment_engineers_add = 500
+			building_employment_clerks_add = 300
+		}
+	}
+}
+
+pm_itf_a2 = {
+	texture = "gfx/itf/pm_itf_a2.dds"
+	unlocking_technologies = { itf_agi }
+	# prior: itf_agi
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_compute_add = 32
+			goods_input_electricity_add = 9
+			goods_output_itf_ai_services_add = 74
+		}
+		level_scaled = {
+			building_employment_engineers_add = 110
+			building_employment_clerks_add = 50
+		}
+	}
+}
+
+pm_itf_u1 = {
+	texture = "gfx/itf/pm_itf_u1.dds"
+	unlocking_technologies = { itf_fission }
+	# prior: itf_fission
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 5
+			goods_input_steel_add = 4
+			goods_input_electricity_add = 8
+			goods_output_itf_nuclear_fuel_add = 16
+		}
+		level_scaled = {
+			building_employment_laborers_add = 200
+			building_employment_machinists_add = 300
+			building_employment_engineers_add = 200
+		}
+	}
+}
+
+pm_itf_e1 = {
+	texture = "gfx/itf/pm_itf_e1.dds"
+	unlocking_technologies = { itf_gas_turbine }
+	# prior: itf_gas_turbine oil_turbine
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 20
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 12
+			goods_input_oil_add = 24
+			goods_input_copper_add = 6
+			goods_output_electricity_add = 125
+		}
+		level_scaled = {
+			building_employment_laborers_add = 200
+			building_employment_machinists_add = 600
+			building_employment_engineers_add = 200
+		}
+	}
+}
+
+pm_itf_e2 = {
+	texture = "gfx/itf/pm_itf_e2.dds"
+	unlocking_technologies = { itf_app_nuclear }
+	# prior: itf_fission oil_turbine
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_nuclear_fuel_add = 13
+			goods_input_engines_add = 15
+			goods_input_copper_add = 10
+			goods_output_electricity_add = 210
+		}
+		level_scaled = {
+			building_employment_machinists_add = 600
+			building_employment_engineers_add = 400
+		}
+	}
+}
+
+pm_itf_e3 = {
+	texture = "gfx/itf/pm_itf_e3.dds"
+	unlocking_technologies = { itf_app_pv }
+	# prior: itf_computer itf_solar oil_turbine
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 14
+			goods_input_copper_add = 14
+			goods_input_itf_computers_add = 6
+			goods_output_electricity_add = 145
+		}
+		level_scaled = {
+			building_employment_machinists_add = 450
+			building_employment_engineers_add = 350
+		}
+	}
+}
+
+pm_itf_g1 = {
+	texture = "gfx/itf/pm_itf_g1.dds"
+	unlocking_technologies = { itf_app_gasgrid }
+	# prior: itf_gas_turbine itf_smart_grid oil_turbine
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 15
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 12
+			goods_input_oil_add = 24
+			goods_input_copper_add = 6
+			goods_input_itf_computers_add = 3
+			goods_output_electricity_add = 158
+		}
+		level_scaled = {
+			building_employment_laborers_add = 200
+			building_employment_machinists_add = 600
+			building_employment_engineers_add = 250
+		}
+	}
+}
+
+pm_itf_g2 = {
+	texture = "gfx/itf/pm_itf_g2.dds"
+	unlocking_technologies = { itf_app_nucgrid }
+	# prior: itf_fission itf_smart_grid oil_turbine
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_nuclear_fuel_add = 13
+			goods_input_engines_add = 15
+			goods_input_copper_add = 10
+			goods_input_itf_computers_add = 3
+			goods_output_electricity_add = 265
+		}
+		level_scaled = {
+			building_employment_machinists_add = 600
+			building_employment_engineers_add = 450
+		}
+	}
+}
+
+pm_itf_g3 = {
+	texture = "gfx/itf/pm_itf_g3.dds"
+	unlocking_technologies = { itf_app_pvgrid }
+	# prior: itf_smart_grid itf_solar oil_turbine
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 14
+			goods_input_copper_add = 14
+			goods_input_itf_computers_add = 9
+			goods_output_electricity_add = 185
+		}
+		level_scaled = {
+			building_employment_machinists_add = 450
+			building_employment_engineers_add = 400
+		}
+	}
+}
+
+pm_itf_pg1 = {
+	texture = "gfx/itf/pm_itf_pg1.dds"
+	unlocking_technologies = { itf_app_gaswatch }
+	# prior: itf_gas_turbine itf_industrial_arm itf_industrial_control itf_instrumentation itf_machine_learning itf_smart_grid oil_turbine
+	unlocking_production_methods = { pm_itf_g1 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 0.5
+			goods_input_oil_add = 1
+			goods_input_copper_add = 0.5
+			goods_input_itf_computers_add = 1
+			goods_input_electricity_add = 4
+			goods_input_itf_robots_add = 1.6
+			goods_input_itf_software_add = 0.8
+			goods_output_electricity_add = 32
+		}
+		level_scaled = {
+			building_employment_laborers_add = -160
+			building_employment_machinists_add = -240
+			building_employment_engineers_add = -70
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_pg2 = {
+	texture = "gfx/itf/pm_itf_pg2.dds"
+	unlocking_technologies = { itf_app_gasauto }
+	# prior: itf_gas_turbine itf_general_robot itf_instrumentation itf_liability itf_machine_learning itf_smart_grid itf_vision oil_turbine
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_g1 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 5
+			goods_input_itf_robots_add = 3
+			goods_input_itf_compute_add = 3
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1.5
+			goods_output_electricity_add = 60
+		}
+		level_scaled = {
+			building_employment_machinists_add = -570
+			building_employment_engineers_add = -210
+			building_employment_laborers_add = -200
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_pn1 = {
+	texture = "gfx/itf/pm_itf_pn1.dds"
+	unlocking_technologies = { itf_app_nucwatch }
+	# prior: itf_fission itf_industrial_arm itf_industrial_control itf_instrumentation itf_machine_learning itf_smart_grid oil_turbine
+	unlocking_production_methods = { pm_itf_g2 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 0.5
+			goods_input_copper_add = 0.5
+			goods_input_itf_computers_add = 1
+			goods_input_electricity_add = 4
+			goods_input_itf_robots_add = 1.6
+			goods_input_itf_software_add = 0.8
+			goods_output_electricity_add = 50
+		}
+		level_scaled = {
+			building_employment_machinists_add = -280
+			building_employment_engineers_add = -190
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_pn2 = {
+	texture = "gfx/itf/pm_itf_pn2.dds"
+	unlocking_technologies = { itf_app_nucauto }
+	# prior: itf_fission itf_general_robot itf_instrumentation itf_liability itf_machine_learning itf_smart_grid itf_vision oil_turbine
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_g2 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 0.5
+			goods_input_electricity_add = 5
+			goods_input_itf_robots_add = 3
+			goods_input_itf_compute_add = 3
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1.5
+			goods_output_electricity_add = 90
+		}
+		level_scaled = {
+			building_employment_machinists_add = -565
+			building_employment_engineers_add = -415
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_ps1 = {
+	texture = "gfx/itf/pm_itf_ps1.dds"
+	unlocking_technologies = { itf_app_pvwatch }
+	# prior: itf_industrial_arm itf_industrial_control itf_instrumentation itf_machine_learning itf_smart_grid itf_solar oil_turbine
+	unlocking_production_methods = { pm_itf_g3 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 1
+			goods_input_electricity_add = 4
+			goods_input_itf_robots_add = 1.6
+			goods_input_itf_software_add = 0.8
+			goods_output_electricity_add = 35
+		}
+		level_scaled = {
+			building_employment_machinists_add = -190
+			building_employment_engineers_add = -200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_ps2 = {
+	texture = "gfx/itf/pm_itf_ps2.dds"
+	unlocking_technologies = { itf_app_pvauto }
+	# prior: itf_general_robot itf_instrumentation itf_liability itf_machine_learning itf_smart_grid itf_solar itf_vision oil_turbine
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_g3 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = -1
+			goods_input_electricity_add = 5
+			goods_input_itf_robots_add = 3
+			goods_input_itf_compute_add = 3
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1.5
+			goods_output_electricity_add = 60
+		}
+		level_scaled = {
+			building_employment_machinists_add = -430
+			building_employment_engineers_add = -370
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_f1 = {
+	texture = "gfx/itf/pm_itf_f1.dds"
+	unlocking_technologies = { itf_industrial_arm }
+	# prior: conveyors itf_industrial_arm
+	unlocking_production_methods = { pm_mechanized_workshops }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 8
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_wood_add = 12
+			goods_input_fabric_add = 1.8
+			goods_input_tools_add = 5.8
+			goods_input_copper_add = 1
+			goods_input_oil_add = 4.4
+			goods_input_electricity_add = 8
+			goods_input_itf_robots_add = 1.8
+			goods_output_furniture_add = 22
+		}
+		level_scaled = {
+			building_employment_machinists_add = -650
+			building_employment_engineers_add = 150
+			building_employment_laborers_add = -3000
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_f2 = {
+	texture = "gfx/itf/pm_itf_f2.dds"
+	unlocking_technologies = { itf_flexible_manufacturing }
+	# prior: conveyors itf_flexible_manufacturing
+	unlocking_production_methods = { pm_mechanized_workshops }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 6
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_wood_add = 17.9
+			goods_input_fabric_add = 2.8
+			goods_input_tools_add = 6.8
+			goods_input_copper_add = 1
+			goods_input_oil_add = 4.4
+			goods_input_electricity_add = 9.3
+			goods_input_itf_robots_add = 2.1
+			goods_input_itf_computers_add = 0.7
+			goods_input_itf_software_add = 0.7
+			goods_output_furniture_add = 35
+		}
+		level_scaled = {
+			building_employment_machinists_add = -750
+			building_employment_engineers_add = 50
+			building_employment_laborers_add = -3000
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_f3 = {
+	texture = "gfx/itf/pm_itf_f3.dds"
+	unlocking_technologies = { itf_app_factory }
+	# prior: conveyors itf_general_robot itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_mechanized_workshops }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 4
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_wood_add = 31.2
+			goods_input_fabric_add = 5
+			goods_input_tools_add = 9
+			goods_input_copper_add = 1.4
+			goods_input_oil_add = 4.8
+			goods_input_electricity_add = 11.2
+			goods_input_itf_robots_add = 3.4
+			goods_input_itf_ai_services_add = 2
+			goods_output_furniture_add = 55
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = -500
+			building_employment_machinists_add = -1080
+			building_employment_engineers_add = -720
+			building_employment_laborers_add = -3000
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_s1 = {
+	texture = "gfx/itf/pm_itf_s1.dds"
+	unlocking_technologies = { itf_mass_market }
+	# prior: electrical_generation elevator itf_mass_market
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_glass_add = 2
+			goods_input_steel_add = 1
+			goods_input_copper_add = 1
+			goods_input_electricity_add = 2
+			goods_input_paper_add = 2
+			goods_output_services_add = 46
+		}
+		level_scaled = {
+			building_employment_laborers_add = 1000
+			building_employment_clerks_add = 3500
+			building_employment_shopkeepers_add = 1000
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_s2 = {
+	texture = "gfx/itf/pm_itf_s2.dds"
+	unlocking_technologies = { itf_app_retail }
+	# prior: elevator itf_distributed_computing itf_machine_learning itf_mass_market
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_glass_add = 3
+			goods_input_steel_add = 1
+			goods_input_copper_add = 1
+			goods_input_electricity_add = 4
+			goods_input_paper_add = 2
+			goods_input_itf_compute_add = 3
+			goods_input_itf_software_add = 1
+			goods_output_services_add = 64
+		}
+		level_scaled = {
+			building_employment_laborers_add = 1000
+			building_employment_clerks_add = 3250
+			building_employment_shopkeepers_add = 1000
+			building_employment_engineers_add = 50
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_s3 = {
+	texture = "gfx/itf/pm_itf_s3.dds"
+	unlocking_technologies = { itf_app_store }
+	# prior: elevator itf_mass_market itf_mobile_internet
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_glass_add = 3
+			goods_input_steel_add = 1
+			goods_input_copper_add = 1
+			goods_input_electricity_add = 5
+			goods_input_paper_add = 2
+			goods_input_itf_computers_add = 2
+			goods_input_itf_software_add = 2
+			goods_output_services_add = 73
+		}
+		level_scaled = {
+			building_employment_laborers_add = 1000
+			building_employment_clerks_add = 3600
+			building_employment_shopkeepers_add = 800
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_s4 = {
+	texture = "gfx/itf/pm_itf_s4.dds"
+	unlocking_technologies = { itf_app_service }
+	# prior: elevator itf_foundation_model itf_mass_market
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_glass_add = 3
+			goods_input_steel_add = 1
+			goods_input_copper_add = 1
+			goods_input_electricity_add = 5
+			goods_input_paper_add = 2
+			goods_input_itf_ai_services_add = 4
+			goods_input_itf_software_add = 1
+			goods_output_services_add = 88
+		}
+		level_scaled = {
+			building_employment_laborers_add = 1000
+			building_employment_clerks_add = 2500
+			building_employment_shopkeepers_add = 1000
+			building_employment_engineers_add = 100
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_s5 = {
+	texture = "gfx/itf/pm_itf_s5.dds"
+	unlocking_technologies = { itf_app_selfservice }
+	# prior: elevator itf_agi itf_liability itf_mass_market
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_glass_add = 4
+			goods_input_steel_add = 2
+			goods_input_copper_add = 1
+			goods_input_electricity_add = 6
+			goods_input_paper_add = 2
+			goods_input_itf_ai_services_add = 7
+			goods_input_itf_computers_add = 1
+			goods_input_itf_software_add = 2
+			goods_output_services_add = 116
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = 50
+			building_employment_laborers_add = 50
+			building_employment_clerks_add = 250
+			building_employment_engineers_add = 35
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_v1 = {
+	texture = "gfx/itf/pm_itf_v1.dds"
+	unlocking_technologies = { itf_postindustrial }
+	# prior: electrical_generation itf_postindustrial
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_input_paper_add = 2
+			goods_input_electricity_add = 1
+			goods_output_services_add = 28
+		}
+		level_scaled = {
+			building_employment_laborers_add = 300
+			building_employment_machinists_add = 100
+			building_employment_clerks_add = 500
+			building_employment_shopkeepers_add = 100
+		}
+	}
+}
+
+pm_itf_v2 = {
+	texture = "gfx/itf/pm_itf_v2.dds"
+	unlocking_technologies = { itf_platform }
+	# prior: itf_computer itf_platform itf_postindustrial
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_input_paper_add = 2
+			goods_input_electricity_add = 2
+			goods_input_itf_computers_add = 1
+			goods_input_itf_software_add = 1
+			goods_output_services_add = 48
+		}
+		level_scaled = {
+			building_employment_laborers_add = 250
+			building_employment_machinists_add = 100
+			building_employment_clerks_add = 400
+			building_employment_shopkeepers_add = 100
+			building_employment_engineers_add = 50
+		}
+	}
+}
+
+pm_itf_v3 = {
+	texture = "gfx/itf/pm_itf_v3.dds"
+	unlocking_technologies = { itf_app_selfservice }
+	# prior: itf_agi itf_liability itf_platform itf_postindustrial
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 3
+			goods_input_paper_add = 2
+			goods_input_electricity_add = 3
+			goods_input_itf_computers_add = 1
+			goods_input_itf_ai_services_add = 3
+			goods_input_itf_software_add = 1
+			goods_output_services_add = 78
+		}
+		level_scaled = {
+			building_employment_laborers_add = 30
+			building_employment_machinists_add = 20
+			building_employment_clerks_add = 20
+			building_employment_engineers_add = 10
+		}
+	}
+}
+
+pm_itf_h1 = {
+	texture = "gfx/itf/pm_itf_h1.dds"
+	unlocking_technologies = { itf_app_forms }
+	# prior: central_planning itf_computer
+	state_modifiers = {
+		workforce_scaled = {
+			state_tax_capacity_add = 39
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_bureaucracy_add = 135
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 17
+			goods_input_telephones_add = 5
+			goods_input_itf_computers_add = 1
+			goods_input_itf_software_add = 2
+		}
+		level_scaled = {
+			building_employment_clerks_add = 500
+		}
+	}
+}
+
+pm_itf_h2 = {
+	texture = "gfx/itf/pm_itf_h2.dds"
+	unlocking_technologies = { itf_app_rules }
+	# prior: central_planning itf_expert_system
+	state_modifiers = {
+		workforce_scaled = {
+			state_tax_capacity_add = 48
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_bureaucracy_add = 170
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 17
+			goods_input_telephones_add = 5
+			goods_input_itf_computers_add = 2
+			goods_input_itf_software_add = 4
+		}
+		level_scaled = {
+			building_employment_clerks_add = 500
+		}
+	}
+}
+
+pm_itf_h3 = {
+	texture = "gfx/itf/pm_itf_h3.dds"
+	unlocking_technologies = { itf_app_tax }
+	# prior: central_planning itf_computer itf_digital_state
+	state_modifiers = {
+		workforce_scaled = {
+			state_tax_capacity_add = 55
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_bureaucracy_add = 190
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 16
+			goods_input_telephones_add = 3
+			goods_input_itf_computers_add = 3
+			goods_input_itf_software_add = 4
+		}
+		level_scaled = {
+			building_employment_engineers_add = 50
+			building_employment_clerks_add = 450
+		}
+	}
+}
+
+pm_itf_h4 = {
+	texture = "gfx/itf/pm_itf_h4.dds"
+	unlocking_technologies = { itf_app_review }
+	# prior: central_planning itf_algorithms itf_foundation_model itf_liability
+	unlocking_laws = { law_itf_review law_itf_system law_itf_corporate law_itf_person }
+	state_modifiers = {
+		workforce_scaled = {
+			state_tax_capacity_add = 70
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_bureaucracy_add = 245
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 14
+			goods_input_telephones_add = 2
+			goods_input_itf_computers_add = 4
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 6
+		}
+		level_scaled = {
+			building_employment_engineers_add = 100
+			building_employment_clerks_add = 350
+		}
+	}
+}
+
+pm_itf_h5 = {
+	texture = "gfx/itf/pm_itf_h5.dds"
+	unlocking_technologies = { itf_app_limited }
+	# prior: central_planning itf_ai_safety itf_algorithms itf_foundation_model itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	state_modifiers = {
+		workforce_scaled = {
+			state_tax_capacity_add = 86
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_bureaucracy_add = 305
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 12
+			goods_input_telephones_add = 2
+			goods_input_itf_computers_add = 5
+			goods_input_itf_ai_services_add = 4
+			goods_input_itf_software_add = 8
+		}
+		level_scaled = {
+			building_employment_engineers_add = 120
+			building_employment_clerks_add = 220
+		}
+	}
+}
+
+pm_itf_h6 = {
+	texture = "gfx/itf/pm_itf_h6.dds"
+	unlocking_technologies = { itf_app_state }
+	# prior: central_planning itf_agi itf_ai_state itf_liability
+	unlocking_laws = { law_itf_system law_itf_person }
+	state_modifiers = {
+		workforce_scaled = {
+			state_tax_capacity_add = 108
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_bureaucracy_add = 390
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 10
+			goods_input_telephones_add = 1
+			goods_input_itf_computers_add = 7
+			goods_input_itf_ai_services_add = 6
+			goods_input_itf_software_add = 10
+		}
+		level_scaled = {
+			building_employment_bureaucrats_add = -440
+			building_employment_clerks_add = 20
+			building_employment_engineers_add = 10
+		}
+	}
+}
+
+pm_itf_b1 = {
+	texture = "gfx/itf/pm_itf_b1.dds"
+	unlocking_technologies = { itf_app_lab }
+	# prior: analytical_philosophy itf_distributed_computing
+	state_modifiers = {
+		workforce_scaled = {
+			state_pop_qualifications_mult = 0.25
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_weekly_innovation_add = 3
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 10
+			goods_input_itf_compute_add = 3
+			goods_input_itf_software_add = 2
+		}
+		level_scaled = {
+			building_employment_clerks_add = 200
+			building_employment_laborers_add = 200
+			building_employment_academics_add = 100
+		}
+	}
+	required_input_goods = itf_compute
+}
+
+pm_itf_b2 = {
+	texture = "gfx/itf/pm_itf_b2.dds"
+	unlocking_technologies = { itf_app_research }
+	# prior: analytical_philosophy itf_autonomous_science itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pop_qualifications_mult = 0.4
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_weekly_innovation_add = 6
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 6
+			goods_input_itf_compute_add = 10
+			goods_input_itf_ai_services_add = 3
+			goods_input_itf_software_add = 4
+		}
+		level_scaled = {
+			building_employment_academics_add = 25
+			building_employment_engineers_add = 10
+			building_employment_clerks_add = 10
+		}
+	}
+	required_input_goods = itf_compute
+}
+
+pm_itf_q1 = {
+	texture = "gfx/itf/pm_itf_q1.dds"
+	unlocking_technologies = { itf_modern_banking }
+	# prior: itf_modern_banking
+	building_modifiers = {
+		level_scaled = {
+			building_employment_capitalists_add = 50
+			building_employment_shopkeepers_add = 25
+			building_employment_clerks_add = 25
+		}
+		unscaled = {
+			building_capitalists_shares_add = 10
+			building_shopkeepers_shares_add = 1
+		}
+	}
+}
+
+pm_itf_q2 = {
+	texture = "gfx/itf/pm_itf_q2.dds"
+	unlocking_technologies = { itf_securitization }
+	# prior: itf_securitization
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 1
+		}
+		level_scaled = {
+			building_employment_capitalists_add = 50
+			building_employment_shopkeepers_add = 25
+			building_employment_clerks_add = 30
+		}
+		unscaled = {
+			building_capitalists_shares_add = 10
+			building_shopkeepers_shares_add = 1
+		}
+	}
+}
+
+pm_itf_q3 = {
+	texture = "gfx/itf/pm_itf_q3.dds"
+	unlocking_technologies = { itf_app_credit }
+	# prior: itf_fintech itf_liability
+	unlocking_laws = { law_itf_review law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 1
+		}
+		level_scaled = {
+			building_employment_capitalists_add = 50
+			building_employment_shopkeepers_add = 25
+			building_employment_clerks_add = 15
+		}
+		unscaled = {
+			building_capitalists_shares_add = 10
+			building_shopkeepers_shares_add = 1
+		}
+	}
+}
+
+pm_itf_q4 = {
+	texture = "gfx/itf/pm_itf_q4.dds"
+	unlocking_technologies = { itf_ai_finance }
+	# prior: itf_ai_finance itf_foundation_model itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_ai_services_add = 1
+		}
+		level_scaled = {
+			building_employment_capitalists_add = 50
+			building_employment_shopkeepers_add = 25
+			building_employment_clerks_add = 5
+		}
+		unscaled = {
+			building_capitalists_shares_add = 10
+			building_shopkeepers_shares_add = 1
+		}
+	}
+}
+
+pm_itf_t1 = {
+	texture = "gfx/itf/pm_itf_t1.dds"
+	unlocking_technologies = { itf_cnc }
+	# prior: itf_cnc vulcanization
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_rubber_add = 13
+			goods_input_steel_add = 40
+			goods_input_electricity_add = 6
+			goods_output_tools_add = 165
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 3000
+			building_employment_machinists_add = 800
+			building_employment_engineers_add = 550
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_t2 = {
+	texture = "gfx/itf/pm_itf_t2.dds"
+	unlocking_technologies = { itf_app_quality }
+	# prior: itf_cnc itf_distributed_computing itf_vision vulcanization
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_rubber_add = 18
+			goods_input_steel_add = 60
+			goods_input_electricity_add = 12
+			goods_input_itf_computers_add = 2
+			goods_input_itf_compute_add = 4
+			goods_output_tools_add = 270
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 3000
+			building_employment_machinists_add = 650
+			building_employment_engineers_add = 600
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_l1 = {
+	texture = "gfx/itf/pm_itf_l1.dds"
+	unlocking_technologies = { itf_app_steel }
+	# prior: electric_arc_process itf_computer itf_instrumentation
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 20
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_iron_add = 135
+			goods_input_coal_add = 38
+			goods_input_electricity_add = 38
+			goods_input_itf_computers_add = 2
+			goods_output_steel_add = 215
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 2000
+			building_employment_machinists_add = 1500
+			building_employment_engineers_add = 1000
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_l2 = {
+	texture = "gfx/itf/pm_itf_l2.dds"
+	unlocking_technologies = { itf_app_furnace }
+	# prior: electric_arc_process itf_industrial_arm itf_instrumentation itf_smart_grid
+	unlocking_production_methods = { pm_itf_l1 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_iron_add = 29.2
+			goods_input_coal_add = 5.2
+			goods_input_electricity_add = 7.8
+			goods_input_itf_computers_add = 0.6
+			goods_input_itf_robots_add = 2.6
+			goods_output_steel_add = 45
+		}
+		level_scaled = {
+			building_employment_laborers_add = -600
+			building_employment_machinists_add = -400
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_m1 = {
+	texture = "gfx/itf/pm_itf_m1.dds"
+	unlocking_technologies = { itf_app_heavy }
+	# prior: compression_ignition itf_industrial_arm
+	unlocking_production_methods = { pm_diesel_pump_building_coal_mine }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2.8
+			goods_input_oil_add = 0.9
+			goods_input_electricity_add = 3.3
+			goods_input_itf_robots_add = 1.4
+			goods_output_coal_add = 18
+		}
+		level_scaled = {
+			building_employment_laborers_add = -900
+			building_employment_machinists_add = -100
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_w1 = {
+	texture = "gfx/itf/pm_itf_w1.dds"
+	unlocking_technologies = { itf_app_precision }
+	# prior: itf_industrial_control itf_instrumentation itf_machine_learning nitrogen_fixation
+	unlocking_production_methods = { pm_chemical_fertilizer }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -4
+			goods_input_oil_add = 1
+			goods_input_tools_add = 2
+			goods_input_itf_computers_add = 1.5
+			goods_input_electricity_add = 6
+			goods_input_itf_software_add = 0.5
+			goods_output_grain_add = 15
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2400
+			building_employment_machinists_add = 200
+			building_employment_engineers_add = 200
+			building_employment_farmers_add = -1000
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_y1 = {
+	texture = "gfx/itf/pm_itf_y1.dds"
+	unlocking_technologies = { itf_industrial_arm }
+	# prior: electrical_capacitors itf_industrial_arm
+	unlocking_production_methods = { pm_electric_sewing_machines }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fabric_add = 15.1
+			goods_input_dye_add = 4.3
+			goods_input_tools_add = 5.2
+			goods_input_copper_add = 2.5
+			goods_input_electricity_add = 12.7
+			goods_input_itf_robots_add = 1.6
+			goods_output_clothes_add = 30
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2800
+			building_employment_machinists_add = -200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_p1 = {
+	texture = "gfx/itf/pm_itf_p1.dds"
+	unlocking_technologies = { itf_cold_chain }
+	# prior: baking_powder itf_cold_chain
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_grain_add = 110
+			goods_input_sugar_add = 40
+			goods_input_transportation_add = 4
+			goods_input_electricity_add = 6
+			goods_output_groceries_add = 188
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 3500
+			building_employment_machinists_add = 800
+			building_employment_engineers_add = 250
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_n1 = {
+	texture = "gfx/itf/pm_itf_n1.dds"
+	unlocking_technologies = { itf_container }
+	# prior: concrete_dockyards itf_computer itf_container
+	state_modifiers = {
+		workforce_scaled = {
+			state_infrastructure_add = 9
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steamers_add = 7
+			goods_input_oil_add = 14
+			goods_input_itf_computers_add = 2
+			goods_input_electricity_add = 3
+			goods_output_merchant_marine_add = 55
+		}
+		level_scaled = {
+			building_employment_laborers_add = 400
+			building_employment_machinists_add = 250
+			building_employment_engineers_add = 50
+			building_employment_clerks_add = 200
+			building_employment_bureaucrats_add = 100
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_n2 = {
+	texture = "gfx/itf/pm_itf_n2.dds"
+	unlocking_technologies = { itf_app_yard }
+	# prior: concrete_dockyards itf_computer itf_container itf_industrial_arm itf_warehouse
+	state_modifiers = {
+		workforce_scaled = {
+			state_infrastructure_add = 12
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steamers_add = 9
+			goods_input_oil_add = 17
+			goods_input_itf_computers_add = 3
+			goods_input_electricity_add = 5
+			goods_input_itf_robots_add = 3
+			goods_input_itf_software_add = 1
+			goods_output_merchant_marine_add = 82
+		}
+		level_scaled = {
+			building_employment_laborers_add = 400
+			building_employment_machinists_add = 250
+			building_employment_engineers_add = 50
+			building_employment_clerks_add = 50
+			building_employment_bureaucrats_add = 100
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_n3 = {
+	texture = "gfx/itf/pm_itf_n3.dds"
+	unlocking_technologies = { itf_smart_logistics }
+	# prior: concrete_dockyards itf_industrial_arm itf_smart_logistics
+	state_modifiers = {
+		workforce_scaled = {
+			state_infrastructure_add = 16
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steamers_add = 12
+			goods_input_oil_add = 21
+			goods_input_itf_computers_add = 3
+			goods_input_electricity_add = 8
+			goods_input_itf_robots_add = 4
+			goods_input_itf_software_add = 4
+			goods_output_merchant_marine_add = 115
+		}
+		level_scaled = {
+			building_employment_laborers_add = 250
+			building_employment_machinists_add = 250
+			building_employment_engineers_add = 100
+			building_employment_clerks_add = 50
+			building_employment_bureaucrats_add = 100
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_j1 = {
+	texture = "gfx/itf/pm_itf_j1.dds"
+	unlocking_technologies = { itf_app_signals }
+	# prior: electric_railway itf_switching
+	state_modifiers = {
+		workforce_scaled = {
+			state_infrastructure_add = 42
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 7
+			goods_input_electricity_add = 11
+			goods_input_itf_computers_add = 1
+			goods_input_itf_software_add = 1
+			goods_output_transportation_add = 55
+		}
+		level_scaled = {
+			building_employment_laborers_add = 400
+			building_employment_machinists_add = 350
+			building_employment_engineers_add = 75
+			building_employment_clerks_add = 150
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_j2 = {
+	texture = "gfx/itf/pm_itf_j2.dds"
+	unlocking_technologies = { itf_app_trains }
+	# prior: electric_railway itf_switching itf_systems
+	state_modifiers = {
+		workforce_scaled = {
+			state_infrastructure_add = 55
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 9
+			goods_input_electricity_add = 15
+			goods_input_itf_computers_add = 1
+			goods_input_itf_software_add = 2
+			goods_output_transportation_add = 80
+		}
+		level_scaled = {
+			building_employment_laborers_add = 400
+			building_employment_machinists_add = 350
+			building_employment_engineers_add = 100
+			building_employment_clerks_add = 150
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_j3 = {
+	texture = "gfx/itf/pm_itf_j3.dds"
+	unlocking_technologies = { itf_app_rail }
+	# prior: electric_railway itf_autonomous_transport itf_distributed_computing itf_liability itf_systems
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	state_modifiers = {
+		workforce_scaled = {
+			state_infrastructure_add = 70
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 11
+			goods_input_electricity_add = 19
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 2
+			goods_input_itf_ai_services_add = 3
+			goods_input_itf_software_add = 2
+			goods_output_transportation_add = 126
+		}
+		level_scaled = {
+			building_employment_laborers_add = 300
+			building_employment_machinists_add = 200
+			building_employment_engineers_add = 150
+			building_employment_clerks_add = 50
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_z1 = {
+	texture = "gfx/itf/pm_itf_z1.dds"
+	unlocking_technologies = { itf_trucking }
+	# prior: itf_trucking
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_automobiles_add = 3
+			goods_input_oil_add = 4
+			goods_output_transportation_add = 32
+		}
+		level_scaled = {
+			building_employment_laborers_add = 250
+			building_employment_machinists_add = 250
+			building_employment_clerks_add = 100
+		}
+	}
+}
+
+pm_itf_z2 = {
+	texture = "gfx/itf/pm_itf_z2.dds"
+	unlocking_technologies = { itf_app_driver }
+	# prior: itf_autonomous_transport itf_distributed_computing itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_automobiles_add = 5
+			goods_input_oil_add = 6
+			goods_input_itf_robots_add = 2
+			goods_input_itf_ai_services_add = 2
+			goods_output_transportation_add = 69
+		}
+		level_scaled = {
+			building_employment_laborers_add = 100
+			building_employment_machinists_add = 100
+			building_employment_clerks_add = 100
+			building_employment_engineers_add = 50
+		}
+	}
+}
+
+pm_itf_x1 = {
+	texture = "gfx/itf/pm_itf_x1.dds"
+	unlocking_technologies = { itf_app_prefab }
+	# prior: arc_welding intensive_agriculture itf_computer itf_industrial_control
+	state_modifiers = {
+		workforce_scaled = {
+			state_construction_mult = 0.01
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_construction_add = 21
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steel_add = 62
+			goods_input_glass_add = 47
+			goods_input_explosives_add = 22
+			goods_input_tools_add = 40
+			goods_input_electricity_add = 48
+			goods_input_copper_add = 6
+			goods_input_itf_computers_add = 1
+		}
+		level_scaled = {
+			building_employment_bureaucrats_add = 100
+			building_employment_clerks_add = 100
+			building_employment_engineers_add = 50
+			building_employment_machinists_add = 150
+			building_employment_laborers_add = 600
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_x2 = {
+	texture = "gfx/itf/pm_itf_x2.dds"
+	unlocking_technologies = { itf_app_builder }
+	# prior: arc_welding intensive_agriculture itf_industrial_arm itf_industrial_control
+	state_modifiers = {
+		workforce_scaled = {
+			state_construction_mult = 0.01
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_construction_add = 29
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steel_add = 79
+			goods_input_glass_add = 59
+			goods_input_explosives_add = 25
+			goods_input_tools_add = 49
+			goods_input_electricity_add = 60
+			goods_input_copper_add = 7
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 4
+		}
+		level_scaled = {
+			building_employment_bureaucrats_add = 100
+			building_employment_clerks_add = 100
+			building_employment_engineers_add = 50
+			building_employment_machinists_add = 150
+			building_employment_laborers_add = 300
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_i1 = {
+	texture = "gfx/itf/pm_itf_i1.dds"
+	unlocking_technologies = { itf_transistor }
+	# prior: itf_transistor radio rubber_mastication
+	unlocking_production_methods = { pm_telephones }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_iron_add = 3
+			goods_input_rubber_add = 4
+			goods_input_copper_add = 3
+			goods_input_tools_add = 3
+			goods_input_electricity_add = 48
+			goods_input_glass_add = 5
+			goods_output_telephones_add = -20
+			goods_output_radios_add = 78
+		}
+		level_scaled = {
+			building_employment_machinists_add = -100
+			building_employment_engineers_add = 600
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_i2 = {
+	texture = "gfx/itf/pm_itf_i2.dds"
+	unlocking_technologies = { itf_mobile_radio }
+	# prior: itf_mobile_radio radio rubber_mastication
+	unlocking_production_methods = { pm_telephones }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_iron_add = 7
+			goods_input_rubber_add = 12
+			goods_input_copper_add = 10
+			goods_input_tools_add = 7
+			goods_input_electricity_add = 57
+			goods_input_glass_add = 9
+			goods_input_itf_chips_add = 12
+			goods_output_telephones_add = 31
+			goods_output_radios_add = 82
+		}
+		level_scaled = {
+			building_employment_machinists_add = -200
+			building_employment_engineers_add = 650
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_i3 = {
+	texture = "gfx/itf/pm_itf_i3.dds"
+	unlocking_technologies = { itf_mobile_internet }
+	# prior: itf_internet itf_mobile_radio radio rubber_mastication
+	unlocking_production_methods = { pm_telephones }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_iron_add = 12
+			goods_input_rubber_add = 19
+			goods_input_copper_add = 16
+			goods_input_tools_add = 10
+			goods_input_electricity_add = 65
+			goods_input_glass_add = 13
+			goods_input_itf_chips_add = 17
+			goods_input_itf_computers_add = 5
+			goods_output_telephones_add = 76
+			goods_output_radios_add = 96
+		}
+		level_scaled = {
+			building_employment_machinists_add = -200
+			building_employment_engineers_add = 700
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_el1 = {
+	texture = "gfx/itf/pm_itf_el1.dds"
+	unlocking_technologies = { itf_app_quality }
+	# prior: itf_industrial_arm itf_industrial_control itf_integrated_circuit itf_vision
+	unlocking_production_methods = { pm_itf_i1 pm_itf_i2 pm_itf_i3 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_iron_add = 7
+			goods_input_rubber_add = 8
+			goods_input_copper_add = 6
+			goods_input_tools_add = 5
+			goods_input_electricity_add = 13
+			goods_input_glass_add = 3
+			goods_input_itf_chips_add = 5
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 1.6
+			goods_input_itf_software_add = 0.8
+			goods_output_telephones_add = 34
+			goods_output_radios_add = 24
+		}
+		level_scaled = {
+			building_employment_laborers_add = -800
+			building_employment_machinists_add = -700
+			building_employment_engineers_add = -800
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_el2 = {
+	texture = "gfx/itf/pm_itf_el2.dds"
+	unlocking_technologies = { itf_app_factory }
+	# prior: itf_flexible_manufacturing itf_general_robot itf_liability itf_machine_learning itf_vision
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_i1 pm_itf_i2 pm_itf_i3 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_iron_add = 11
+			goods_input_rubber_add = 14
+			goods_input_copper_add = 11
+			goods_input_tools_add = 9
+			goods_input_electricity_add = 23
+			goods_input_glass_add = 5
+			goods_input_itf_chips_add = 6
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 3.2
+			goods_input_itf_compute_add = 6
+			goods_input_itf_ai_services_add = 2.4
+			goods_input_itf_software_add = 1.5
+			goods_output_telephones_add = 68
+			goods_output_radios_add = 48
+		}
+		level_scaled = {
+			building_employment_laborers_add = -1470
+			building_employment_machinists_add = -1620
+			building_employment_engineers_add = -1610
+			building_employment_shopkeepers_add = -500
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_o1 = {
+	texture = "gfx/itf/pm_itf_o1.dds"
+	unlocking_technologies = { itf_app_heavy }
+	# prior: compression_ignition itf_industrial_arm
+	unlocking_production_methods = { pm_mass_automobile_production }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 2.4
+			goods_input_rubber_add = 2
+			goods_input_oil_add = 1.6
+			goods_input_itf_robots_add = 1.6
+			goods_input_electricity_add = 2.8
+			goods_output_automobiles_add = 10
+		}
+		level_scaled = {
+			building_employment_laborers_add = -800
+			building_employment_machinists_add = -200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_d01 = {
+	texture = "gfx/itf/pm_itf_d01.dds"
+	unlocking_technologies = { itf_app_assembly }
+	# prior: compression_ignition itf_cnc itf_computer
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 8
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steel_add = 72
+			goods_input_oil_add = 68
+			goods_input_itf_computers_add = 3
+			goods_input_electricity_add = 7
+			goods_output_engines_add = 192
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 1500
+			building_employment_machinists_add = 1300
+			building_employment_engineers_add = 1550
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_a01 = {
+	texture = "gfx/itf/pm_itf_a01.dds"
+	unlocking_technologies = { itf_assault_rifles }
+	# prior: bolt_action_rifles itf_assault_rifles
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steel_add = 30
+			goods_input_hardwood_add = 13
+			goods_input_tools_add = 28
+			goods_input_oil_add = 14
+			goods_output_small_arms_add = 156
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 2500
+			building_employment_machinists_add = 1350
+			building_employment_engineers_add = 750
+		}
+	}
+}
+
+pm_itf_a11 = {
+	texture = "gfx/itf/pm_itf_a11.dds"
+	unlocking_technologies = { itf_guided }
+	# prior: dynamite itf_guided
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 8
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_explosives_add = 58
+			goods_input_lead_add = 29
+			goods_input_copper_add = 15
+			goods_input_itf_chips_add = 7
+			goods_output_ammunition_add = 150
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 2500
+			building_employment_machinists_add = 1250
+			building_employment_engineers_add = 850
+		}
+	}
+}
+
+pm_itf_a21 = {
+	texture = "gfx/itf/pm_itf_a21.dds"
+	unlocking_technologies = { itf_composite }
+	# prior: compression_ignition itf_composite mobile_armor rubber_mastication
+	unlocking_production_methods = { pm_mass_automobile_production }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 3
+			goods_input_rubber_add = 2
+			goods_input_oil_add = 2
+			goods_input_steel_add = 13
+			goods_output_automobiles_add = -20
+			goods_output_tanks_add = 43
+		}
+		level_scaled = {
+			building_employment_machinists_add = 150
+			building_employment_engineers_add = 300
+		}
+	}
+}
+
+pm_itf_a22 = {
+	texture = "gfx/itf/pm_itf_a22.dds"
+	unlocking_technologies = { itf_remote_armor }
+	# prior: compression_ignition itf_composite itf_remote_armor mobile_armor
+	unlocking_production_methods = { pm_mass_automobile_production }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 6
+			goods_input_rubber_add = 4
+			goods_input_oil_add = 4
+			goods_input_steel_add = 19
+			goods_input_itf_computers_add = 5
+			goods_output_automobiles_add = -20
+			goods_output_tanks_add = 72
+		}
+		level_scaled = {
+			building_employment_machinists_add = -50
+			building_employment_engineers_add = 400
+		}
+	}
+}
+
+pm_itf_a31 = {
+	texture = "gfx/itf/pm_itf_a31.dds"
+	unlocking_technologies = { itf_jets }
+	# prior: compression_ignition itf_jets military_aviation rubber_mastication
+	unlocking_production_methods = { pm_mass_automobile_production }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 5
+			goods_input_rubber_add = 1
+			goods_input_oil_add = 4
+			goods_input_hardwood_add = 5
+			goods_input_fabric_add = 6
+			goods_output_automobiles_add = -10
+			goods_output_aeroplanes_add = 32
+		}
+		level_scaled = {
+			building_employment_machinists_add = 100
+			building_employment_engineers_add = 300
+		}
+	}
+}
+
+pm_itf_h7 = {
+	texture = "gfx/itf/pm_itf_h7.dds"
+	unlocking_technologies = { itf_app_tax }
+	# prior: central_planning itf_digital_state itf_internet
+	state_modifiers = {
+		workforce_scaled = {
+			state_tax_capacity_add = 67
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_bureaucracy_add = 220
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 16
+			goods_input_telephones_add = 3
+			goods_input_itf_computers_add = 3
+			goods_input_electricity_add = 1
+			goods_input_itf_software_add = 6
+		}
+		level_scaled = {
+			building_employment_engineers_add = 50
+			building_employment_clerks_add = 400
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_b3 = {
+	texture = "gfx/itf/pm_itf_b3.dds"
+	unlocking_technologies = { itf_app_campus }
+	# prior: analytical_philosophy itf_cloud itf_lifelong
+	state_modifiers = {
+		workforce_scaled = {
+			state_pop_qualifications_mult = 0.32
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_weekly_innovation_add = 4
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_paper_add = 8
+			goods_input_itf_compute_add = 5
+			goods_input_itf_software_add = 4
+		}
+		level_scaled = {
+			building_employment_clerks_add = 150
+			building_employment_laborers_add = 200
+			building_employment_academics_add = 100
+			building_employment_engineers_add = 50
+		}
+	}
+	required_input_goods = itf_compute
+}
+
+pm_itf_s6 = {
+	texture = "gfx/itf/pm_itf_s6.dds"
+	unlocking_technologies = { itf_app_checkout }
+	# prior: elevator itf_deep_learning itf_distributed_computing itf_mass_market
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_glass_add = 3
+			goods_input_steel_add = 1
+			goods_input_copper_add = 1
+			goods_input_electricity_add = 4
+			goods_input_paper_add = 2
+			goods_input_itf_ai_services_add = 2
+			goods_output_services_add = 69
+		}
+		level_scaled = {
+			building_employment_laborers_add = 1000
+			building_employment_clerks_add = 3100
+			building_employment_shopkeepers_add = 1000
+			building_employment_engineers_add = 25
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_r4 = {
+	texture = "gfx/itf/pm_itf_r4.dds"
+	unlocking_technologies = { itf_joint_platform }
+	# prior: itf_flexible_manufacturing itf_joint_platform itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_chips_add = 15
+			goods_input_steel_add = 13
+			goods_input_itf_computers_add = 7
+			goods_input_electricity_add = 10
+			goods_output_itf_robots_add = 64
+		}
+		level_scaled = {
+			building_employment_machinists_add = 800
+			building_employment_engineers_add = 500
+		}
+	}
+}
+
+pm_itf_sr1 = {
+	texture = "gfx/itf/pm_itf_sr1.dds"
+	unlocking_technologies = { itf_synthetic_rubber }
+	# prior: electrical_generation itf_synthetic_rubber
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 25
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_coal_add = 21
+			goods_input_sulfur_add = 3
+			goods_input_electricity_add = 7
+			goods_input_tools_add = 3
+			goods_output_rubber_add = 58
+		}
+		level_scaled = {
+			building_employment_laborers_add = 1000
+			building_employment_machinists_add = 700
+			building_employment_engineers_add = 300
+		}
+	}
+}
+
+pm_itf_sr2 = {
+	texture = "gfx/itf/pm_itf_sr2.dds"
+	unlocking_technologies = { itf_app_polymer }
+	# prior: itf_instrumentation itf_synthetic_rubber
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 18
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_oil_add = 25
+			goods_input_sulfur_add = 3
+			goods_input_electricity_add = 10
+			goods_input_tools_add = 3
+			goods_output_rubber_add = 92
+		}
+		level_scaled = {
+			building_employment_laborers_add = 600
+			building_employment_machinists_add = 850
+			building_employment_engineers_add = 450
+		}
+	}
+}
+
+pm_itf_c5 = {
+	texture = "gfx/itf/pm_itf_c5.dds"
+	unlocking_technologies = { itf_app_factory }
+	# prior: itf_accelerators itf_agi itf_industrial_arm itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_copper_add = 20
+			goods_input_glass_add = 16
+			goods_input_electricity_add = 48
+			goods_input_itf_computers_add = 6
+			goods_input_itf_robots_add = 4
+			goods_input_itf_ai_services_add = 4
+			goods_output_itf_chips_add = 205
+		}
+		level_scaled = {
+			building_employment_machinists_add = 430
+			building_employment_engineers_add = 180
+		}
+	}
+}
+
+pm_itf_d5 = {
+	texture = "gfx/itf/pm_itf_d5.dds"
+	unlocking_technologies = { itf_app_factory }
+	# prior: itf_general_robot itf_liability itf_vision
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_chips_add = 26
+			goods_input_steel_add = 13
+			goods_input_electricity_add = 23
+			goods_input_itf_compute_add = 7
+			goods_input_itf_robots_add = 4
+			goods_input_itf_ai_services_add = 3
+			goods_output_itf_computers_add = 122
+		}
+		level_scaled = {
+			building_employment_machinists_add = 250
+			building_employment_engineers_add = 95
+			building_employment_clerks_add = 35
+		}
+	}
+}
+
+pm_itf_r5 = {
+	texture = "gfx/itf/pm_itf_r5.dds"
+	unlocking_technologies = { itf_app_factory }
+	# prior: itf_general_robot itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_chips_add = 20
+			goods_input_steel_add = 19
+			goods_input_itf_computers_add = 11
+			goods_input_electricity_add = 16
+			goods_input_itf_ai_services_add = 7
+			goods_output_itf_robots_add = 104
+		}
+		level_scaled = {
+			building_employment_machinists_add = 410
+			building_employment_engineers_add = 105
+		}
+	}
+}
+
+pm_itf_k5 = {
+	texture = "gfx/itf/pm_itf_k5.dds"
+	unlocking_technologies = { itf_app_agent }
+	# prior: itf_agi itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 21
+			goods_input_itf_chips_add = 16
+			goods_input_electricity_add = 70
+			goods_input_itf_ai_services_add = 5
+			goods_output_itf_compute_add = 300
+		}
+		level_scaled = {
+			building_employment_machinists_add = 100
+			building_employment_engineers_add = 90
+		}
+	}
+}
+
+pm_itf_l3 = {
+	texture = "gfx/itf/pm_itf_l3.dds"
+	unlocking_technologies = { itf_app_smelt }
+	# prior: electric_arc_process itf_general_robot itf_instrumentation itf_liability itf_smart_grid
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_l1 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_iron_add = 73.3
+			goods_input_coal_add = 14.3
+			goods_input_electricity_add = 20
+			goods_input_itf_computers_add = 2.1
+			goods_input_itf_robots_add = 4.9
+			goods_input_itf_ai_services_add = 3
+			goods_output_steel_add = 110
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = -500
+			building_employment_laborers_add = -1900
+			building_employment_machinists_add = -1180
+			building_employment_engineers_add = -920
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_m2 = {
+	texture = "gfx/itf/pm_itf_m2.dds"
+	unlocking_technologies = { itf_app_mine }
+	# prior: compression_ignition itf_autonomous_transport itf_general_robot itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_haul_m }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 7.9
+			goods_input_oil_add = 2
+			goods_input_electricity_add = 7.3
+			goods_input_itf_robots_add = 3.7
+			goods_input_itf_ai_services_add = 2.3
+			goods_output_coal_add = 45
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = -500
+			building_employment_laborers_add = -2170
+			building_employment_machinists_add = -1200
+			building_employment_engineers_add = -680
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_o2 = {
+	texture = "gfx/itf/pm_itf_o2.dds"
+	unlocking_technologies = { itf_app_factory }
+	# prior: compression_ignition itf_flexible_manufacturing itf_general_robot itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_mass_automobile_production }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 6.5
+			goods_input_rubber_add = 5.6
+			goods_input_oil_add = 4.1
+			goods_input_itf_robots_add = 4.2
+			goods_input_electricity_add = 6.4
+			goods_input_itf_ai_services_add = 3.1
+			goods_output_automobiles_add = 25
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = -500
+			building_employment_laborers_add = -1450
+			building_employment_machinists_add = -1180
+			building_employment_engineers_add = -1420
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_x3 = {
+	texture = "gfx/itf/pm_itf_x3.dds"
+	unlocking_technologies = { itf_app_site }
+	# prior: arc_welding intensive_agriculture itf_distributed_computing itf_industrial_arm itf_smart_logistics itf_vision
+	state_modifiers = {
+		workforce_scaled = {
+			state_construction_mult = 0.01
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_construction_add = 38
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steel_add = 96
+			goods_input_glass_add = 70
+			goods_input_explosives_add = 29
+			goods_input_tools_add = 57
+			goods_input_electricity_add = 73
+			goods_input_copper_add = 8
+			goods_input_itf_computers_add = 3
+			goods_input_itf_robots_add = 6
+			goods_input_itf_compute_add = 4
+			goods_input_itf_software_add = 4
+			goods_input_itf_uav_add = 0.5
+		}
+		level_scaled = {
+			building_employment_bureaucrats_add = 80
+			building_employment_clerks_add = 60
+			building_employment_engineers_add = 90
+			building_employment_machinists_add = 140
+			building_employment_laborers_add = 190
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_x4 = {
+	texture = "gfx/itf/pm_itf_x4.dds"
+	unlocking_technologies = { itf_app_works }
+	# prior: arc_welding intensive_agriculture itf_autonomous_transport itf_general_robot itf_liability itf_vision
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	state_modifiers = {
+		workforce_scaled = {
+			state_construction_mult = 0.01
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+			country_construction_add = 52
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steel_add = 120
+			goods_input_glass_add = 88
+			goods_input_explosives_add = 35
+			goods_input_tools_add = 70
+			goods_input_electricity_add = 92
+			goods_input_copper_add = 10
+			goods_input_itf_computers_add = 4
+			goods_input_itf_robots_add = 12
+			goods_input_itf_compute_add = 8
+			goods_input_itf_ai_services_add = 8
+			goods_input_itf_software_add = 6
+			goods_input_itf_uav_add = 1
+		}
+		level_scaled = {
+			building_employment_bureaucrats_add = 45
+			building_employment_clerks_add = 15
+			building_employment_engineers_add = 20
+			building_employment_machinists_add = 90
+			building_employment_laborers_add = 70
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_t3 = {
+	texture = "gfx/itf/pm_itf_t3.dds"
+	unlocking_technologies = { itf_app_factory }
+	# prior: itf_cnc itf_general_robot itf_liability itf_vision vulcanization
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_t2 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_rubber_add = 3.7
+			goods_input_steel_add = 14.9
+			goods_input_electricity_add = 6.2
+			goods_input_itf_computers_add = 0.6
+			goods_input_itf_compute_add = 1.2
+			goods_input_itf_robots_add = 4.3
+			goods_input_itf_ai_services_add = 2.5
+			goods_output_tools_add = 70
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = -500
+			building_employment_laborers_add = -2940
+			building_employment_machinists_add = -350
+			building_employment_engineers_add = -560
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_fe1 = {
+	texture = "gfx/itf/pm_itf_fe1.dds"
+	unlocking_technologies = { itf_app_heavy }
+	# prior: compression_ignition itf_industrial_arm
+	unlocking_production_methods = { pm_diesel_pump_building_iron_mine }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2.8
+			goods_input_oil_add = 0.9
+			goods_input_electricity_add = 3.3
+			goods_input_itf_robots_add = 1.4
+			goods_output_iron_add = 14
+		}
+		level_scaled = {
+			building_employment_laborers_add = -900
+			building_employment_machinists_add = -100
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_fe2 = {
+	texture = "gfx/itf/pm_itf_fe2.dds"
+	unlocking_technologies = { itf_app_mine }
+	# prior: compression_ignition itf_autonomous_transport itf_general_robot itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_haul_fe }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 7.9
+			goods_input_oil_add = 2
+			goods_input_electricity_add = 7.3
+			goods_input_itf_robots_add = 3.7
+			goods_input_itf_ai_services_add = 2.3
+			goods_output_iron_add = 35
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = -500
+			building_employment_laborers_add = -2170
+			building_employment_machinists_add = -1200
+			building_employment_engineers_add = -680
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_cu1 = {
+	texture = "gfx/itf/pm_itf_cu1.dds"
+	unlocking_technologies = { itf_app_heavy }
+	# prior: compression_ignition itf_industrial_arm
+	unlocking_production_methods = { pm_diesel_pump_building_copper_mine }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2.8
+			goods_input_oil_add = 0.9
+			goods_input_electricity_add = 3.3
+			goods_input_itf_robots_add = 1.4
+			goods_output_copper_add = 550
+		}
+		level_scaled = {
+			building_employment_laborers_add = -900
+			building_employment_machinists_add = -100
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_cu2 = {
+	texture = "gfx/itf/pm_itf_cu2.dds"
+	unlocking_technologies = { itf_app_mine }
+	# prior: compression_ignition itf_autonomous_transport itf_general_robot itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_haul_cu }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 7.9
+			goods_input_oil_add = 2
+			goods_input_electricity_add = 7.3
+			goods_input_itf_robots_add = 3.7
+			goods_input_itf_ai_services_add = 2.3
+			goods_output_copper_add = 1010
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = -500
+			building_employment_laborers_add = -2170
+			building_employment_machinists_add = -1200
+			building_employment_engineers_add = -680
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_pb1 = {
+	texture = "gfx/itf/pm_itf_pb1.dds"
+	unlocking_technologies = { itf_app_heavy }
+	# prior: compression_ignition itf_industrial_arm
+	unlocking_production_methods = { pm_diesel_pump_building_lead_mine }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2.8
+			goods_input_oil_add = 0.9
+			goods_input_electricity_add = 3.3
+			goods_input_itf_robots_add = 1.4
+			goods_output_lead_add = 14
+		}
+		level_scaled = {
+			building_employment_laborers_add = -900
+			building_employment_machinists_add = -100
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_pb2 = {
+	texture = "gfx/itf/pm_itf_pb2.dds"
+	unlocking_technologies = { itf_app_mine }
+	# prior: compression_ignition itf_autonomous_transport itf_general_robot itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_haul_pb }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 7.9
+			goods_input_oil_add = 2
+			goods_input_electricity_add = 7.3
+			goods_input_itf_robots_add = 3.7
+			goods_input_itf_ai_services_add = 2.3
+			goods_output_lead_add = 35
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = -500
+			building_employment_laborers_add = -2170
+			building_employment_machinists_add = -1200
+			building_employment_engineers_add = -680
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_su1 = {
+	texture = "gfx/itf/pm_itf_su1.dds"
+	unlocking_technologies = { itf_app_heavy }
+	# prior: compression_ignition itf_industrial_arm
+	unlocking_production_methods = { pm_diesel_pump_building_sulfur_mine }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2.8
+			goods_input_oil_add = 0.9
+			goods_input_electricity_add = 3.3
+			goods_input_itf_robots_add = 1.4
+			goods_output_sulfur_add = 16
+		}
+		level_scaled = {
+			building_employment_laborers_add = -900
+			building_employment_machinists_add = -100
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_su2 = {
+	texture = "gfx/itf/pm_itf_su2.dds"
+	unlocking_technologies = { itf_app_mine }
+	# prior: compression_ignition itf_autonomous_transport itf_general_robot itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_haul_su }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 7.9
+			goods_input_oil_add = 2
+			goods_input_electricity_add = 7.3
+			goods_input_itf_robots_add = 3.7
+			goods_input_itf_ai_services_add = 2.3
+			goods_output_sulfur_add = 40
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = -500
+			building_employment_laborers_add = -2170
+			building_employment_machinists_add = -1200
+			building_employment_engineers_add = -680
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_wd1 = {
+	texture = "gfx/itf/pm_itf_wd1.dds"
+	unlocking_technologies = { itf_industrial_arm }
+	# prior: electrical_generation itf_industrial_arm itf_instrumentation
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 14
+			goods_input_electricity_add = 10
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 2
+			goods_output_wood_add = 185
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 3000
+			building_employment_machinists_add = 850
+			building_employment_engineers_add = 550
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_cr1 = {
+	texture = "gfx/itf/pm_itf_cr1.dds"
+	unlocking_technologies = { itf_app_bore }
+	# prior: combustion_engine itf_computer itf_instrumentation
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 12
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_engines_add = 15
+			goods_input_steel_add = 4
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 2
+			goods_output_oil_add = 175
+		}
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 2000
+			building_employment_machinists_add = 1350
+			building_employment_engineers_add = 1050
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_sw1 = {
+	texture = "gfx/itf/pm_itf_sw1.dds"
+	unlocking_technologies = { itf_computer }
+	# prior: itf_computer
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 2
+			goods_input_paper_add = 3
+			goods_input_electricity_add = 2
+			goods_output_itf_software_add = 18
+		}
+		level_scaled = {
+			building_employment_engineers_add = 320
+			building_employment_clerks_add = 280
+		}
+	}
+}
+
+pm_itf_sw2 = {
+	texture = "gfx/itf/pm_itf_sw2.dds"
+	unlocking_technologies = { itf_microprocessor }
+	# prior: itf_microprocessor
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 4
+			goods_input_paper_add = 2
+			goods_input_electricity_add = 4
+			goods_output_itf_software_add = 36
+		}
+		level_scaled = {
+			building_employment_engineers_add = 450
+			building_employment_clerks_add = 350
+		}
+	}
+}
+
+pm_itf_sw3 = {
+	texture = "gfx/itf/pm_itf_sw3.dds"
+	unlocking_technologies = { itf_cloud }
+	# prior: itf_cloud
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 5
+			goods_input_electricity_add = 5
+			goods_input_itf_compute_add = 8
+			goods_output_itf_software_add = 65
+		}
+		level_scaled = {
+			building_employment_engineers_add = 510
+			building_employment_clerks_add = 240
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_sw4 = {
+	texture = "gfx/itf/pm_itf_sw4.dds"
+	unlocking_technologies = { itf_foundation_model }
+	# prior: itf_cloud itf_foundation_model
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 6
+			goods_input_electricity_add = 6
+			goods_input_itf_compute_add = 7
+			goods_input_itf_ai_services_add = 3
+			goods_output_itf_software_add = 80
+		}
+		level_scaled = {
+			building_employment_engineers_add = 400
+			building_employment_clerks_add = 220
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_sw5 = {
+	texture = "gfx/itf/pm_itf_sw5.dds"
+	unlocking_technologies = { itf_app_ops }
+	# prior: itf_autonomous_compute itf_cloud itf_foundation_model itf_liability
+	unlocking_laws = { law_itf_review law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 7
+			goods_input_electricity_add = 7
+			goods_input_itf_compute_add = 9
+			goods_input_itf_ai_services_add = 4
+			goods_output_itf_software_add = 98
+		}
+		level_scaled = {
+			building_employment_engineers_add = 180
+			building_employment_clerks_add = 160
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_sw6 = {
+	texture = "gfx/itf/pm_itf_sw6.dds"
+	unlocking_technologies = { itf_app_agent }
+	# prior: itf_agi itf_cloud itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 6
+			goods_input_electricity_add = 5
+			goods_input_itf_compute_add = 11
+			goods_input_itf_ai_services_add = 5
+			goods_output_itf_software_add = 98
+		}
+		level_scaled = {
+			building_employment_engineers_add = 80
+			building_employment_clerks_add = 140
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_sw7 = {
+	texture = "gfx/itf/pm_itf_sw7.dds"
+	unlocking_technologies = { itf_app_research }
+	# prior: itf_agi itf_autonomous_science itf_cloud itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_computers_add = 5
+			goods_input_electricity_add = 5
+			goods_input_itf_compute_add = 11
+			goods_input_itf_ai_services_add = 6
+			goods_output_itf_software_add = 98
+		}
+		level_scaled = {
+			building_employment_engineers_add = 35
+			building_employment_clerks_add = 110
+		}
+	}
+	required_input_goods = electricity
+	required_input_goods = itf_compute
+}
+
+pm_itf_pap1 = {
+	texture = "gfx/itf/pm_itf_pap1.dds"
+	unlocking_technologies = { itf_instrumentation }
+	# prior: chemical_bleaching itf_computer itf_industrial_control itf_instrumentation
+	unlocking_production_methods = { pm_bleached_paper }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_wood_add = 6
+			goods_input_sulfur_add = 2
+			goods_input_dye_add = 2
+			goods_input_tools_add = 5
+			goods_input_coal_add = 4
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1
+			goods_input_itf_software_add = 0.5
+			goods_output_paper_add = 20
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2300
+			building_employment_machinists_add = -200
+			building_employment_engineers_add = -100
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_pap2 = {
+	texture = "gfx/itf/pm_itf_pap2.dds"
+	unlocking_technologies = { itf_app_quality }
+	# prior: chemical_bleaching itf_flexible_manufacturing itf_industrial_arm itf_vision
+	unlocking_production_methods = { pm_bleached_paper }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_wood_add = 12
+			goods_input_sulfur_add = 4
+			goods_input_dye_add = 4
+			goods_input_tools_add = 5
+			goods_input_electricity_add = 12
+			goods_input_itf_computers_add = 1.8
+			goods_input_itf_robots_add = 1.6
+			goods_input_itf_software_add = 1
+			goods_output_paper_add = 40
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2550
+			building_employment_machinists_add = -300
+			building_employment_engineers_add = -150
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_pap3 = {
+	texture = "gfx/itf/pm_itf_pap3.dds"
+	unlocking_technologies = { itf_app_factory }
+	# prior: chemical_bleaching itf_flexible_manufacturing itf_general_robot itf_instrumentation itf_liability itf_vision
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_bleached_paper }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_wood_add = 18
+			goods_input_sulfur_add = 5.5
+			goods_input_dye_add = 5.5
+			goods_input_tools_add = 6
+			goods_input_electricity_add = 18
+			goods_input_itf_computers_add = 2.2
+			goods_input_itf_robots_add = 3.4
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1.5
+			goods_output_paper_add = 65
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2960
+			building_employment_machinists_add = -840
+			building_employment_engineers_add = -460
+			building_employment_shopkeepers_add = -500
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_fer1 = {
+	texture = "gfx/itf/pm_itf_fer1.dds"
+	unlocking_technologies = { itf_app_process }
+	# prior: itf_computer itf_industrial_control itf_instrumentation nitrogen_fixation
+	unlocking_production_methods = { pm_nitrogen_fixation }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_sulfur_add = 5
+			goods_input_oil_add = 3
+			goods_input_iron_add = 4
+			goods_input_electricity_add = 10
+			goods_input_itf_computers_add = 1
+			goods_input_itf_software_add = 0.5
+			goods_output_fertilizer_add = 35
+		}
+		level_scaled = {
+			building_employment_laborers_add = -800
+			building_employment_machinists_add = -600
+			building_employment_engineers_add = -100
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_fer2 = {
+	texture = "gfx/itf/pm_itf_fer2.dds"
+	unlocking_technologies = { itf_app_react }
+	# prior: itf_distributed_computing itf_industrial_arm itf_machine_learning itf_vision nitrogen_fixation
+	unlocking_production_methods = { pm_nitrogen_fixation }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_sulfur_add = 15
+			goods_input_oil_add = 8
+			goods_input_iron_add = 8
+			goods_input_electricity_add = 18
+			goods_input_itf_computers_add = 1.7
+			goods_input_itf_robots_add = 2
+			goods_input_itf_software_add = 1
+			goods_output_fertilizer_add = 85
+		}
+		level_scaled = {
+			building_employment_laborers_add = -900
+			building_employment_machinists_add = -1000
+			building_employment_engineers_add = -800
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_fer3 = {
+	texture = "gfx/itf/pm_itf_fer3.dds"
+	unlocking_technologies = { itf_app_continuous }
+	# prior: itf_general_robot itf_instrumentation itf_liability itf_machine_learning itf_vision nitrogen_fixation
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_nitrogen_fixation }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_sulfur_add = 28
+			goods_input_oil_add = 14
+			goods_input_iron_add = 17.5
+			goods_input_electricity_add = 24
+			goods_input_itf_computers_add = 2.6
+			goods_input_itf_robots_add = 3.4
+			goods_input_itf_ai_services_add = 2.5
+			goods_input_itf_software_add = 1.5
+			goods_output_fertilizer_add = 150
+		}
+		level_scaled = {
+			building_employment_laborers_add = -980
+			building_employment_machinists_add = -1770
+			building_employment_engineers_add = -1400
+			building_employment_shopkeepers_add = -500
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_exp1 = {
+	texture = "gfx/itf/pm_itf_exp1.dds"
+	unlocking_technologies = { itf_app_process }
+	# prior: electrical_capacitors intensive_agriculture itf_computer itf_industrial_control itf_instrumentation
+	unlocking_production_methods = { pm_brine_electrolysis }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_sulfur_add = 8
+			goods_input_fertilizer_add = 10
+			goods_input_paper_add = 6
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1.2
+			goods_input_itf_software_add = 0.5
+			goods_output_explosives_add = 30
+		}
+		level_scaled = {
+			building_employment_laborers_add = -600
+			building_employment_engineers_add = -700
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_exp2 = {
+	texture = "gfx/itf/pm_itf_exp2.dds"
+	unlocking_technologies = { itf_app_react }
+	# prior: electrical_capacitors intensive_agriculture itf_flexible_manufacturing itf_industrial_arm itf_vision
+	unlocking_production_methods = { pm_brine_electrolysis }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_sulfur_add = 20
+			goods_input_fertilizer_add = 25
+			goods_input_paper_add = 15
+			goods_input_electricity_add = 14
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 2.4
+			goods_input_itf_software_add = 1
+			goods_output_explosives_add = 75
+		}
+		level_scaled = {
+			building_employment_laborers_add = -900
+			building_employment_machinists_add = -400
+			building_employment_engineers_add = -1200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_exp3 = {
+	texture = "gfx/itf/pm_itf_exp3.dds"
+	unlocking_technologies = { itf_app_continuous }
+	# prior: electrical_capacitors intensive_agriculture itf_flexible_manufacturing itf_general_robot itf_instrumentation itf_liability itf_vision
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_brine_electrolysis }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_sulfur_add = 30
+			goods_input_fertilizer_add = 38
+			goods_input_paper_add = 24
+			goods_input_electricity_add = 24
+			goods_input_itf_computers_add = 2.6
+			goods_input_itf_robots_add = 3.6
+			goods_input_itf_ai_services_add = 2.6
+			goods_input_itf_software_add = 1.5
+			goods_output_explosives_add = 120
+		}
+		level_scaled = {
+			building_employment_laborers_add = -980
+			building_employment_machinists_add = -810
+			building_employment_engineers_add = -1410
+			building_employment_shopkeepers_add = -500
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_mot1 = {
+	texture = "gfx/itf/pm_itf_mot1.dds"
+	unlocking_technologies = { itf_app_heavy }
+	# prior: compression_ignition itf_cnc itf_computer itf_industrial_arm itf_industrial_control
+	unlocking_production_methods = { pm_itf_d01 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steel_add = 14
+			goods_input_oil_add = 19
+			goods_input_itf_computers_add = 1
+			goods_input_electricity_add = 9
+			goods_input_itf_robots_add = 1.8
+			goods_input_itf_software_add = 0.8
+			goods_output_engines_add = 38
+		}
+		level_scaled = {
+			building_employment_laborers_add = -1500
+			building_employment_machinists_add = -650
+			building_employment_engineers_add = -450
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_mot2 = {
+	texture = "gfx/itf/pm_itf_mot2.dds"
+	unlocking_technologies = { itf_app_factory }
+	# prior: compression_ignition itf_cnc itf_computer itf_flexible_manufacturing itf_general_robot itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_d01 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steel_add = 38.6
+			goods_input_oil_add = 44
+			goods_input_itf_computers_add = 2.5
+			goods_input_electricity_add = 17
+			goods_input_itf_robots_add = 4.2
+			goods_input_itf_ai_services_add = 3
+			goods_input_itf_software_add = 1.6
+			goods_output_engines_add = 103
+		}
+		level_scaled = {
+			building_employment_laborers_add = -1480
+			building_employment_machinists_add = -1150
+			building_employment_engineers_add = -1490
+			building_employment_shopkeepers_add = -500
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_arm1 = {
+	texture = "gfx/itf/pm_itf_arm1.dds"
+	unlocking_technologies = { itf_app_arms }
+	# prior: bolt_action_rifles itf_assault_rifles itf_cnc itf_industrial_arm itf_industrial_control
+	unlocking_production_methods = { pm_itf_a01 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steel_add = 6.5
+			goods_input_hardwood_add = 2.8
+			goods_input_tools_add = 6
+			goods_input_oil_add = 3
+			goods_input_copper_add = 1
+			goods_input_electricity_add = 6
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 1.7
+			goods_input_itf_software_add = 0.8
+			goods_output_small_arms_add = 34
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2500
+			building_employment_machinists_add = -450
+			building_employment_engineers_add = -100
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_arm2 = {
+	texture = "gfx/itf/pm_itf_arm2.dds"
+	unlocking_technologies = { itf_app_gunbot }
+	# prior: bolt_action_rifles itf_assault_rifles itf_flexible_manufacturing itf_general_robot itf_liability itf_vision
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_a01 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steel_add = 17
+			goods_input_hardwood_add = 7.4
+			goods_input_tools_add = 16
+			goods_input_oil_add = 8
+			goods_input_copper_add = 1.5
+			goods_input_electricity_add = 10
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 3.6
+			goods_input_itf_ai_services_add = 2.4
+			goods_input_itf_software_add = 1.6
+			goods_output_small_arms_add = 89
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2480
+			building_employment_machinists_add = -1210
+			building_employment_engineers_add = -700
+			building_employment_shopkeepers_add = -500
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_mun1 = {
+	texture = "gfx/itf/pm_itf_mun1.dds"
+	unlocking_technologies = { itf_app_missiles }
+	# prior: dynamite itf_guided itf_industrial_arm itf_industrial_control itf_vision
+	unlocking_production_methods = { pm_itf_a11 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_explosives_add = 12
+			goods_input_lead_add = 6
+			goods_input_copper_add = 5
+			goods_input_itf_chips_add = 1.4
+			goods_input_tools_add = 4
+			goods_input_oil_add = 6
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 1.8
+			goods_input_itf_software_add = 0.8
+			goods_output_ammunition_add = 35
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2500
+			building_employment_machinists_add = -300
+			building_employment_engineers_add = -250
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_mun2 = {
+	texture = "gfx/itf/pm_itf_mun2.dds"
+	unlocking_technologies = { itf_app_ordnance }
+	# prior: dynamite itf_flexible_manufacturing itf_general_robot itf_guided itf_liability itf_vision
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_a11 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_explosives_add = 31
+			goods_input_lead_add = 15.5
+			goods_input_copper_add = 10
+			goods_input_itf_chips_add = 3.5
+			goods_input_tools_add = 5
+			goods_input_oil_add = 8
+			goods_input_electricity_add = 12
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 3.8
+			goods_input_itf_ai_services_add = 2.6
+			goods_input_itf_software_add = 1.6
+			goods_output_ammunition_add = 85
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2480
+			building_employment_machinists_add = -1110
+			building_employment_engineers_add = -800
+			building_employment_shopkeepers_add = -500
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_rub1 = {
+	texture = "gfx/itf/pm_itf_rub1.dds"
+	unlocking_technologies = { itf_app_rubber }
+	# prior: itf_distributed_computing itf_industrial_arm itf_instrumentation itf_machine_learning itf_synthetic_rubber
+	unlocking_production_methods = { pm_itf_sr2 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_oil_add = 2.5
+			goods_input_sulfur_add = 0.5
+			goods_input_electricity_add = 4
+			goods_input_tools_add = 0.5
+			goods_input_itf_computers_add = 0.8
+			goods_input_itf_robots_add = 1.5
+			goods_input_itf_software_add = 0.7
+			goods_output_rubber_add = 23
+		}
+		level_scaled = {
+			building_employment_laborers_add = -450
+			building_employment_machinists_add = 100
+			building_employment_engineers_add = -50
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_rub2 = {
+	texture = "gfx/itf/pm_itf_rub2.dds"
+	unlocking_technologies = { itf_app_rubbot }
+	# prior: itf_general_robot itf_instrumentation itf_liability itf_machine_learning itf_synthetic_rubber itf_vision
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_itf_sr2 }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_oil_add = 7
+			goods_input_sulfur_add = 1
+			goods_input_electricity_add = 10
+			goods_input_tools_add = 1
+			goods_input_itf_computers_add = 1.4
+			goods_input_itf_robots_add = 2.8
+			goods_input_itf_ai_services_add = 2.4
+			goods_input_itf_software_add = 1.4
+			goods_output_rubber_add = 58
+		}
+		level_scaled = {
+			building_employment_laborers_add = -570
+			building_employment_machinists_add = -760
+			building_employment_engineers_add = -420
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_w2 = {
+	texture = "gfx/itf/pm_itf_w2.dds"
+	unlocking_technologies = { itf_app_farm }
+	# prior: itf_industrial_arm itf_machine_learning itf_smart_logistics itf_vision nitrogen_fixation
+	unlocking_production_methods = { pm_chemical_fertilizer }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -3
+			goods_input_oil_add = 1
+			goods_input_tools_add = 3
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 1.5
+			goods_input_electricity_add = 10
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 0.5
+			goods_output_grain_add = 36
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2400
+			building_employment_machinists_add = 200
+			building_employment_engineers_add = 200
+			building_employment_farmers_add = -1800
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_w3 = {
+	texture = "gfx/itf/pm_itf_w3.dds"
+	unlocking_technologies = { itf_app_fields }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision nitrogen_fixation
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_chemical_fertilizer }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -4
+			goods_input_oil_add = 1
+			goods_input_tools_add = 2
+			goods_input_itf_computers_add = 1.5
+			goods_input_itf_robots_add = 3
+			goods_input_electricity_add = 14
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1.5
+			goods_input_itf_uav_add = 1
+			goods_output_grain_add = 48
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2460
+			building_employment_machinists_add = 60
+			building_employment_engineers_add = 60
+			building_employment_farmers_add = -2460
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_gz1 = {
+	texture = "gfx/itf/pm_itf_gz1.dds"
+	unlocking_technologies = { itf_app_precision }
+	# prior: itf_industrial_control itf_instrumentation itf_machine_learning nitrogen_fixation
+	unlocking_production_methods = { pm_chemical_fertilizer }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -4
+			goods_input_oil_add = 1
+			goods_input_tools_add = 2
+			goods_input_itf_computers_add = 1.5
+			goods_input_electricity_add = 6
+			goods_input_itf_software_add = 0.5
+			goods_output_grain_add = 15
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2400
+			building_employment_machinists_add = 200
+			building_employment_engineers_add = 200
+			building_employment_farmers_add = -1000
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_gz2 = {
+	texture = "gfx/itf/pm_itf_gz2.dds"
+	unlocking_technologies = { itf_app_farm }
+	# prior: itf_industrial_arm itf_machine_learning itf_smart_logistics itf_vision nitrogen_fixation
+	unlocking_production_methods = { pm_chemical_fertilizer }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -3
+			goods_input_oil_add = 1
+			goods_input_tools_add = 3
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 1.5
+			goods_input_electricity_add = 10
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 0.5
+			goods_output_grain_add = 36
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2400
+			building_employment_machinists_add = 200
+			building_employment_engineers_add = 200
+			building_employment_farmers_add = -1800
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_gz3 = {
+	texture = "gfx/itf/pm_itf_gz3.dds"
+	unlocking_technologies = { itf_app_fields }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision nitrogen_fixation
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_chemical_fertilizer }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -4
+			goods_input_oil_add = 1
+			goods_input_tools_add = 2
+			goods_input_itf_computers_add = 1.5
+			goods_input_itf_robots_add = 3
+			goods_input_electricity_add = 14
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1.5
+			goods_input_itf_uav_add = 1
+			goods_output_grain_add = 48
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2460
+			building_employment_machinists_add = 60
+			building_employment_engineers_add = 60
+			building_employment_farmers_add = -2460
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_ky1 = {
+	texture = "gfx/itf/pm_itf_ky1.dds"
+	unlocking_technologies = { itf_app_precision }
+	# prior: itf_industrial_control itf_instrumentation itf_machine_learning nitrogen_fixation
+	unlocking_production_methods = { pm_chemical_fertilizer }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -4
+			goods_input_oil_add = 1
+			goods_input_tools_add = 2
+			goods_input_itf_computers_add = 1.5
+			goods_input_electricity_add = 6
+			goods_input_itf_software_add = 0.5
+			goods_output_grain_add = 15
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2400
+			building_employment_machinists_add = 200
+			building_employment_engineers_add = 200
+			building_employment_farmers_add = -1000
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_ky2 = {
+	texture = "gfx/itf/pm_itf_ky2.dds"
+	unlocking_technologies = { itf_app_farm }
+	# prior: itf_industrial_arm itf_machine_learning itf_smart_logistics itf_vision nitrogen_fixation
+	unlocking_production_methods = { pm_chemical_fertilizer }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -3
+			goods_input_oil_add = 1
+			goods_input_tools_add = 3
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 1.5
+			goods_input_electricity_add = 10
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 0.5
+			goods_output_grain_add = 36
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2400
+			building_employment_machinists_add = 200
+			building_employment_engineers_add = 200
+			building_employment_farmers_add = -1800
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_ky3 = {
+	texture = "gfx/itf/pm_itf_ky3.dds"
+	unlocking_technologies = { itf_app_fields }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision nitrogen_fixation
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_chemical_fertilizer }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -4
+			goods_input_oil_add = 1
+			goods_input_tools_add = 2
+			goods_input_itf_computers_add = 1.5
+			goods_input_itf_robots_add = 3
+			goods_input_electricity_add = 14
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1.5
+			goods_input_itf_uav_add = 1
+			goods_output_grain_add = 48
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2460
+			building_employment_machinists_add = 60
+			building_employment_engineers_add = 60
+			building_employment_farmers_add = -2460
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_im1 = {
+	texture = "gfx/itf/pm_itf_im1.dds"
+	unlocking_technologies = { itf_app_precision }
+	# prior: itf_industrial_control itf_instrumentation itf_machine_learning nitrogen_fixation
+	unlocking_production_methods = { pm_chemical_fertilizer }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -4
+			goods_input_oil_add = 1
+			goods_input_tools_add = 2
+			goods_input_itf_computers_add = 1.5
+			goods_input_electricity_add = 6
+			goods_input_itf_software_add = 0.5
+			goods_output_grain_add = 15
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2400
+			building_employment_machinists_add = 200
+			building_employment_engineers_add = 200
+			building_employment_farmers_add = -1000
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_im2 = {
+	texture = "gfx/itf/pm_itf_im2.dds"
+	unlocking_technologies = { itf_app_farm }
+	# prior: itf_industrial_arm itf_machine_learning itf_smart_logistics itf_vision nitrogen_fixation
+	unlocking_production_methods = { pm_chemical_fertilizer }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -3
+			goods_input_oil_add = 1
+			goods_input_tools_add = 3
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 1.5
+			goods_input_electricity_add = 10
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 0.5
+			goods_output_grain_add = 36
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2400
+			building_employment_machinists_add = 200
+			building_employment_engineers_add = 200
+			building_employment_farmers_add = -1800
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_im3 = {
+	texture = "gfx/itf/pm_itf_im3.dds"
+	unlocking_technologies = { itf_app_fields }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision nitrogen_fixation
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_chemical_fertilizer }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -4
+			goods_input_oil_add = 1
+			goods_input_tools_add = 2
+			goods_input_itf_computers_add = 1.5
+			goods_input_itf_robots_add = 3
+			goods_input_electricity_add = 14
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1.5
+			goods_input_itf_uav_add = 1
+			goods_output_grain_add = 48
+		}
+		level_scaled = {
+			building_employment_laborers_add = -2460
+			building_employment_machinists_add = 60
+			building_employment_engineers_add = 60
+			building_employment_farmers_add = -2460
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_or1 = {
+	texture = "gfx/itf/pm_itf_or1.dds"
+	unlocking_technologies = { itf_app_precision }
+	# prior: itf_industrial_control itf_instrumentation itf_machine_learning nitrogen_fixation
+	unlocking_production_methods = { pm_chemical_fertilizer_building_rice_farm }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -6
+			goods_input_tools_add = 3
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1.5
+			goods_input_itf_software_add = 0.5
+			goods_output_grain_add = 25
+		}
+		level_scaled = {
+			building_employment_laborers_add = -4000
+			building_employment_machinists_add = 250
+			building_employment_engineers_add = 250
+			building_employment_farmers_add = -1000
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_or2 = {
+	texture = "gfx/itf/pm_itf_or2.dds"
+	unlocking_technologies = { itf_app_farm }
+	# prior: itf_industrial_arm itf_machine_learning itf_smart_logistics itf_vision nitrogen_fixation
+	unlocking_production_methods = { pm_chemical_fertilizer_building_rice_farm }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -3
+			goods_input_tools_add = 4
+			goods_input_electricity_add = 12
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 1.5
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 0.5
+			goods_output_grain_add = 60
+		}
+		level_scaled = {
+			building_employment_laborers_add = -4500
+			building_employment_machinists_add = 250
+			building_employment_engineers_add = 250
+			building_employment_farmers_add = -2800
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_or3 = {
+	texture = "gfx/itf/pm_itf_or3.dds"
+	unlocking_technologies = { itf_app_fields }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision nitrogen_fixation
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	unlocking_production_methods = { pm_chemical_fertilizer_building_rice_farm }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_fertilizer_add = -1
+			goods_input_tools_add = 4
+			goods_input_electricity_add = 18
+			goods_input_itf_computers_add = 2.5
+			goods_input_itf_robots_add = 4
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1.5
+			goods_input_itf_uav_add = 1
+			goods_output_grain_add = 80
+		}
+		level_scaled = {
+			building_employment_laborers_add = -4940
+			building_employment_machinists_add = 50
+			building_employment_engineers_add = 50
+			building_employment_farmers_add = -4660
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_lv1 = {
+	texture = "gfx/itf/pm_itf_lv1.dds"
+	unlocking_technologies = { itf_app_precision }
+	# prior: itf_industrial_arm itf_instrumentation itf_machine_learning mechanized_farming
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 12
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 4
+			goods_input_coal_add = 3
+			goods_input_electricity_add = 6
+			goods_input_itf_computers_add = 1.5
+			goods_input_itf_robots_add = 1
+			goods_input_itf_software_add = 0.6
+			goods_output_meat_add = 45
+		}
+		level_scaled = {
+			building_employment_laborers_add = 2000
+			building_employment_machinists_add = 300
+			building_employment_engineers_add = 200
+			building_employment_farmers_add = 800
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_lv2 = {
+	texture = "gfx/itf/pm_itf_lv2.dds"
+	unlocking_technologies = { itf_app_fields }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision mechanized_farming
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 8
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 4
+			goods_input_coal_add = 3
+			goods_input_electricity_add = 10
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 3
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1.2
+			goods_input_itf_uav_add = 1
+			goods_output_meat_add = 60
+		}
+		level_scaled = {
+			building_employment_laborers_add = 40
+			building_employment_machinists_add = 120
+			building_employment_engineers_add = 150
+			building_employment_farmers_add = 40
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_cf1 = {
+	texture = "gfx/itf/pm_itf_cf1.dds"
+	unlocking_technologies = { itf_app_feedback }
+	# prior: itf_industrial_arm itf_instrumentation itf_machine_learning mechanized_workshops
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 8
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 3
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 5
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 0.5
+			goods_input_itf_software_add = 0.5
+			goods_output_coffee_add = 44
+		}
+		level_scaled = {
+			building_employment_laborers_add = 2380
+			building_employment_machinists_add = 500
+			building_employment_engineers_add = 220
+			building_employment_farmers_add = 1200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_cf2 = {
+	texture = "gfx/itf/pm_itf_cf2.dds"
+	unlocking_technologies = { itf_app_factory }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision mechanized_workshops
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 2.2
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 1
+			goods_output_coffee_add = 56
+		}
+		level_scaled = {
+			building_employment_laborers_add = 38
+			building_employment_machinists_add = 135
+			building_employment_engineers_add = 154
+			building_employment_farmers_add = 58
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_ch1 = {
+	texture = "gfx/itf/pm_itf_ch1.dds"
+	unlocking_technologies = { itf_app_plantation }
+	# prior: itf_industrial_arm itf_instrumentation itf_machine_learning pumpjacks
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 4
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 3
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 5
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 0.5
+			goods_input_itf_software_add = 0.5
+			goods_output_tea_add = 44
+		}
+		level_scaled = {
+			building_employment_laborers_add = 2720
+			building_employment_machinists_add = 500
+			building_employment_engineers_add = 240
+			building_employment_farmers_add = 1200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_ch2 = {
+	texture = "gfx/itf/pm_itf_ch2.dds"
+	unlocking_technologies = { itf_app_harvest }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision pumpjacks
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 2
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 2.2
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 1
+			goods_output_tea_add = 56
+		}
+		level_scaled = {
+			building_employment_laborers_add = 42
+			building_employment_machinists_add = 147
+			building_employment_engineers_add = 168
+			building_employment_farmers_add = 63
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_ct1 = {
+	texture = "gfx/itf/pm_itf_ct1.dds"
+	unlocking_technologies = { itf_app_plantation }
+	# prior: itf_industrial_arm itf_instrumentation itf_machine_learning pumpjacks
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 4
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 3
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 5
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 0.5
+			goods_input_itf_software_add = 0.5
+			goods_output_fabric_add = 100
+		}
+		level_scaled = {
+			building_employment_laborers_add = 3400
+			building_employment_machinists_add = 500
+			building_employment_engineers_add = 280
+			building_employment_farmers_add = 1200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_ct2 = {
+	texture = "gfx/itf/pm_itf_ct2.dds"
+	unlocking_technologies = { itf_app_harvest }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision pumpjacks
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 2
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 2.2
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 1
+			goods_output_fabric_add = 128
+		}
+		level_scaled = {
+			building_employment_laborers_add = 48
+			building_employment_machinists_add = 172
+			building_employment_engineers_add = 196
+			building_employment_farmers_add = 74
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_dg1 = {
+	texture = "gfx/itf/pm_itf_dg1.dds"
+	unlocking_technologies = { itf_app_plantation }
+	# prior: itf_industrial_arm itf_instrumentation itf_machine_learning pumpjacks
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 4
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 3
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 5
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 0.5
+			goods_input_itf_software_add = 0.5
+			goods_output_sugar_add = 62
+		}
+		level_scaled = {
+			building_employment_laborers_add = 4760
+			building_employment_machinists_add = 500
+			building_employment_engineers_add = 340
+			building_employment_farmers_add = 800
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_dg2 = {
+	texture = "gfx/itf/pm_itf_dg2.dds"
+	unlocking_technologies = { itf_app_harvest }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision pumpjacks
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 2
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 2.2
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 1
+			goods_output_sugar_add = 80
+		}
+		level_scaled = {
+			building_employment_laborers_add = 60
+			building_employment_machinists_add = 208
+			building_employment_engineers_add = 238
+			building_employment_farmers_add = 89
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_ub1 = {
+	texture = "gfx/itf/pm_itf_ub1.dds"
+	unlocking_technologies = { itf_app_plantation }
+	# prior: itf_industrial_arm itf_instrumentation itf_machine_learning pumpjacks
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 4
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 3
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 5
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 0.5
+			goods_input_itf_software_add = 0.5
+			goods_output_tobacco_add = 56
+		}
+		level_scaled = {
+			building_employment_laborers_add = 2720
+			building_employment_machinists_add = 500
+			building_employment_engineers_add = 240
+			building_employment_farmers_add = 1200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_ub2 = {
+	texture = "gfx/itf/pm_itf_ub2.dds"
+	unlocking_technologies = { itf_app_harvest }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision pumpjacks
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 2
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 2.2
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 1
+			goods_output_tobacco_add = 72
+		}
+		level_scaled = {
+			building_employment_laborers_add = 42
+			building_employment_machinists_add = 147
+			building_employment_engineers_add = 168
+			building_employment_farmers_add = 63
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_uz1 = {
+	texture = "gfx/itf/pm_itf_uz1.dds"
+	unlocking_technologies = { itf_app_plantation }
+	# prior: itf_industrial_arm itf_instrumentation itf_machine_learning pumpjacks
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 4
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 3
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 5
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 0.5
+			goods_input_itf_software_add = 0.5
+			goods_output_fruit_add = 50
+		}
+		level_scaled = {
+			building_employment_laborers_add = 2040
+			building_employment_machinists_add = 500
+			building_employment_engineers_add = 200
+			building_employment_farmers_add = 1200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_uz2 = {
+	texture = "gfx/itf/pm_itf_uz2.dds"
+	unlocking_technologies = { itf_app_harvest }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision pumpjacks
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 2
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 2.2
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 1
+			goods_output_fruit_add = 64
+		}
+		level_scaled = {
+			building_employment_laborers_add = 36
+			building_employment_machinists_add = 122
+			building_employment_engineers_add = 140
+			building_employment_farmers_add = 52
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_uo1 = {
+	texture = "gfx/itf/pm_itf_uo1.dds"
+	unlocking_technologies = { itf_app_plantation }
+	# prior: itf_industrial_arm itf_instrumentation itf_machine_learning pumpjacks
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 4
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 3
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 5
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 0.5
+			goods_input_itf_software_add = 0.5
+			goods_output_silk_add = 50
+		}
+		level_scaled = {
+			building_employment_laborers_add = 2040
+			building_employment_machinists_add = 500
+			building_employment_engineers_add = 200
+			building_employment_farmers_add = 1200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_uo2 = {
+	texture = "gfx/itf/pm_itf_uo2.dds"
+	unlocking_technologies = { itf_app_harvest }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision pumpjacks
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 2
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 2.2
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 1
+			goods_output_silk_add = 64
+		}
+		level_scaled = {
+			building_employment_laborers_add = 36
+			building_employment_machinists_add = 122
+			building_employment_engineers_add = 140
+			building_employment_farmers_add = 52
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_dy1 = {
+	texture = "gfx/itf/pm_itf_dy1.dds"
+	unlocking_technologies = { itf_app_plantation }
+	# prior: itf_industrial_arm itf_instrumentation itf_machine_learning pumpjacks
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 4
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 3
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 5
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 0.5
+			goods_input_itf_software_add = 0.5
+			goods_output_dye_add = 56
+		}
+		level_scaled = {
+			building_employment_laborers_add = 3060
+			building_employment_machinists_add = 500
+			building_employment_engineers_add = 260
+			building_employment_farmers_add = 1200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_dy2 = {
+	texture = "gfx/itf/pm_itf_dy2.dds"
+	unlocking_technologies = { itf_app_harvest }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision pumpjacks
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 2
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 2.2
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 1
+			goods_output_dye_add = 72
+		}
+		level_scaled = {
+			building_employment_laborers_add = 46
+			building_employment_machinists_add = 159
+			building_employment_engineers_add = 182
+			building_employment_farmers_add = 68
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_op1 = {
+	texture = "gfx/itf/pm_itf_op1.dds"
+	unlocking_technologies = { itf_app_plantation }
+	# prior: itf_industrial_arm itf_instrumentation itf_machine_learning pumpjacks
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 4
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 3
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 5
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 0.5
+			goods_input_itf_software_add = 0.5
+			goods_output_opium_add = 50
+		}
+		level_scaled = {
+			building_employment_laborers_add = 1700
+			building_employment_machinists_add = 500
+			building_employment_engineers_add = 180
+			building_employment_farmers_add = 1200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_op2 = {
+	texture = "gfx/itf/pm_itf_op2.dds"
+	unlocking_technologies = { itf_app_harvest }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision pumpjacks
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 2
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 2.2
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 1
+			goods_output_opium_add = 64
+		}
+		level_scaled = {
+			building_employment_laborers_add = 32
+			building_employment_machinists_add = 110
+			building_employment_engineers_add = 126
+			building_employment_farmers_add = 47
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_zr1 = {
+	texture = "gfx/itf/pm_itf_zr1.dds"
+	unlocking_technologies = { itf_app_plantation }
+	# prior: itf_industrial_arm itf_instrumentation itf_machine_learning pumpjacks
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 4
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 3
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 5
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 0.5
+			goods_input_itf_software_add = 0.5
+			goods_output_rubber_add = 50
+		}
+		level_scaled = {
+			building_employment_laborers_add = 2720
+			building_employment_machinists_add = 500
+			building_employment_engineers_add = 240
+			building_employment_farmers_add = 1200
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_zr2 = {
+	texture = "gfx/itf/pm_itf_zr2.dds"
+	unlocking_technologies = { itf_app_harvest }
+	# prior: itf_general_robot itf_liability itf_machine_learning itf_vision pumpjacks
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 2
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_tools_add = 2
+			goods_input_engines_add = 1
+			goods_input_electricity_add = 8
+			goods_input_itf_computers_add = 1
+			goods_input_itf_robots_add = 2.2
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 1
+			goods_output_rubber_add = 64
+		}
+		level_scaled = {
+			building_employment_laborers_add = 42
+			building_employment_machinists_add = 147
+			building_employment_engineers_add = 168
+			building_employment_farmers_add = 63
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_uy1 = {
+	texture = "gfx/itf/pm_itf_uy1.dds"
+	unlocking_technologies = { itf_app_fish }
+	# prior: gantry_cranes itf_industrial_arm itf_industrial_control itf_instrumentation itf_machine_learning
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 8
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_oil_add = 8
+			goods_input_engines_add = 2
+			goods_input_tools_add = 3
+			goods_input_itf_computers_add = 1.5
+			goods_input_itf_robots_add = 0.8
+			goods_input_electricity_add = 6
+			goods_input_itf_software_add = 0.5
+			goods_output_fish_add = 130
+		}
+		level_scaled = {
+			building_employment_laborers_add = 1800
+			building_employment_machinists_add = 800
+			building_employment_engineers_add = 500
+			building_employment_shopkeepers_add = 500
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_uy2 = {
+	texture = "gfx/itf/pm_itf_uy2.dds"
+	unlocking_technologies = { itf_app_fleet }
+	# prior: gantry_cranes itf_general_robot itf_liability itf_machine_learning itf_vision
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	disallowing_laws = { law_industry_banned }
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_oil_add = 6
+			goods_input_engines_add = 2
+			goods_input_tools_add = 3
+			goods_input_itf_computers_add = 2
+			goods_input_itf_robots_add = 3
+			goods_input_electricity_add = 10
+			goods_input_itf_ai_services_add = 2
+			goods_input_itf_software_add = 1
+			goods_input_itf_uav_add = 1
+			goods_output_fish_add = 165
+		}
+		level_scaled = {
+			building_employment_laborers_add = 40
+			building_employment_machinists_add = 160
+			building_employment_engineers_add = 150
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_ua1 = {
+	texture = "gfx/itf/pm_itf_ua1.dds"
+	unlocking_technologies = { itf_microprocessor }
+	# prior: itf_microprocessor
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_chips_add = 8
+			goods_input_itf_computers_add = 4
+			goods_input_electricity_add = 8
+			goods_input_itf_software_add = 0.3
+			goods_output_itf_uav_add = 18
+		}
+		level_scaled = {
+			building_employment_machinists_add = 700
+			building_employment_engineers_add = 450
+		}
+	}
+}
+
+pm_itf_ua2 = {
+	texture = "gfx/itf/pm_itf_ua2.dds"
+	unlocking_technologies = { itf_app_feedback }
+	# prior: itf_instrumentation itf_machine_learning itf_microprocessor
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_chips_add = 12
+			goods_input_itf_computers_add = 5
+			goods_input_electricity_add = 12
+			goods_input_itf_software_add = 0.6
+			goods_output_itf_uav_add = 34
+		}
+		level_scaled = {
+			building_employment_machinists_add = 650
+			building_employment_engineers_add = 500
+		}
+	}
+}
+
+pm_itf_ua3 = {
+	texture = "gfx/itf/pm_itf_ua3.dds"
+	unlocking_technologies = { itf_vision }
+	# prior: itf_distributed_computing itf_vision
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_chips_add = 14
+			goods_input_itf_computers_add = 5
+			goods_input_itf_compute_add = 4
+			goods_input_electricity_add = 12
+			goods_input_itf_software_add = 1
+			goods_output_itf_uav_add = 40
+		}
+		level_scaled = {
+			building_employment_machinists_add = 350
+			building_employment_engineers_add = 450
+		}
+	}
+}
+
+pm_itf_ua4 = {
+	texture = "gfx/itf/pm_itf_ua4.dds"
+	unlocking_technologies = { itf_app_factory }
+	# prior: itf_embodiment itf_general_robot itf_liability
+	unlocking_laws = { law_itf_system law_itf_corporate law_itf_person }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_itf_chips_add = 22
+			goods_input_itf_computers_add = 8
+			goods_input_itf_compute_add = 6
+			goods_input_electricity_add = 26
+			goods_input_itf_robots_add = 4
+			goods_input_itf_ai_services_add = 3
+			goods_input_itf_software_add = 1.5
+			goods_output_itf_uav_add = 92
+		}
+		level_scaled = {
+			building_employment_machinists_add = 30
+			building_employment_engineers_add = 70
+		}
+	}
+}
+
+pm_itf_haul_m = {
+	texture = "gfx/interface/icons/production_method_icons/rail_transport.dds"
+	unlocking_technologies = { itf_autonomous_transport }
+	# prior: itf_autonomous_transport
+	unlocking_production_methods = { pm_diesel_pump_building_coal_mine }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 3
+			goods_input_itf_robots_add = 1
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_haul_fe = {
+	texture = "gfx/interface/icons/production_method_icons/rail_transport.dds"
+	unlocking_technologies = { itf_autonomous_transport }
+	# prior: itf_autonomous_transport
+	unlocking_production_methods = { pm_diesel_pump_building_iron_mine }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 3
+			goods_input_itf_robots_add = 1
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_haul_cu = {
+	texture = "gfx/interface/icons/production_method_icons/rail_transport.dds"
+	unlocking_technologies = { itf_autonomous_transport }
+	# prior: itf_autonomous_transport
+	unlocking_production_methods = { pm_diesel_pump_building_copper_mine }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 3
+			goods_input_itf_robots_add = 1
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_haul_pb = {
+	texture = "gfx/interface/icons/production_method_icons/rail_transport.dds"
+	unlocking_technologies = { itf_autonomous_transport }
+	# prior: itf_autonomous_transport
+	unlocking_production_methods = { pm_diesel_pump_building_lead_mine }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 3
+			goods_input_itf_robots_add = 1
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_haul_su = {
+	texture = "gfx/interface/icons/production_method_icons/rail_transport.dds"
+	unlocking_technologies = { itf_autonomous_transport }
+	# prior: itf_autonomous_transport
+	unlocking_production_methods = { pm_diesel_pump_building_sulfur_mine }
+	disallowing_laws = { law_industry_banned }
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 3
+			goods_input_itf_robots_add = 1
+		}
+	}
+	required_input_goods = electricity
+}
+
+pm_itf_abatement_none = {
+	texture = "gfx/interface/icons/production_method_icons/no_automation.dds"
+}
+
+pm_itf_abatement_arms_industry = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_rotary_valve_engine_building_arms_industry pm_assembly_lines_building_arms_industry }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_artillery_foundry = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_rotary_valve_engine_building_arms_industry pm_assembly_lines_building_arms_industry }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_automotive_industry = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_automobile_production pm_mass_automobile_production pm_assembly_lines_building_automotive_industry }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_banana_plantation = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { automatic_irrigation_building_banana_plantation pm_steam_rail_transport }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_chemical_plant = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_artificial_fertilizers pm_improved_fertilizer pm_nitrogen_fixation }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_coal_mine = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_atmospheric_engine_pump_building_coal_mine pm_condensing_engine_pump_building_coal_mine pm_diesel_pump_building_coal_mine pm_nitroglycerin_building_coal_mine pm_dynamite_building_coal_mine pm_steam_donkey_building_coal_mine pm_rail_transport_mine }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_coffee_plantation = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { coffee_plantation_wet_process_manual coffee_plantation_wet_process_mechanical pm_itf_cf1 pm_itf_cf2 coffee_plantation_mechanical_drying pm_steam_rail_transport }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_copper_mine = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_atmospheric_engine_pump_building_copper_mine pm_condensing_engine_pump_building_copper_mine pm_diesel_pump_building_copper_mine pm_nitroglycerin_building_copper_mine pm_dynamite_building_copper_mine pm_steam_donkey_mine pm_rail_transport_mine }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_cotton_plantation = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { automatic_irrigation_building_cotton_plantation pm_steam_rail_transport }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_dye_plantation = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { automatic_irrigation_building_dye_plantation pm_steam_rail_transport }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_explosives_factory = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_leblanc_process pm_ammonia-soda_process pm_vacuum_evaporation pm_brine_electrolysis }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_fishing_wharf = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_steam_trawlers pm_itf_uy1 pm_itf_uy2 pm_refrigerated_rail_cars_building_fishing_wharf }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_furniture_manufactory = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_mechanized_workshops pm_watertube_boiler_building_furniture_manufactory pm_rotary_valve_engine_building_furniture_manufactory pm_assembly_lines_building_furniture_manufactory pm_itf_f1 pm_itf_f2 }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_glassworks = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_leaded_glass pm_crystal_glass pm_houseware_plastics pm_automatic_bottle_blowers }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_iron_mine = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_atmospheric_engine_pump_building_iron_mine pm_condensing_engine_pump_building_iron_mine pm_diesel_pump_building_iron_mine pm_nitroglycerin_building_iron_mine pm_dynamite_building_iron_mine pm_steam_donkey_mine pm_rail_transport_mine }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_itf_rubber = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_itf_sr1 pm_itf_sr2 }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_lead_mine = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_atmospheric_engine_pump_building_lead_mine pm_condensing_engine_pump_building_lead_mine pm_diesel_pump_building_lead_mine pm_nitroglycerin_building_lead_mine pm_dynamite_building_lead_mine pm_steam_donkey_mine pm_rail_transport_mine }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_livestock_ranch = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_slaughterhouses pm_mechanized_slaughtering pm_itf_lv1 pm_itf_lv2 }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_logging_camp = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_rail_transport_building_logging_camp pm_log_carts }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_maize_farm = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_steam_threshers pm_tractors pm_compression_ignition_tractors }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_millet_farm = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_steam_threshers pm_tractors pm_compression_ignition_tractors }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_motor_industry = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_steam_engines pm_electric_engines pm_diesel_engines pm_itf_d01 pm_watertube_boiler_building_motor_industry pm_rotary_valve_engine_building_motor_industry pm_assembly_lines_building_motor_industry }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_munition_plant = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_percussion_caps pm_explosive_shells pm_itf_a11 pm_rotary_valve_engine_building_munition_plant pm_assembly_lines_building_munition_plant }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_oil_rig = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_steam_derricks pm_combustion_derricks pm_itf_cr1 pm_rail_transport_building_oil_rig pm_tanker_cars }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_opium_plantation = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { automatic_irrigation_building_opium_plantation pm_steam_rail_transport }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_paper_mill = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_bleached_paper pm_watertube_boiler_building_paper_mill pm_rotary_valve_engine_building_paper_mill }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_power_plant = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_early_power_plant pm_coal-fired_plant pm_oil-fired_plant pm_itf_e1 pm_itf_g1 }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_railway = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_early_trains pm_steam_trains pm_steam_trains_principle_transport_3 pm_diesel_trains pm_diesel_trains_principle_transport_3 }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_rice_farm = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_steam_threshers_building_rice_farm }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_rubber_plantation = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { automatic_irrigation_building_rubber_plantation pm_steam_rail_transport }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_rye_farm = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_steam_threshers pm_tractors pm_compression_ignition_tractors }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_shipyard = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_metal_shipbuilding pm_arc_welding_shipbuilding }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_silk_plantation = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { automatic_irrigation_building_silk_plantation pm_steam_rail_transport }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_steel_mill = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_blister_steel_process pm_bessemer_process pm_open_hearth_process pm_electric_arc_process pm_itf_l1 pm_watertube_boiler_building_steel_mill pm_rotary_valve_engine_building_steel_mill }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_sugar_plantation = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { automatic_irrigation_building_sugar_plantation pm_steam_rail_transport }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_synthetics_plant = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_dye_production }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_tea_plantation = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { automatic_irrigation_building_tea_plantation pm_steam_rail_transport }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_tobacco_plantation = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { automatic_irrigation_building_tobacco_plantation pm_steam_rail_transport }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_tooling_workshop = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_watertube_boiler_building_tooling_workshop pm_rotary_valve_engine_building_tooling_workshop pm_assembly_lines_building_tooling_workshop }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_urban_center = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_public_trams pm_public_motor_carriages }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_vineyard = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { automatic_irrigation_building_vineyard pm_steam_rail_transport }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_whaling_station = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_steam_whaling_ships pm_refrigerated_rail_cars_building_whaling_station }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}
+
+pm_itf_abatement_wheat_farm = {
+	texture = "gfx/itf/itf_ecology.dds"
+	unlocking_technologies = { itf_ecology }
+	unlocking_production_methods = { pm_steam_threshers pm_tractors pm_compression_ignition_tractors }
+	disallowing_laws = { law_industry_banned }
+	required_input_goods = electricity
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = -5
+		}
+	}
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_electricity_add = 2
+		}
+	}
+}

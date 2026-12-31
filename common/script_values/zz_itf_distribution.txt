@@ -1,0 +1,275 @@
+﻿itfd_center_power = {
+	value = 0
+	if = { limit = { is_production_method_active = { building_type = building_itf_board_center production_method = pm_itfd_desk } }
+	value = 1
+	}
+	if = { limit = { is_production_method_active = { building_type = building_itf_board_center production_method = pm_itfd_net } }
+	value = 5
+	}
+	if = { limit = { is_production_method_active = { building_type = building_itf_board_center production_method = pm_itfd_data } }
+	value = 20
+	}
+	if = { limit = { is_production_method_active = { building_type = building_itf_board_center production_method = pm_itfd_learn } }
+	value = 80
+	}
+	if = { limit = { is_production_method_active = { building_type = building_itf_board_center production_method = pm_itfd_agi } }
+	value = 400
+	}
+	multiply = b:building_itf_board_center.occupancy
+}
+itfd_demand = {
+	value = total_population divide = 10000000 min = 1
+}
+itfd_reach = {
+	value = var:itfd_power
+	if = { limit = { has_law = law_type:law_itf_digital_surveillance has_variable = itfp_connected }
+	    multiply = { value = 1 subtract = { value = var:itfp_connected multiply = 0.05 } }
+	}
+	divide = itfd_demand max = 1 multiply = 100
+}
+itfd_capacity = {
+	value = 0
+	every_scope_state = {
+	    limit = { sg:electricity.state_goods_production > 0 }
+	    add = {
+	        value = itf_firm_power
+	        divide = 100
+	        add = { value = itf_deliverable divide = 50 }
+	        add = { value = itf_robot_use divide = 4 }
+	        multiply = market_access
+	        divide = 3
+	    }
+	}
+	divide = { value = total_population divide = 1000000 min = 1 }
+	max = 2
+}
+itfd_output = {
+	value = 0
+	add = { value = sg:clothes.state_goods_production min = 0 multiply = 30 }
+	add = { value = sg:groceries.state_goods_production min = 0 multiply = 30 }
+	add = { value = sg:furniture.state_goods_production min = 0 multiply = 30 }
+	multiply = market_access
+}
+itfd_issuance = {
+	value = itfd_output
+	subtract = var:itfd_peak
+	min = 0
+	max = var:itfd_fresh
+	multiply = 0.10
+	multiply = 4.33333
+}
+itfd_issuance_cap = {
+	value = fixed_income
+	min = 0
+	multiply = 0.04
+}
+itfd_proposed_grain = {
+	value = owner.var:itfd_draft_grain max = var:itfd_price_grain min = 0 multiply = var:itfd_qty_grain
+}
+itfd_due_grain = {
+	value = owner.var:itfd_rate_grain max = var:itfd_price_grain min = 0 multiply = var:itfd_qty_grain
+}
+itfd_proposed_fish = {
+	value = owner.var:itfd_draft_fish max = var:itfd_price_fish min = 0 multiply = var:itfd_qty_fish
+}
+itfd_due_fish = {
+	value = owner.var:itfd_rate_fish max = var:itfd_price_fish min = 0 multiply = var:itfd_qty_fish
+}
+itfd_proposed_meat = {
+	value = owner.var:itfd_draft_meat max = var:itfd_price_meat min = 0 multiply = var:itfd_qty_meat
+}
+itfd_due_meat = {
+	value = owner.var:itfd_rate_meat max = var:itfd_price_meat min = 0 multiply = var:itfd_qty_meat
+}
+itfd_proposed_fruit = {
+	value = owner.var:itfd_draft_fruit max = var:itfd_price_fruit min = 0 multiply = var:itfd_qty_fruit
+}
+itfd_due_fruit = {
+	value = owner.var:itfd_rate_fruit max = var:itfd_price_fruit min = 0 multiply = var:itfd_qty_fruit
+}
+itfd_proposed_groceries = {
+	value = owner.var:itfd_draft_groceries max = var:itfd_price_groceries min = 0 multiply = var:itfd_qty_groceries
+}
+itfd_due_groceries = {
+	value = owner.var:itfd_rate_groceries max = var:itfd_price_groceries min = 0 multiply = var:itfd_qty_groceries
+}
+itfd_proposed_sugar = {
+	value = owner.var:itfd_draft_sugar max = var:itfd_price_sugar min = 0 multiply = var:itfd_qty_sugar
+}
+itfd_due_sugar = {
+	value = owner.var:itfd_rate_sugar max = var:itfd_price_sugar min = 0 multiply = var:itfd_qty_sugar
+}
+itfd_proposed_clothes = {
+	value = owner.var:itfd_draft_clothes max = var:itfd_price_clothes min = 0 multiply = var:itfd_qty_clothes
+}
+itfd_due_clothes = {
+	value = owner.var:itfd_rate_clothes max = var:itfd_price_clothes min = 0 multiply = var:itfd_qty_clothes
+}
+itfd_proposed_fabric = {
+	value = owner.var:itfd_draft_fabric max = var:itfd_price_fabric min = 0 multiply = var:itfd_qty_fabric
+}
+itfd_due_fabric = {
+	value = owner.var:itfd_rate_fabric max = var:itfd_price_fabric min = 0 multiply = var:itfd_qty_fabric
+}
+itfd_proposed_furniture = {
+	value = owner.var:itfd_draft_furniture max = var:itfd_price_furniture min = 0 multiply = var:itfd_qty_furniture
+}
+itfd_due_furniture = {
+	value = owner.var:itfd_rate_furniture max = var:itfd_price_furniture min = 0 multiply = var:itfd_qty_furniture
+}
+itfd_proposed_wood = {
+	value = owner.var:itfd_draft_wood max = var:itfd_price_wood min = 0 multiply = var:itfd_qty_wood
+}
+itfd_due_wood = {
+	value = owner.var:itfd_rate_wood max = var:itfd_price_wood min = 0 multiply = var:itfd_qty_wood
+}
+itfd_proposed_glass = {
+	value = owner.var:itfd_draft_glass max = var:itfd_price_glass min = 0 multiply = var:itfd_qty_glass
+}
+itfd_due_glass = {
+	value = owner.var:itfd_rate_glass max = var:itfd_price_glass min = 0 multiply = var:itfd_qty_glass
+}
+itfd_proposed_paper = {
+	value = owner.var:itfd_draft_paper max = var:itfd_price_paper min = 0 multiply = var:itfd_qty_paper
+}
+itfd_due_paper = {
+	value = owner.var:itfd_rate_paper max = var:itfd_price_paper min = 0 multiply = var:itfd_qty_paper
+}
+itfd_proposed_services = {
+	value = owner.var:itfd_draft_services max = var:itfd_price_services min = 0 multiply = var:itfd_qty_services
+}
+itfd_due_services = {
+	value = owner.var:itfd_rate_services max = var:itfd_price_services min = 0 multiply = var:itfd_qty_services
+}
+itfd_proposed_electricity = {
+	value = owner.var:itfd_draft_electricity max = var:itfd_price_electricity min = 0 multiply = var:itfd_qty_electricity
+}
+itfd_due_electricity = {
+	value = owner.var:itfd_rate_electricity max = var:itfd_price_electricity min = 0 multiply = var:itfd_qty_electricity
+}
+itfd_proposed_coal = {
+	value = owner.var:itfd_draft_coal max = var:itfd_price_coal min = 0 multiply = var:itfd_qty_coal
+}
+itfd_due_coal = {
+	value = owner.var:itfd_rate_coal max = var:itfd_price_coal min = 0 multiply = var:itfd_qty_coal
+}
+itfd_proposed_oil = {
+	value = owner.var:itfd_draft_oil max = var:itfd_price_oil min = 0 multiply = var:itfd_qty_oil
+}
+itfd_due_oil = {
+	value = owner.var:itfd_rate_oil max = var:itfd_price_oil min = 0 multiply = var:itfd_qty_oil
+}
+itfd_proposed_transportation = {
+	value = owner.var:itfd_draft_transportation max = var:itfd_price_transportation min = 0 multiply = var:itfd_qty_transportation
+}
+itfd_due_transportation = {
+	value = owner.var:itfd_rate_transportation max = var:itfd_price_transportation min = 0 multiply = var:itfd_qty_transportation
+}
+itfd_proposed_telephones = {
+	value = owner.var:itfd_draft_telephones max = var:itfd_price_telephones min = 0 multiply = var:itfd_qty_telephones
+}
+itfd_due_telephones = {
+	value = owner.var:itfd_rate_telephones max = var:itfd_price_telephones min = 0 multiply = var:itfd_qty_telephones
+}
+itfd_proposed_automobiles = {
+	value = owner.var:itfd_draft_automobiles max = var:itfd_price_automobiles min = 0 multiply = var:itfd_qty_automobiles
+}
+itfd_due_automobiles = {
+	value = owner.var:itfd_rate_automobiles max = var:itfd_price_automobiles min = 0 multiply = var:itfd_qty_automobiles
+}
+itfd_proposed_luxury_clothes = {
+	value = owner.var:itfd_draft_luxury_clothes max = var:itfd_price_luxury_clothes min = 0 multiply = var:itfd_qty_luxury_clothes
+}
+itfd_due_luxury_clothes = {
+	value = owner.var:itfd_rate_luxury_clothes max = var:itfd_price_luxury_clothes min = 0 multiply = var:itfd_qty_luxury_clothes
+}
+itfd_proposed_luxury_furniture = {
+	value = owner.var:itfd_draft_luxury_furniture max = var:itfd_price_luxury_furniture min = 0 multiply = var:itfd_qty_luxury_furniture
+}
+itfd_due_luxury_furniture = {
+	value = owner.var:itfd_rate_luxury_furniture max = var:itfd_price_luxury_furniture min = 0 multiply = var:itfd_qty_luxury_furniture
+}
+itfd_proposed_porcelain = {
+	value = owner.var:itfd_draft_porcelain max = var:itfd_price_porcelain min = 0 multiply = var:itfd_qty_porcelain
+}
+itfd_due_porcelain = {
+	value = owner.var:itfd_rate_porcelain max = var:itfd_price_porcelain min = 0 multiply = var:itfd_qty_porcelain
+}
+itfd_proposed_silk = {
+	value = owner.var:itfd_draft_silk max = var:itfd_price_silk min = 0 multiply = var:itfd_qty_silk
+}
+itfd_due_silk = {
+	value = owner.var:itfd_rate_silk max = var:itfd_price_silk min = 0 multiply = var:itfd_qty_silk
+}
+itfd_proposed_radios = {
+	value = owner.var:itfd_draft_radios max = var:itfd_price_radios min = 0 multiply = var:itfd_qty_radios
+}
+itfd_due_radios = {
+	value = owner.var:itfd_rate_radios max = var:itfd_price_radios min = 0 multiply = var:itfd_qty_radios
+}
+itfd_proposed_fine_art = {
+	value = owner.var:itfd_draft_fine_art max = var:itfd_price_fine_art min = 0 multiply = var:itfd_qty_fine_art
+}
+itfd_due_fine_art = {
+	value = owner.var:itfd_rate_fine_art max = var:itfd_price_fine_art min = 0 multiply = var:itfd_qty_fine_art
+}
+itfd_proposed_tea = {
+	value = owner.var:itfd_draft_tea max = var:itfd_price_tea min = 0 multiply = var:itfd_qty_tea
+}
+itfd_due_tea = {
+	value = owner.var:itfd_rate_tea max = var:itfd_price_tea min = 0 multiply = var:itfd_qty_tea
+}
+itfd_proposed_coffee = {
+	value = owner.var:itfd_draft_coffee max = var:itfd_price_coffee min = 0 multiply = var:itfd_qty_coffee
+}
+itfd_due_coffee = {
+	value = owner.var:itfd_rate_coffee max = var:itfd_price_coffee min = 0 multiply = var:itfd_qty_coffee
+}
+itfd_proposed_wine = {
+	value = owner.var:itfd_draft_wine max = var:itfd_price_wine min = 0 multiply = var:itfd_qty_wine
+}
+itfd_due_wine = {
+	value = owner.var:itfd_rate_wine max = var:itfd_price_wine min = 0 multiply = var:itfd_qty_wine
+}
+itfd_proposed_liquor = {
+	value = owner.var:itfd_draft_liquor max = var:itfd_price_liquor min = 0 multiply = var:itfd_qty_liquor
+}
+itfd_due_liquor = {
+	value = owner.var:itfd_rate_liquor max = var:itfd_price_liquor min = 0 multiply = var:itfd_qty_liquor
+}
+itfd_proposed_tobacco = {
+	value = owner.var:itfd_draft_tobacco max = var:itfd_price_tobacco min = 0 multiply = var:itfd_qty_tobacco
+}
+itfd_due_tobacco = {
+	value = owner.var:itfd_rate_tobacco max = var:itfd_price_tobacco min = 0 multiply = var:itfd_qty_tobacco
+}
+itfd_proposed_opium = {
+	value = owner.var:itfd_draft_opium max = var:itfd_price_opium min = 0 multiply = var:itfd_qty_opium
+}
+itfd_due_opium = {
+	value = owner.var:itfd_rate_opium max = var:itfd_price_opium min = 0 multiply = var:itfd_qty_opium
+}
+itfd_proposed_small_arms = {
+	value = owner.var:itfd_draft_small_arms max = var:itfd_price_small_arms min = 0 multiply = var:itfd_qty_small_arms
+}
+itfd_due_small_arms = {
+	value = owner.var:itfd_rate_small_arms max = var:itfd_price_small_arms min = 0 multiply = var:itfd_qty_small_arms
+}
+itfd_proposed_aeroplanes = {
+	value = owner.var:itfd_draft_aeroplanes max = var:itfd_price_aeroplanes min = 0 multiply = var:itfd_qty_aeroplanes
+}
+itfd_due_aeroplanes = {
+	value = owner.var:itfd_rate_aeroplanes max = var:itfd_price_aeroplanes min = 0 multiply = var:itfd_qty_aeroplanes
+}
+itfd_proposed_clippers = {
+	value = owner.var:itfd_draft_clippers max = var:itfd_price_clippers min = 0 multiply = var:itfd_qty_clippers
+}
+itfd_due_clippers = {
+	value = owner.var:itfd_rate_clippers max = var:itfd_price_clippers min = 0 multiply = var:itfd_qty_clippers
+}
+itfd_proposed_steamers = {
+	value = owner.var:itfd_draft_steamers max = var:itfd_price_steamers min = 0 multiply = var:itfd_qty_steamers
+}
+itfd_due_steamers = {
+	value = owner.var:itfd_rate_steamers max = var:itfd_price_steamers min = 0 multiply = var:itfd_qty_steamers
+}

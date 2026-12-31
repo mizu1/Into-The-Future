@@ -1,0 +1,12 @@
+﻿itf_skip_victorian_technology = {
+    is_shown = {
+        is_player = yes
+        NOT = { has_variable = itf_industrial_eras_granted }
+    }
+    possible = { is_player = yes }
+    when_taken = {
+        custom_tooltip = itf_grant_tech_tt
+        hidden_effect = { itf_grant_industrial_eras = yes }
+    }
+    ai_chance = { value = 0 }
+}

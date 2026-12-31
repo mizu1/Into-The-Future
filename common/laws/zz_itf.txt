@@ -1,0 +1,120 @@
+﻿law_itf_manual = {
+	group = lawgroup_itf_liability
+	icon = "gfx/itf/law_itf_manual.dds"
+	progressiveness = 0
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_review = {
+	group = lawgroup_itf_liability
+	icon = "gfx/itf/law_itf_review.dds"
+	progressiveness = 20
+	unlocking_technologies = { itf_liability }
+	modifier = {
+		country_bureaucracy_mult = -0.01
+		state_pop_qualifications_mult = 0.02
+	}
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_system = {
+	group = lawgroup_itf_liability
+	icon = "gfx/itf/law_itf_system.dds"
+	progressiveness = 40
+	unlocking_technologies = { itf_liability itf_ai_safety }
+	modifier = {
+		country_bureaucracy_mult = -0.05
+		state_radicals_from_political_movements_mult = -0.03
+	}
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_corporate = {
+	group = lawgroup_itf_liability
+	icon = "gfx/itf/law_itf_corporate.dds"
+	progressiveness = 35
+	unlocking_technologies = { itf_liability itf_modern_banking }
+	modifier = {
+		state_capitalists_investment_pool_efficiency_mult = -0.05
+	}
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_person = {
+	group = lawgroup_itf_liability
+	icon = "gfx/itf/law_itf_person.dds"
+	progressiveness = 50
+	unlocking_technologies = { itf_liability itf_ai_safety itf_agi }
+	modifier = {
+		country_bureaucracy_mult = -0.02
+		state_radicals_from_political_movements_mult = 0.04
+	}
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_income_support = {
+	group = lawgroup_welfare
+	icon = "gfx/itf/law_itf_income_support.dds"
+	progressiveness = 110
+	unlocking_technologies = { itf_post_work }
+	institution = institution_social_security
+	institution_modifier = {
+		state_welfare_payments_add = 0.1
+		state_dependent_wage_mult = 0.1
+	}
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_services = {
+	group = lawgroup_welfare
+	icon = "gfx/itf/law_itf_services.dds"
+	progressiveness = 105
+	unlocking_technologies = { itf_welfare_state itf_rights }
+	institution = institution_social_security
+	institution_modifier = {
+		state_education_access_add = 0.02
+		state_mortality_mult = -0.02
+		state_food_security_add = 0.02
+		state_pop_qualifications_mult = 0.02
+		state_pollution_generation_add = -1
+	}
+	modifier = {
+		country_bureaucracy_mult = -0.03
+	}
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_dividend = {
+	group = lawgroup_economic_system
+	parent = law_cooperative_ownership
+	icon = "gfx/itf/law_itf_dividend.dds"
+	progressiveness = 110
+	unlocking_technologies = { itf_social_dividend }
+	disallowing_laws = { law_serfdom law_women_in_the_fields }
+	modifier = {
+	    country_private_construction_allocation_mult = 0.35
+	    country_government_dividends_efficiency_add = 0.65
+	    building_company_government_dividends_add = 1.0
+	    country_free_charters_add = 1
+	    building_group_bg_manufacturing_allowed_collectivization_add = 1.0
+	    building_group_bg_extraction_allowed_collectivization_add = 1.0
+	    building_group_bg_power_allowed_collectivization_add = 1.0
+	    building_group_bg_private_infrastructure_allowed_collectivization_add = 1.0
+	    building_group_bg_arts_allowed_collectivization_add = 1.0
+	}
+	ai_enact_weight_modifier = { value = 0 }
+}
+law_itf_digital_surveillance = {
+	group = lawgroup_internal_security
+	icon = "gfx/itf/law_itf_digital_surveillance.dds"
+	progressiveness = -25
+	unlocking_technologies = { itf_internet }
+	institution = institution_home_affairs
+	modifier = {
+		country_institution_home_affairs_max_investment_add = -5
+	}
+	institution_modifier = {
+		political_movement_radicalism_add = -0.06
+		political_movement_activism_growth_mult = -0.09
+		country_revolution_progress_mult = -0.04
+	}
+	ai_enact_weight_modifier = { value = 0 }
+}
+INJECT:law_old_age_pension = {
+	institution_modifier = {
+		state_welfare_payments_add = -0.3
+	}
+}

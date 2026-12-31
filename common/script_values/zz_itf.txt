@@ -1,0 +1,11 @@
+﻿itf_build_software = 500
+itf_build_rubber = 700
+itf_build_chips = 800
+itf_build_computers = 600
+itf_build_robotics = 800
+itf_build_datacenter = 1000
+itf_build_models = 500
+itf_build_fuel = 900
+itf_build_business = 200
+itf_build_freight = 300
+itf_build_uav = 700

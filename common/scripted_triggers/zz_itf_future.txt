@@ -1,0 +1,58 @@
+﻿itf_name_common = {
+	has_law = law_type:law_itf_synthetic
+	has_law = law_type:law_itf_person
+	has_law = law_type:law_itf_dividend
+	has_law = law_type:law_itf_services
+	OR = { has_law = law_type:law_universal_suffrage has_law = law_type:law_anarchy }
+}
+itf_name_participatory = {
+	has_law = law_type:law_itf_synthetic
+	has_law = law_type:law_itf_person
+	OR = { has_law = law_type:law_itf_dividend has_law = law_type:law_cooperative_ownership has_law = law_type:law_command_economy }
+	OR = { has_law = law_type:law_universal_suffrage has_law = law_type:law_anarchy }
+}
+itf_name_planning = {
+	has_law = law_type:law_itf_synthetic
+	has_law = law_type:law_itf_person
+	OR = { has_law = law_type:law_itf_dividend has_law = law_type:law_cooperative_ownership has_law = law_type:law_command_economy }
+	has_law = law_type:law_itf_services
+}
+itf_name_citizen = {
+	has_law = law_type:law_itf_synthetic
+	has_law = law_type:law_itf_person
+	has_law = law_type:law_itf_dividend
+}
+itf_name_council = {
+	has_law = law_type:law_itf_synthetic
+	has_law = law_type:law_itf_person
+	OR = { has_law = law_type:law_itf_dividend has_law = law_type:law_cooperative_ownership has_law = law_type:law_command_economy }
+}
+itf_name_dark = {
+	has_law = law_type:law_itf_synthetic
+	has_law = law_type:law_itf_person
+	has_law = law_type:law_autocracy
+	has_law = law_type:law_laissez_faire
+	OR = { has_law = law_type:law_itf_digital_surveillance has_law = law_type:law_secret_police has_law = law_type:law_outlawed_dissent }
+}
+itf_name_reaction = {
+	has_law = law_type:law_itf_synthetic
+	has_law = law_type:law_itf_person
+	OR = { has_law = law_type:law_laissez_faire has_law = law_type:law_interventionism }
+	OR = { has_law = law_type:law_autocracy has_law = law_type:law_oligarchy has_law = law_type:law_wealth_voting }
+}
+itf_name_punk = {
+	has_law = law_type:law_itf_synthetic
+	has_law = law_type:law_itf_person
+	OR = { has_law = law_type:law_laissez_faire has_law = law_type:law_interventionism }
+	OR = { has_law = law_type:law_itf_digital_surveillance has_law = law_type:law_secret_police has_law = law_type:law_outlawed_dissent }
+}
+itf_name_civic = {
+	has_law = law_type:law_itf_synthetic
+	has_law = law_type:law_itf_person
+	OR = { has_law = law_type:law_itf_services has_law = law_type:law_itf_income_support }
+}
+itf_name_network = {
+	has_law = law_type:law_itf_synthetic
+	has_law = law_type:law_itf_person
+	always = yes
+}
