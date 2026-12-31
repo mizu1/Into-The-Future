@@ -203,7 +203,8 @@ multiply = 4.33333''')
         mid=len(keys)//2
         return test('wealth < '+str(keys[mid]),bracket(keys[:mid]))+'else = {\n'+bracket(keys[mid:])+'}\n'
     eff('census',lv('people','{ value = workforce add = { value = dependents multiply = 0.5 } divide = 10000 }')+
-        'state = { '+add('deps','prev.dependents')+' }\n'+bracket(sorted(packages)))
+        'state = { '+add('deps','prev.dependents')+' }\n'+
+        test('OR = { state.owner = { NOT = { has_variable = itfr_state } } wealth <= state.owner.var:itfr_cap }',bracket(sorted(packages))))
     scan=remove('cash')+sv('deps',0)+sv('relief',0)+sv('base',0)+'\n'
     scan+=''.join(sv('need_'+k,0)+'\n' for k in needs)
     scan+='every_scope_pop = { itfd_census = yes }\n'
@@ -242,7 +243,7 @@ multiply = 4.33333''')
         quote=sv('quote_'+g,0)+test('var:itfd_draft_'+g+' > 0',states(sum_up('quote_'+g,'prev.itfd_proposed_'+g),safe))
         eff('price_'+g,quote)
         proposals+='itfd_price_'+g+' = yes\n'+add('estimate','var:itfd_quote_'+g)+'\n'
-        item=sv('item','itfd_due_'+g)+add('grant','var:itfd_item')+sum_up('paid_'+g,'prev.var:itfd_item')
+        item=sv('item','itfd_due_'+g)+test('owner = { has_variable = itfr_state }',mul('item','owner.var:itfr_share'))+add('grant','var:itfd_item')+sum_up('paid_'+g,'prev.var:itfd_item')
         if g in ESSENTIAL:item+=add('relief','var:itfd_item')
         if g in Q:item+=add('fresh','var:itfd_item')
         pay+=test(f'owner = {{ var:itfd_rate_{g} > 0 }}',item)
@@ -278,7 +279,8 @@ multiply = 4.33333''')
     compute+=test(f'b:{CENTER} ?= {{ building_has_goods_shortage = no occupancy > 0 }} NOT = {{ {on(inactive)} }}',
         lv('power','itfd_center_power')+'owner = { '+add('power','local_var:itfd_power')+' }')+'itfd_compute = yes'
     review+=states(compute,'has_building = '+CENTER)+sv('reach','itfd_reach')
-    review+=states('itfd_scan = yes')+proposals+'itfd_pay = yes\n'+sv('ready',1)
+    review+=test('has_variable = itfr_state','itfr_state_rates = yes')+states('itfd_scan = yes')+proposals
+    review+=test('has_variable = itfr_state','itfr_state_budget = yes')+'itfd_pay = yes\n'+sv('ready',1)
     eff('review',initialise+review)
     je='je_itfd_distribution'
     enroll='itfr_enroll = yes\n'+test(f'is_player = yes NOT = {{ has_journal_entry = {je} }}',f'add_journal_entry = {{ type = {je} }}')
@@ -293,6 +295,7 @@ multiply = 4.33333''')
         release+=calc('units_'+g,'var:itfd_units_'+g+' subtract = '+lost+' min = 0')
         for rate,column in [('draft','quote'),('rate','paid')]:
             due=f'var:itfd_{rate}_{g} max = prev.var:itfd_price_{g} min = 0 multiply = {lost}'
+            if rate=='rate':due+=' if = { limit = { has_variable = itfr_state } multiply = var:itfr_share }'
             release+=calc(column+'_'+g,f'var:itfd_{column}_{g} subtract = {{ value = {due} }} min = 0')
         release+=add('estimate','var:itfd_quote_'+g)+'\n'
     release='var:itfd_payer ?= {\n'+test('has_variable = itfd_ready',
@@ -324,7 +327,7 @@ itfd_law = {{
     }} }}
 }}
 on_country_default = {{ on_actions = {{ itfd_default }} }}
-itfd_default = {{ trigger = {{ OR = {{ has_variable = itfr_active has_variable = itfd_ready has_modifier = itfd_outlay }} }} effect = {{ itfd_stop = yes }} }}
+itfd_default = {{ trigger = {{ OR = {{ has_variable = itfr_active has_variable = itfr_state has_variable = itfd_ready has_modifier = itfd_outlay }} }} effect = {{ itfd_stop = yes }} }}
 on_state_owner_change = {{ on_actions = {{ itfd_transfer }} }}
 itfd_transfer = {{ trigger = {{ OR = {{ has_variable = itfd_sampled has_modifier = itfd_benefit has_modifier = itfd_cash }} }} effect = {{ itfd_detach = yes }} }}''')
     put('script_values',''.join(values))
@@ -355,7 +358,7 @@ def journal(put,section,label,mod,prices):
     key='je_itfd_distribution'
     label(key,'居民消费补贴','Household subsidies')
     label(key+'_reason','选择商品并调整每份补贴，查看预计周支出后应用。按州估算用量，补贴随受抚养人口收入发放。无受抚养人口的家庭领不到，未购买的家庭也可能受益。商店价格不变。','Set a grant per unit, then apply the weekly estimate. Payments use estimated state demand and dependent income. Households without dependents receive nothing. Others may benefit without buying. Shop prices do not change.')
-    label(key+'_status','刚需抵扣期间手动方案锁定。每月重算。每份实补不超过州价。国家违约或退出全民基本服务时清零。','Manual grants lock during receipt discounts. Monthly review. Grants are capped at local prices and reset on default or repeal.')
+    label(key+'_status','物资配给期间手动方案锁定。每月重算。每份实补不超过州价。国家违约或退出全民基本服务时清零。','Manual grants lock during rationing. Monthly review. Grants are capped at local prices and reset on default or repeal.')
     put('journal_entries',section(key,f'''icon = "gfx/itf/{B}.dds"
 group = je_group_internal_affairs
 widget = {{
@@ -373,7 +376,7 @@ weight = 100'''))
         name='itfd_ui_'+k
         scripts.append(section(name,f'''scope = country
 is_shown = {{ has_law = {LAW} }}
-is_valid = {{ is_player = yes in_default = no has_variable = itfd_ready NOT = {{ has_variable = itfr_active }} {extra} }}
+is_valid = {{ is_player = yes in_default = no has_variable = itfd_ready NOR = {{ has_variable = itfr_active has_variable = itfr_state }} {extra} }}
 effect = {{ {effect} }}'''))
         return name
     def value(k,form='0'):
@@ -406,7 +409,7 @@ effect = {{ {effect} }}'''))
     gui+=row(5,0,240,txt('bill','现行每周支出','Current / week')+'  £'+value('bill','1'))
     gui+=row(248,0,245,txt('estimate','预计每周支出','Plan / week')+'  £'+value('estimate','1'))
     gui+=row(5,26,490,txt('help','每份金额以 £ 计。点「应用方案」后生效，每月重估。','£ per unit. Apply to start. Estimates update monthly.'))
-    gui+=row(5,52,490,txt('lock','服务需电子政务。实补按州价封顶，违约停发。','Services need digital government. Local prices cap grants.'))
+    gui+=row(5,52,490,txt('lock','配给中请先到「物资配给」停发。服务需电子政务。','Stop Rationing to edit. Services require e-gov.'))
     for j,(cn,en,goods,_) in enumerate(PAGES,1):
         k='tab_'+str(j)
         label('itfd_ui_'+k,cn,en)

@@ -1,7 +1,7 @@
 {
   "name": "ITF Receipts (local single player)",
   "id": "itf_local_receipts",
-  "version": "1.0",
+  "version": "0.21.0",
   "short_description": "Optional local single-player receipt settlement",
   "supported_game_version": "1.15.*",
   "tags": [],

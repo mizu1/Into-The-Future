@@ -14,12 +14,15 @@ def fingerprint(path):
         return hashlib.file_digest(stream, 'sha256').hexdigest().upper()
 
 def validate(game, mods, alias):
-    if (game != Path('E:/Steam/steamapps/common/Victoria 3/binaries/victoria3.exe')
+    if (game.name.lower() != 'victoria3.exe' or game.parent.name.lower() != 'binaries'
             or fingerprint(game) != BUILD
             or fingerprint(game.parents[1]/'game/common/goods/00_goods.txt') != GOODS):
         raise RuntimeError('当前游戏或商品清单与已验证的 1.15.3 不符，已停用单机组件。')
-    if not alias.samefile(ROOT.parents[1]):
-        raise RuntimeError('项目路径不匹配。')
+    meta = json.loads((alias/'.metadata/metadata.json').read_text('utf-8-sig'))
+    overlay = json.loads((ROOT/'link/.metadata/metadata.json').read_text('utf-8-sig'))
+    if (meta['version'] != overlay['version'] or not (alias/'common/scripted_effects/zz_itf_receipts.txt').is_file()
+            or not any(Path(entry['path']).resolve() == alias.resolve() for entry in mods)):
+        raise RuntimeError('请在官方启动器中启用与单机组件同版本的 Into The Future。')
     for item in mods:
         folder = Path(item['path'])
         if folder.resolve() == alias.resolve():
@@ -33,7 +36,7 @@ def validate(game, mods, alias):
 
 def runtime(home):
     bundled = home/'ReceiptRuntime'
-    if (bundled/'frida/__init__.py').exists():
+    if not getattr(sys,'frozen',False) and (bundled/'frida/__init__.py').exists():
         sys.path.insert(0, str(bundled))
     import frida
     if frida.__version__ != '17.32.3':
@@ -46,9 +49,15 @@ def play(game, home, profile, alias):
     data = json.loads(before.decode('utf-8-sig'))
     validate(game, data['enabledMods'], alias)
     frida = runtime(home)
-    data['enabledMods'].append({'path': (alias/'tools/receipt/link').as_posix()})
+    local = alias/'tools/receipt/link'
+    link = local if local.is_dir() and local.samefile(ROOT/'link') else ROOT/'link'
+    data['enabledMods'].append({'path': link.as_posix()})
     active = json.dumps(data, ensure_ascii=False, indent=2).encode('utf-8')
     script_source = (ROOT/'receipts.js').read_text('utf-8-sig')
+    catalog = (ROOT/'goods.json').read_text('utf-8')
+    if len(json.loads(catalog)) != 35 or script_source.count('/*GAME_GOODS*/null') != 1:
+        raise RuntimeError("单机组件与商品清单不匹配。")
+    script_source = script_source.replace('/*GAME_GOODS*/null',catalog)
     def receive(message, _):
         record = message.get('payload',message)
         with (profile/'itf-receipts.jsonl').open('a',encoding='utf-8') as stream:
@@ -58,8 +67,8 @@ def play(game, home, profile, alias):
         if 'ready' in record:
             print('单机抵扣组件已就绪。请在日志里手动开启。游戏结束前请保留此窗口。',flush=True)
     print('仅限单机。读另一个存档前请停发并退出游戏。',flush=True)
-    cfg.write_bytes(active)
     try:
+        cfg.write_bytes(active)
         proc = subprocess.Popen([str(game), '-userdir='+profile.as_posix(), '-debug_mode'],cwd=game.parent)
         try:
             session = frida.attach(proc.pid)

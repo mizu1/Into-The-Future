@@ -4,12 +4,19 @@
 const game=Process.mainModule;
 if(game.name.toLowerCase()!=='victoria3.exe'||Process.arch!=='x64')throw Error('unsupported game');
 const slots=Memory.alloc(65537*24*8);
+const choices=Memory.alloc(100);
+const catalog=Object.entries(/*GAME_GOODS*/null);
+if(catalog.length!==35||new Set(catalog.map(pair=>pair[1])).size!==35||
+   catalog.some(pair=>!Number.isInteger(pair[1])||pair[1]<0||pair[1]>=100))
+    throw Error('invalid goods catalog');
 const calc=new CModule(`
 #include <gum/guminterceptor.h>
 extern gint64 slots[];
+extern guint8 choices[];
 static gint64 *target(guint64 pop) {
     if(!pop) return 0;
     guint8 *p=(guint8*)pop;
+    if(*(gint32*)(p+80)>slots[1])return 0;
     guint32 id=*(guint32*)(p+8);
     for(guint32 i=0;i<64;i++){
         gint64 *r=slots+24*(1+((id+i)&65535));
@@ -24,10 +31,7 @@ static gint64 min64(gint64 x, gint64 y){return x<y?x:y;}
 static gint64 cost(gint64 x, gint64 price){return x*price/100000;}
 static gint64 total(gint64 x,gint64 scale,gint64 price){return cost(cost(x,scale),price);}
 static int food(int k){return k==7||k==8||k==11||k==38||k==39;}
-static int eligible(int k,int mode){
-    if(k==15 && !mode)return 0;
-    return (k>=7&&k<=17)||k==24||k==30||k==33||k==38||k==39;
-}
+static int eligible(int k){return k>=0 && k<100 && choices[k];}
 void price_basket(GumInvocationContext *ic){
     if(!slots[0])return;
     GumCpuContext *cpu=ic->cpu_context;
@@ -53,7 +57,7 @@ void price_basket(GumInvocationContext *ic){
         if(k<0||k>=100||q<0||q>6000000||prices[k]<0||prices[k]>60000000)return;
         gint64 due=total(q,scale,prices[k]);
         gross+=due;
-        if(eligible(k,r[6]))base+=due;
+        if(eligible(k))base+=due;
     }
     // Compute one rate across all qualifying lines. Apply the same means test to
     // the hypothetical next wealth rung, never post it as a second receipt.
@@ -66,7 +70,7 @@ void price_basket(GumInvocationContext *ic){
         int k=*(guint32*)(*(guint8**)row+16);
         gint64 *q=(gint64*)(row+8);
         gint64 old=*q,quote=prices[k],before=total(old,scale,quote);
-        if(rate && eligible(k,r[6]) && before>0){
+        if(rate && eligible(k) && before>0){
             gint64 cut=old*rate/1000000;
             if(before-total(old-cut,scale,quote)>room){
                 gint64 lo=0,hi=cut;
@@ -99,7 +103,7 @@ void food_cost(GumInvocationContext *ic){
     if(r[16]>0 && *v>0)*v-=min64(r[16],*v);
     r[21]=*v;
 }
-`,{slots});
+`,{slots,choices});
 const keep=[];
 function trace(address,callback){keep.push(Interceptor.attach(game.base.add(address),callback))}
 const slot=j=>slots.add(j*24*8);
@@ -138,16 +142,16 @@ function population(p){
     if(!log||!Number.isSafeInteger(log.income)||!Number.isSafeInteger(log.expenses))return;
     const id=p.add(8).readU32(),state=p.add(64).readU32(),job=p.add(68).readU32();
     const wealth=p.add(80).readS32();
-    if(wealth>15||wealth<0||f.seen.has(id)||log.income<0||log.expenses<0)return;
+    if(!f.goods.length||wealth>f.cap||wealth<0||f.seen.has(id)||log.income<0||log.expenses<0)return;
     f.seen.add(id);
     const last=f.history.get(id);
     const other=last?Math.max(0,log.expenses-last.net):0;
     const available=Math.max(0,log.income-other);
-    const target=Math.floor(available*(wealth<15?0.80:0.99));
+    const target=Math.floor(available*(wealth<f.cap?0.80:0.99));
     const want=Math.max(0,log.expenses+(last?last.saved:0)-log.income+available-target);
     if(!want||!Number.isSafeInteger(want))return;
     const unemployed=job===4294967295;
-    f.rows.push({id,p,state,job,unemployed,wealth,target,want,next:0,weight:want*(unemployed?1.25:1)*(16-wealth)});
+    f.rows.push({id,p,state,job,unemployed,wealth,target,want,next:0,weight:want*(unemployed?1.25:1)*(f.cap+1-wealth)});
 }
 function allocate(f,balance,account){
     frame=null;
@@ -176,7 +180,7 @@ function allocate(f,balance,account){
         if(!j){skipped++;continue}
         const p=slot(j);
         p.writePointer(r.p);
-        const fields=[r.id,r.state,r.job,r.next,0,f.services?1:0,r.target];
+        const fields=[r.id,r.state,r.job,r.next,0,0,r.target];
         for(let i=1;i<22;i++)set(p,i,fields[i-1]||0);
         previous.push({id:r.id,slot:j,unemployed:r.unemployed});
         assigned+=r.next;
@@ -184,7 +188,9 @@ function allocate(f,balance,account){
     if(assigned>pool)throw Error('allocation');
     // Release headroom that no household needs before returning to the journal.
     if(pool>assigned)account.writeS64(f.open-assigned);
-    send({round:++serial,held,paid:f.amount,unemployed:f.unemployed,beneficiaries:f.beneficiaries,gross:f.gross,self:f.self,pool,assigned,skipped,groups:previous.length});
+    set(slots,1,f.cap);
+    choices.writeByteArray(f.flags);
+    send({round:++serial,cap:f.cap,goods:f.goods,held,paid:f.amount,unemployed:f.unemployed,beneficiaries:f.beneficiaries,gross:f.gross,self:f.self,pool,assigned,skipped,groups:previous.length});
     held=assigned;
     slots.writeS64(previous.length);
 }
@@ -202,13 +208,33 @@ trace(0x1dbbae2,function(){
         if(!Number.isSafeInteger(cash))return;
         if(frame&&frame.tid===tid){
             if(!c.equals(country))throw Error('country changed mid-round');
+            // Independent fixed-point offsets are immediately reversed by game script.
+            if(frame.words.length<3){
+                const word=cash-frame.open-10000;
+                if(!Number.isSafeInteger(word)||word<0||word>=[262144,131072,100][frame.words.length])
+                    throw Error('invalid ration settings');
+                frame.words.push(word);
+                if(frame.words.length===3){
+                    frame.cap=word;
+                    if(!word)throw Error('missing wealth limit');
+                    frame.flags=new Array(100).fill(0);
+                    frame.goods=[];
+                    catalog.forEach(([name,id],i)=>{
+                        if(frame.words[Math.floor(i/18)] & (1<<(i%18))){
+                            frame.flags[id]=1;
+                            frame.goods.push(name);
+                        }
+                    });
+                }
+                return;
+            }
             allocate(frame,cash,account);
             return;
         }
         const m=markers.get(tid);
         const delta=m&&c.equals(m.c)?cash-m.cash:0;
         markers.set(tid,{cash,c,armed:delta===12341});
-        if(!m||!m.armed||![2373,2375,2379].includes(delta))return;
+        if(!m||!m.armed||![2376,2379].includes(delta))return;
         markers.delete(tid);
         if(frame||(country&&!country.equals(c)&&held))throw Error('one active treasury per session');
         country=c;
@@ -220,7 +246,7 @@ trace(0x1dbbae2,function(){
             send({closed:true,held,paid:result.amount,refund:held-result.amount});
             country=null;held=0;
         }else{
-            frame=Object.assign(result,{tid,open,services:delta===2375,seen:new Set(),rows:[],reading:null});
+            frame=Object.assign(result,{tid,open,words:[],seen:new Set(),rows:[],reading:null});
         }
     }catch(e){suspend(String(e))}
 });

@@ -104,3 +104,4 @@ __pycache__/
 /gfx/itf/pmg_itfd_other.dds
 /gfx/itf/pmg_itfd_steel.dds
 /gfx/itf/pmg_itfd_tools.dds
+!/docs/单机组件安装.md

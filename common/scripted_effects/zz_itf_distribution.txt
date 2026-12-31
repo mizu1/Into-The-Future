@@ -42,6 +42,7 @@ itfd_center_stop = {
 }
 itfd_census = {
 	set_local_variable = { name = itfd_people value = { value = workforce add = { value = dependents multiply = 0.5 } divide = 10000 } }state = { change_variable = { name = itfd_deps add = prev.dependents } }
+	if = { limit = { OR = { state.owner = { NOT = { has_variable = itfr_state } } wealth <= state.owner.var:itfr_cap } }
 	if = { limit = { wealth < 50 }
 	if = { limit = { wealth < 25 }
 	if = { limit = { wealth < 13 }
@@ -1563,6 +1564,7 @@ itfd_census = {
 	}
 	}
 	}
+	}
 }
 itfd_scan = {
 	if = { limit = { has_modifier = itfd_cash }
@@ -2149,122 +2151,227 @@ itfd_pay_state = {
 	}
 	set_variable = { name = itfd_grant value = 0 }set_variable = { name = itfd_relief value = 0 }set_variable = { name = itfd_fresh value = 0 }
 	if = { limit = { owner = { var:itfd_rate_grain > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_grain }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_grain add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_grain }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_grain add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_fish > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_fish }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_fish add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_fish }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_fish add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_meat > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_meat }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_meat add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_meat }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_meat add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_fruit > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_fruit }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_fruit add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_fruit }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_fruit add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_groceries > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_groceries }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_groceries add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_groceries }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_groceries add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }change_variable = { name = itfd_fresh add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_sugar > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_sugar }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_sugar add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_sugar }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_sugar add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_clothes > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_clothes }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_clothes add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_clothes }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_clothes add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }change_variable = { name = itfd_fresh add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_fabric > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_fabric }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_fabric add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_fabric }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_fabric add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_furniture > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_furniture }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_furniture add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_furniture }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_furniture add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }change_variable = { name = itfd_fresh add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_wood > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_wood }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_wood add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_wood }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_wood add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_glass > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_glass }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_glass add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_glass }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_glass add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_paper > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_paper }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_paper add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_paper }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_paper add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_services > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_services }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_services add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_services }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_services add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_electricity > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_electricity }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_electricity add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_electricity }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_electricity add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_coal > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_coal }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_coal add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_coal }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_coal add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_oil > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_oil }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_oil add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_oil }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_oil add = { value = prev.var:itfd_item } } }
 	change_variable = { name = itfd_relief add = var:itfd_item }
 	}
 	if = { limit = { owner = { var:itfd_rate_transportation > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_transportation }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_transportation add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_transportation }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_transportation add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_telephones > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_telephones }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_telephones add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_telephones }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_telephones add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_automobiles > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_automobiles }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_automobiles add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_automobiles }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_automobiles add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_luxury_clothes > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_luxury_clothes }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_luxury_clothes add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_luxury_clothes }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_luxury_clothes add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_luxury_furniture > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_luxury_furniture }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_luxury_furniture add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_luxury_furniture }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_luxury_furniture add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_porcelain > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_porcelain }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_porcelain add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_porcelain }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_porcelain add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_silk > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_silk }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_silk add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_silk }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_silk add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_radios > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_radios }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_radios add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_radios }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_radios add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_fine_art > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_fine_art }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_fine_art add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_fine_art }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_fine_art add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_tea > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_tea }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_tea add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_tea }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_tea add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_coffee > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_coffee }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_coffee add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_coffee }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_coffee add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_wine > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_wine }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_wine add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_wine }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_wine add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_liquor > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_liquor }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_liquor add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_liquor }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_liquor add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_tobacco > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_tobacco }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_tobacco add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_tobacco }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_tobacco add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_opium > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_opium }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_opium add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_opium }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_opium add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_small_arms > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_small_arms }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_small_arms add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_small_arms }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_small_arms add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_aeroplanes > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_aeroplanes }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_aeroplanes add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_aeroplanes }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_aeroplanes add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_clippers > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_clippers }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_clippers add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_clippers }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_clippers add = { value = prev.var:itfd_item } } }
 	}
 	if = { limit = { owner = { var:itfd_rate_steamers > 0 } }
-	set_variable = { name = itfd_item value = itfd_due_steamers }change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_steamers add = { value = prev.var:itfd_item } } }
+	set_variable = { name = itfd_item value = itfd_due_steamers }if = { limit = { owner = { has_variable = itfr_state } }
+	change_variable = { name = itfd_item multiply = owner.var:itfr_share }
+	}
+	change_variable = { name = itfd_grant add = var:itfd_item }owner = { change_variable = { name = itfd_paid_steamers add = { value = prev.var:itfd_item } } }
 	}
 	set_variable = { name = itfd_relief value = { value = var:itfd_relief divide = { value = var:itfd_base min = 0.01 } multiply = 100 max = 100 } }
 	if = { limit = { var:itfd_grant > 0 }
@@ -2866,7 +2973,10 @@ itfd_review = {
 	}
 	itfd_compute = yes
 	}
-	set_variable = { name = itfd_reach value = itfd_reach }every_scope_state = {
+	set_variable = { name = itfd_reach value = itfd_reach }if = { limit = { has_variable = itfr_state }
+	itfr_state_rates = yes
+	}
+	every_scope_state = {
 	itfd_scan = yes
 	}
 	itfd_price_grain = yes
@@ -2939,6 +3049,9 @@ itfd_review = {
 	change_variable = { name = itfd_estimate add = var:itfd_quote_clippers }
 	itfd_price_steamers = yes
 	change_variable = { name = itfd_estimate add = var:itfd_quote_steamers }
+	if = { limit = { has_variable = itfr_state }
+	itfr_state_budget = yes
+	}
 	itfd_pay = yes
 	set_variable = { name = itfd_ready value = 1 }
 }
@@ -2969,143 +3082,143 @@ itfd_detach = {
 	if = { limit = { has_variable = itfd_ready }
 	set_variable = { name = itfd_estimate value = 0 }set_variable = { name = itfd_units_grain value = { value = var:itfd_units_grain subtract = prev.var:itfd_qty_grain min = 0 } }
 	set_variable = { name = itfd_quote_grain value = { value = var:itfd_quote_grain subtract = { value = var:itfd_draft_grain max = prev.var:itfd_price_grain min = 0 multiply = prev.var:itfd_qty_grain } min = 0 } }
-	set_variable = { name = itfd_paid_grain value = { value = var:itfd_paid_grain subtract = { value = var:itfd_rate_grain max = prev.var:itfd_price_grain min = 0 multiply = prev.var:itfd_qty_grain } min = 0 } }
+	set_variable = { name = itfd_paid_grain value = { value = var:itfd_paid_grain subtract = { value = var:itfd_rate_grain max = prev.var:itfd_price_grain min = 0 multiply = prev.var:itfd_qty_grain if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_grain }
 	set_variable = { name = itfd_units_fish value = { value = var:itfd_units_fish subtract = prev.var:itfd_qty_fish min = 0 } }
 	set_variable = { name = itfd_quote_fish value = { value = var:itfd_quote_fish subtract = { value = var:itfd_draft_fish max = prev.var:itfd_price_fish min = 0 multiply = prev.var:itfd_qty_fish } min = 0 } }
-	set_variable = { name = itfd_paid_fish value = { value = var:itfd_paid_fish subtract = { value = var:itfd_rate_fish max = prev.var:itfd_price_fish min = 0 multiply = prev.var:itfd_qty_fish } min = 0 } }
+	set_variable = { name = itfd_paid_fish value = { value = var:itfd_paid_fish subtract = { value = var:itfd_rate_fish max = prev.var:itfd_price_fish min = 0 multiply = prev.var:itfd_qty_fish if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_fish }
 	set_variable = { name = itfd_units_meat value = { value = var:itfd_units_meat subtract = prev.var:itfd_qty_meat min = 0 } }
 	set_variable = { name = itfd_quote_meat value = { value = var:itfd_quote_meat subtract = { value = var:itfd_draft_meat max = prev.var:itfd_price_meat min = 0 multiply = prev.var:itfd_qty_meat } min = 0 } }
-	set_variable = { name = itfd_paid_meat value = { value = var:itfd_paid_meat subtract = { value = var:itfd_rate_meat max = prev.var:itfd_price_meat min = 0 multiply = prev.var:itfd_qty_meat } min = 0 } }
+	set_variable = { name = itfd_paid_meat value = { value = var:itfd_paid_meat subtract = { value = var:itfd_rate_meat max = prev.var:itfd_price_meat min = 0 multiply = prev.var:itfd_qty_meat if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_meat }
 	set_variable = { name = itfd_units_fruit value = { value = var:itfd_units_fruit subtract = prev.var:itfd_qty_fruit min = 0 } }
 	set_variable = { name = itfd_quote_fruit value = { value = var:itfd_quote_fruit subtract = { value = var:itfd_draft_fruit max = prev.var:itfd_price_fruit min = 0 multiply = prev.var:itfd_qty_fruit } min = 0 } }
-	set_variable = { name = itfd_paid_fruit value = { value = var:itfd_paid_fruit subtract = { value = var:itfd_rate_fruit max = prev.var:itfd_price_fruit min = 0 multiply = prev.var:itfd_qty_fruit } min = 0 } }
+	set_variable = { name = itfd_paid_fruit value = { value = var:itfd_paid_fruit subtract = { value = var:itfd_rate_fruit max = prev.var:itfd_price_fruit min = 0 multiply = prev.var:itfd_qty_fruit if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_fruit }
 	set_variable = { name = itfd_units_groceries value = { value = var:itfd_units_groceries subtract = prev.var:itfd_qty_groceries min = 0 } }
 	set_variable = { name = itfd_quote_groceries value = { value = var:itfd_quote_groceries subtract = { value = var:itfd_draft_groceries max = prev.var:itfd_price_groceries min = 0 multiply = prev.var:itfd_qty_groceries } min = 0 } }
-	set_variable = { name = itfd_paid_groceries value = { value = var:itfd_paid_groceries subtract = { value = var:itfd_rate_groceries max = prev.var:itfd_price_groceries min = 0 multiply = prev.var:itfd_qty_groceries } min = 0 } }
+	set_variable = { name = itfd_paid_groceries value = { value = var:itfd_paid_groceries subtract = { value = var:itfd_rate_groceries max = prev.var:itfd_price_groceries min = 0 multiply = prev.var:itfd_qty_groceries if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_groceries }
 	set_variable = { name = itfd_units_sugar value = { value = var:itfd_units_sugar subtract = prev.var:itfd_qty_sugar min = 0 } }
 	set_variable = { name = itfd_quote_sugar value = { value = var:itfd_quote_sugar subtract = { value = var:itfd_draft_sugar max = prev.var:itfd_price_sugar min = 0 multiply = prev.var:itfd_qty_sugar } min = 0 } }
-	set_variable = { name = itfd_paid_sugar value = { value = var:itfd_paid_sugar subtract = { value = var:itfd_rate_sugar max = prev.var:itfd_price_sugar min = 0 multiply = prev.var:itfd_qty_sugar } min = 0 } }
+	set_variable = { name = itfd_paid_sugar value = { value = var:itfd_paid_sugar subtract = { value = var:itfd_rate_sugar max = prev.var:itfd_price_sugar min = 0 multiply = prev.var:itfd_qty_sugar if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_sugar }
 	set_variable = { name = itfd_units_clothes value = { value = var:itfd_units_clothes subtract = prev.var:itfd_qty_clothes min = 0 } }
 	set_variable = { name = itfd_quote_clothes value = { value = var:itfd_quote_clothes subtract = { value = var:itfd_draft_clothes max = prev.var:itfd_price_clothes min = 0 multiply = prev.var:itfd_qty_clothes } min = 0 } }
-	set_variable = { name = itfd_paid_clothes value = { value = var:itfd_paid_clothes subtract = { value = var:itfd_rate_clothes max = prev.var:itfd_price_clothes min = 0 multiply = prev.var:itfd_qty_clothes } min = 0 } }
+	set_variable = { name = itfd_paid_clothes value = { value = var:itfd_paid_clothes subtract = { value = var:itfd_rate_clothes max = prev.var:itfd_price_clothes min = 0 multiply = prev.var:itfd_qty_clothes if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_clothes }
 	set_variable = { name = itfd_units_fabric value = { value = var:itfd_units_fabric subtract = prev.var:itfd_qty_fabric min = 0 } }
 	set_variable = { name = itfd_quote_fabric value = { value = var:itfd_quote_fabric subtract = { value = var:itfd_draft_fabric max = prev.var:itfd_price_fabric min = 0 multiply = prev.var:itfd_qty_fabric } min = 0 } }
-	set_variable = { name = itfd_paid_fabric value = { value = var:itfd_paid_fabric subtract = { value = var:itfd_rate_fabric max = prev.var:itfd_price_fabric min = 0 multiply = prev.var:itfd_qty_fabric } min = 0 } }
+	set_variable = { name = itfd_paid_fabric value = { value = var:itfd_paid_fabric subtract = { value = var:itfd_rate_fabric max = prev.var:itfd_price_fabric min = 0 multiply = prev.var:itfd_qty_fabric if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_fabric }
 	set_variable = { name = itfd_units_furniture value = { value = var:itfd_units_furniture subtract = prev.var:itfd_qty_furniture min = 0 } }
 	set_variable = { name = itfd_quote_furniture value = { value = var:itfd_quote_furniture subtract = { value = var:itfd_draft_furniture max = prev.var:itfd_price_furniture min = 0 multiply = prev.var:itfd_qty_furniture } min = 0 } }
-	set_variable = { name = itfd_paid_furniture value = { value = var:itfd_paid_furniture subtract = { value = var:itfd_rate_furniture max = prev.var:itfd_price_furniture min = 0 multiply = prev.var:itfd_qty_furniture } min = 0 } }
+	set_variable = { name = itfd_paid_furniture value = { value = var:itfd_paid_furniture subtract = { value = var:itfd_rate_furniture max = prev.var:itfd_price_furniture min = 0 multiply = prev.var:itfd_qty_furniture if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_furniture }
 	set_variable = { name = itfd_units_wood value = { value = var:itfd_units_wood subtract = prev.var:itfd_qty_wood min = 0 } }
 	set_variable = { name = itfd_quote_wood value = { value = var:itfd_quote_wood subtract = { value = var:itfd_draft_wood max = prev.var:itfd_price_wood min = 0 multiply = prev.var:itfd_qty_wood } min = 0 } }
-	set_variable = { name = itfd_paid_wood value = { value = var:itfd_paid_wood subtract = { value = var:itfd_rate_wood max = prev.var:itfd_price_wood min = 0 multiply = prev.var:itfd_qty_wood } min = 0 } }
+	set_variable = { name = itfd_paid_wood value = { value = var:itfd_paid_wood subtract = { value = var:itfd_rate_wood max = prev.var:itfd_price_wood min = 0 multiply = prev.var:itfd_qty_wood if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_wood }
 	set_variable = { name = itfd_units_glass value = { value = var:itfd_units_glass subtract = prev.var:itfd_qty_glass min = 0 } }
 	set_variable = { name = itfd_quote_glass value = { value = var:itfd_quote_glass subtract = { value = var:itfd_draft_glass max = prev.var:itfd_price_glass min = 0 multiply = prev.var:itfd_qty_glass } min = 0 } }
-	set_variable = { name = itfd_paid_glass value = { value = var:itfd_paid_glass subtract = { value = var:itfd_rate_glass max = prev.var:itfd_price_glass min = 0 multiply = prev.var:itfd_qty_glass } min = 0 } }
+	set_variable = { name = itfd_paid_glass value = { value = var:itfd_paid_glass subtract = { value = var:itfd_rate_glass max = prev.var:itfd_price_glass min = 0 multiply = prev.var:itfd_qty_glass if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_glass }
 	set_variable = { name = itfd_units_paper value = { value = var:itfd_units_paper subtract = prev.var:itfd_qty_paper min = 0 } }
 	set_variable = { name = itfd_quote_paper value = { value = var:itfd_quote_paper subtract = { value = var:itfd_draft_paper max = prev.var:itfd_price_paper min = 0 multiply = prev.var:itfd_qty_paper } min = 0 } }
-	set_variable = { name = itfd_paid_paper value = { value = var:itfd_paid_paper subtract = { value = var:itfd_rate_paper max = prev.var:itfd_price_paper min = 0 multiply = prev.var:itfd_qty_paper } min = 0 } }
+	set_variable = { name = itfd_paid_paper value = { value = var:itfd_paid_paper subtract = { value = var:itfd_rate_paper max = prev.var:itfd_price_paper min = 0 multiply = prev.var:itfd_qty_paper if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_paper }
 	set_variable = { name = itfd_units_services value = { value = var:itfd_units_services subtract = prev.var:itfd_qty_services min = 0 } }
 	set_variable = { name = itfd_quote_services value = { value = var:itfd_quote_services subtract = { value = var:itfd_draft_services max = prev.var:itfd_price_services min = 0 multiply = prev.var:itfd_qty_services } min = 0 } }
-	set_variable = { name = itfd_paid_services value = { value = var:itfd_paid_services subtract = { value = var:itfd_rate_services max = prev.var:itfd_price_services min = 0 multiply = prev.var:itfd_qty_services } min = 0 } }
+	set_variable = { name = itfd_paid_services value = { value = var:itfd_paid_services subtract = { value = var:itfd_rate_services max = prev.var:itfd_price_services min = 0 multiply = prev.var:itfd_qty_services if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_services }
 	set_variable = { name = itfd_units_electricity value = { value = var:itfd_units_electricity subtract = prev.var:itfd_qty_electricity min = 0 } }
 	set_variable = { name = itfd_quote_electricity value = { value = var:itfd_quote_electricity subtract = { value = var:itfd_draft_electricity max = prev.var:itfd_price_electricity min = 0 multiply = prev.var:itfd_qty_electricity } min = 0 } }
-	set_variable = { name = itfd_paid_electricity value = { value = var:itfd_paid_electricity subtract = { value = var:itfd_rate_electricity max = prev.var:itfd_price_electricity min = 0 multiply = prev.var:itfd_qty_electricity } min = 0 } }
+	set_variable = { name = itfd_paid_electricity value = { value = var:itfd_paid_electricity subtract = { value = var:itfd_rate_electricity max = prev.var:itfd_price_electricity min = 0 multiply = prev.var:itfd_qty_electricity if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_electricity }
 	set_variable = { name = itfd_units_coal value = { value = var:itfd_units_coal subtract = prev.var:itfd_qty_coal min = 0 } }
 	set_variable = { name = itfd_quote_coal value = { value = var:itfd_quote_coal subtract = { value = var:itfd_draft_coal max = prev.var:itfd_price_coal min = 0 multiply = prev.var:itfd_qty_coal } min = 0 } }
-	set_variable = { name = itfd_paid_coal value = { value = var:itfd_paid_coal subtract = { value = var:itfd_rate_coal max = prev.var:itfd_price_coal min = 0 multiply = prev.var:itfd_qty_coal } min = 0 } }
+	set_variable = { name = itfd_paid_coal value = { value = var:itfd_paid_coal subtract = { value = var:itfd_rate_coal max = prev.var:itfd_price_coal min = 0 multiply = prev.var:itfd_qty_coal if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_coal }
 	set_variable = { name = itfd_units_oil value = { value = var:itfd_units_oil subtract = prev.var:itfd_qty_oil min = 0 } }
 	set_variable = { name = itfd_quote_oil value = { value = var:itfd_quote_oil subtract = { value = var:itfd_draft_oil max = prev.var:itfd_price_oil min = 0 multiply = prev.var:itfd_qty_oil } min = 0 } }
-	set_variable = { name = itfd_paid_oil value = { value = var:itfd_paid_oil subtract = { value = var:itfd_rate_oil max = prev.var:itfd_price_oil min = 0 multiply = prev.var:itfd_qty_oil } min = 0 } }
+	set_variable = { name = itfd_paid_oil value = { value = var:itfd_paid_oil subtract = { value = var:itfd_rate_oil max = prev.var:itfd_price_oil min = 0 multiply = prev.var:itfd_qty_oil if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_oil }
 	set_variable = { name = itfd_units_transportation value = { value = var:itfd_units_transportation subtract = prev.var:itfd_qty_transportation min = 0 } }
 	set_variable = { name = itfd_quote_transportation value = { value = var:itfd_quote_transportation subtract = { value = var:itfd_draft_transportation max = prev.var:itfd_price_transportation min = 0 multiply = prev.var:itfd_qty_transportation } min = 0 } }
-	set_variable = { name = itfd_paid_transportation value = { value = var:itfd_paid_transportation subtract = { value = var:itfd_rate_transportation max = prev.var:itfd_price_transportation min = 0 multiply = prev.var:itfd_qty_transportation } min = 0 } }
+	set_variable = { name = itfd_paid_transportation value = { value = var:itfd_paid_transportation subtract = { value = var:itfd_rate_transportation max = prev.var:itfd_price_transportation min = 0 multiply = prev.var:itfd_qty_transportation if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_transportation }
 	set_variable = { name = itfd_units_telephones value = { value = var:itfd_units_telephones subtract = prev.var:itfd_qty_telephones min = 0 } }
 	set_variable = { name = itfd_quote_telephones value = { value = var:itfd_quote_telephones subtract = { value = var:itfd_draft_telephones max = prev.var:itfd_price_telephones min = 0 multiply = prev.var:itfd_qty_telephones } min = 0 } }
-	set_variable = { name = itfd_paid_telephones value = { value = var:itfd_paid_telephones subtract = { value = var:itfd_rate_telephones max = prev.var:itfd_price_telephones min = 0 multiply = prev.var:itfd_qty_telephones } min = 0 } }
+	set_variable = { name = itfd_paid_telephones value = { value = var:itfd_paid_telephones subtract = { value = var:itfd_rate_telephones max = prev.var:itfd_price_telephones min = 0 multiply = prev.var:itfd_qty_telephones if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_telephones }
 	set_variable = { name = itfd_units_automobiles value = { value = var:itfd_units_automobiles subtract = prev.var:itfd_qty_automobiles min = 0 } }
 	set_variable = { name = itfd_quote_automobiles value = { value = var:itfd_quote_automobiles subtract = { value = var:itfd_draft_automobiles max = prev.var:itfd_price_automobiles min = 0 multiply = prev.var:itfd_qty_automobiles } min = 0 } }
-	set_variable = { name = itfd_paid_automobiles value = { value = var:itfd_paid_automobiles subtract = { value = var:itfd_rate_automobiles max = prev.var:itfd_price_automobiles min = 0 multiply = prev.var:itfd_qty_automobiles } min = 0 } }
+	set_variable = { name = itfd_paid_automobiles value = { value = var:itfd_paid_automobiles subtract = { value = var:itfd_rate_automobiles max = prev.var:itfd_price_automobiles min = 0 multiply = prev.var:itfd_qty_automobiles if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_automobiles }
 	set_variable = { name = itfd_units_luxury_clothes value = { value = var:itfd_units_luxury_clothes subtract = prev.var:itfd_qty_luxury_clothes min = 0 } }
 	set_variable = { name = itfd_quote_luxury_clothes value = { value = var:itfd_quote_luxury_clothes subtract = { value = var:itfd_draft_luxury_clothes max = prev.var:itfd_price_luxury_clothes min = 0 multiply = prev.var:itfd_qty_luxury_clothes } min = 0 } }
-	set_variable = { name = itfd_paid_luxury_clothes value = { value = var:itfd_paid_luxury_clothes subtract = { value = var:itfd_rate_luxury_clothes max = prev.var:itfd_price_luxury_clothes min = 0 multiply = prev.var:itfd_qty_luxury_clothes } min = 0 } }
+	set_variable = { name = itfd_paid_luxury_clothes value = { value = var:itfd_paid_luxury_clothes subtract = { value = var:itfd_rate_luxury_clothes max = prev.var:itfd_price_luxury_clothes min = 0 multiply = prev.var:itfd_qty_luxury_clothes if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_luxury_clothes }
 	set_variable = { name = itfd_units_luxury_furniture value = { value = var:itfd_units_luxury_furniture subtract = prev.var:itfd_qty_luxury_furniture min = 0 } }
 	set_variable = { name = itfd_quote_luxury_furniture value = { value = var:itfd_quote_luxury_furniture subtract = { value = var:itfd_draft_luxury_furniture max = prev.var:itfd_price_luxury_furniture min = 0 multiply = prev.var:itfd_qty_luxury_furniture } min = 0 } }
-	set_variable = { name = itfd_paid_luxury_furniture value = { value = var:itfd_paid_luxury_furniture subtract = { value = var:itfd_rate_luxury_furniture max = prev.var:itfd_price_luxury_furniture min = 0 multiply = prev.var:itfd_qty_luxury_furniture } min = 0 } }
+	set_variable = { name = itfd_paid_luxury_furniture value = { value = var:itfd_paid_luxury_furniture subtract = { value = var:itfd_rate_luxury_furniture max = prev.var:itfd_price_luxury_furniture min = 0 multiply = prev.var:itfd_qty_luxury_furniture if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_luxury_furniture }
 	set_variable = { name = itfd_units_porcelain value = { value = var:itfd_units_porcelain subtract = prev.var:itfd_qty_porcelain min = 0 } }
 	set_variable = { name = itfd_quote_porcelain value = { value = var:itfd_quote_porcelain subtract = { value = var:itfd_draft_porcelain max = prev.var:itfd_price_porcelain min = 0 multiply = prev.var:itfd_qty_porcelain } min = 0 } }
-	set_variable = { name = itfd_paid_porcelain value = { value = var:itfd_paid_porcelain subtract = { value = var:itfd_rate_porcelain max = prev.var:itfd_price_porcelain min = 0 multiply = prev.var:itfd_qty_porcelain } min = 0 } }
+	set_variable = { name = itfd_paid_porcelain value = { value = var:itfd_paid_porcelain subtract = { value = var:itfd_rate_porcelain max = prev.var:itfd_price_porcelain min = 0 multiply = prev.var:itfd_qty_porcelain if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_porcelain }
 	set_variable = { name = itfd_units_silk value = { value = var:itfd_units_silk subtract = prev.var:itfd_qty_silk min = 0 } }
 	set_variable = { name = itfd_quote_silk value = { value = var:itfd_quote_silk subtract = { value = var:itfd_draft_silk max = prev.var:itfd_price_silk min = 0 multiply = prev.var:itfd_qty_silk } min = 0 } }
-	set_variable = { name = itfd_paid_silk value = { value = var:itfd_paid_silk subtract = { value = var:itfd_rate_silk max = prev.var:itfd_price_silk min = 0 multiply = prev.var:itfd_qty_silk } min = 0 } }
+	set_variable = { name = itfd_paid_silk value = { value = var:itfd_paid_silk subtract = { value = var:itfd_rate_silk max = prev.var:itfd_price_silk min = 0 multiply = prev.var:itfd_qty_silk if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_silk }
 	set_variable = { name = itfd_units_radios value = { value = var:itfd_units_radios subtract = prev.var:itfd_qty_radios min = 0 } }
 	set_variable = { name = itfd_quote_radios value = { value = var:itfd_quote_radios subtract = { value = var:itfd_draft_radios max = prev.var:itfd_price_radios min = 0 multiply = prev.var:itfd_qty_radios } min = 0 } }
-	set_variable = { name = itfd_paid_radios value = { value = var:itfd_paid_radios subtract = { value = var:itfd_rate_radios max = prev.var:itfd_price_radios min = 0 multiply = prev.var:itfd_qty_radios } min = 0 } }
+	set_variable = { name = itfd_paid_radios value = { value = var:itfd_paid_radios subtract = { value = var:itfd_rate_radios max = prev.var:itfd_price_radios min = 0 multiply = prev.var:itfd_qty_radios if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_radios }
 	set_variable = { name = itfd_units_fine_art value = { value = var:itfd_units_fine_art subtract = prev.var:itfd_qty_fine_art min = 0 } }
 	set_variable = { name = itfd_quote_fine_art value = { value = var:itfd_quote_fine_art subtract = { value = var:itfd_draft_fine_art max = prev.var:itfd_price_fine_art min = 0 multiply = prev.var:itfd_qty_fine_art } min = 0 } }
-	set_variable = { name = itfd_paid_fine_art value = { value = var:itfd_paid_fine_art subtract = { value = var:itfd_rate_fine_art max = prev.var:itfd_price_fine_art min = 0 multiply = prev.var:itfd_qty_fine_art } min = 0 } }
+	set_variable = { name = itfd_paid_fine_art value = { value = var:itfd_paid_fine_art subtract = { value = var:itfd_rate_fine_art max = prev.var:itfd_price_fine_art min = 0 multiply = prev.var:itfd_qty_fine_art if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_fine_art }
 	set_variable = { name = itfd_units_tea value = { value = var:itfd_units_tea subtract = prev.var:itfd_qty_tea min = 0 } }
 	set_variable = { name = itfd_quote_tea value = { value = var:itfd_quote_tea subtract = { value = var:itfd_draft_tea max = prev.var:itfd_price_tea min = 0 multiply = prev.var:itfd_qty_tea } min = 0 } }
-	set_variable = { name = itfd_paid_tea value = { value = var:itfd_paid_tea subtract = { value = var:itfd_rate_tea max = prev.var:itfd_price_tea min = 0 multiply = prev.var:itfd_qty_tea } min = 0 } }
+	set_variable = { name = itfd_paid_tea value = { value = var:itfd_paid_tea subtract = { value = var:itfd_rate_tea max = prev.var:itfd_price_tea min = 0 multiply = prev.var:itfd_qty_tea if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_tea }
 	set_variable = { name = itfd_units_coffee value = { value = var:itfd_units_coffee subtract = prev.var:itfd_qty_coffee min = 0 } }
 	set_variable = { name = itfd_quote_coffee value = { value = var:itfd_quote_coffee subtract = { value = var:itfd_draft_coffee max = prev.var:itfd_price_coffee min = 0 multiply = prev.var:itfd_qty_coffee } min = 0 } }
-	set_variable = { name = itfd_paid_coffee value = { value = var:itfd_paid_coffee subtract = { value = var:itfd_rate_coffee max = prev.var:itfd_price_coffee min = 0 multiply = prev.var:itfd_qty_coffee } min = 0 } }
+	set_variable = { name = itfd_paid_coffee value = { value = var:itfd_paid_coffee subtract = { value = var:itfd_rate_coffee max = prev.var:itfd_price_coffee min = 0 multiply = prev.var:itfd_qty_coffee if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_coffee }
 	set_variable = { name = itfd_units_wine value = { value = var:itfd_units_wine subtract = prev.var:itfd_qty_wine min = 0 } }
 	set_variable = { name = itfd_quote_wine value = { value = var:itfd_quote_wine subtract = { value = var:itfd_draft_wine max = prev.var:itfd_price_wine min = 0 multiply = prev.var:itfd_qty_wine } min = 0 } }
-	set_variable = { name = itfd_paid_wine value = { value = var:itfd_paid_wine subtract = { value = var:itfd_rate_wine max = prev.var:itfd_price_wine min = 0 multiply = prev.var:itfd_qty_wine } min = 0 } }
+	set_variable = { name = itfd_paid_wine value = { value = var:itfd_paid_wine subtract = { value = var:itfd_rate_wine max = prev.var:itfd_price_wine min = 0 multiply = prev.var:itfd_qty_wine if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_wine }
 	set_variable = { name = itfd_units_liquor value = { value = var:itfd_units_liquor subtract = prev.var:itfd_qty_liquor min = 0 } }
 	set_variable = { name = itfd_quote_liquor value = { value = var:itfd_quote_liquor subtract = { value = var:itfd_draft_liquor max = prev.var:itfd_price_liquor min = 0 multiply = prev.var:itfd_qty_liquor } min = 0 } }
-	set_variable = { name = itfd_paid_liquor value = { value = var:itfd_paid_liquor subtract = { value = var:itfd_rate_liquor max = prev.var:itfd_price_liquor min = 0 multiply = prev.var:itfd_qty_liquor } min = 0 } }
+	set_variable = { name = itfd_paid_liquor value = { value = var:itfd_paid_liquor subtract = { value = var:itfd_rate_liquor max = prev.var:itfd_price_liquor min = 0 multiply = prev.var:itfd_qty_liquor if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_liquor }
 	set_variable = { name = itfd_units_tobacco value = { value = var:itfd_units_tobacco subtract = prev.var:itfd_qty_tobacco min = 0 } }
 	set_variable = { name = itfd_quote_tobacco value = { value = var:itfd_quote_tobacco subtract = { value = var:itfd_draft_tobacco max = prev.var:itfd_price_tobacco min = 0 multiply = prev.var:itfd_qty_tobacco } min = 0 } }
-	set_variable = { name = itfd_paid_tobacco value = { value = var:itfd_paid_tobacco subtract = { value = var:itfd_rate_tobacco max = prev.var:itfd_price_tobacco min = 0 multiply = prev.var:itfd_qty_tobacco } min = 0 } }
+	set_variable = { name = itfd_paid_tobacco value = { value = var:itfd_paid_tobacco subtract = { value = var:itfd_rate_tobacco max = prev.var:itfd_price_tobacco min = 0 multiply = prev.var:itfd_qty_tobacco if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_tobacco }
 	set_variable = { name = itfd_units_opium value = { value = var:itfd_units_opium subtract = prev.var:itfd_qty_opium min = 0 } }
 	set_variable = { name = itfd_quote_opium value = { value = var:itfd_quote_opium subtract = { value = var:itfd_draft_opium max = prev.var:itfd_price_opium min = 0 multiply = prev.var:itfd_qty_opium } min = 0 } }
-	set_variable = { name = itfd_paid_opium value = { value = var:itfd_paid_opium subtract = { value = var:itfd_rate_opium max = prev.var:itfd_price_opium min = 0 multiply = prev.var:itfd_qty_opium } min = 0 } }
+	set_variable = { name = itfd_paid_opium value = { value = var:itfd_paid_opium subtract = { value = var:itfd_rate_opium max = prev.var:itfd_price_opium min = 0 multiply = prev.var:itfd_qty_opium if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_opium }
 	set_variable = { name = itfd_units_small_arms value = { value = var:itfd_units_small_arms subtract = prev.var:itfd_qty_small_arms min = 0 } }
 	set_variable = { name = itfd_quote_small_arms value = { value = var:itfd_quote_small_arms subtract = { value = var:itfd_draft_small_arms max = prev.var:itfd_price_small_arms min = 0 multiply = prev.var:itfd_qty_small_arms } min = 0 } }
-	set_variable = { name = itfd_paid_small_arms value = { value = var:itfd_paid_small_arms subtract = { value = var:itfd_rate_small_arms max = prev.var:itfd_price_small_arms min = 0 multiply = prev.var:itfd_qty_small_arms } min = 0 } }
+	set_variable = { name = itfd_paid_small_arms value = { value = var:itfd_paid_small_arms subtract = { value = var:itfd_rate_small_arms max = prev.var:itfd_price_small_arms min = 0 multiply = prev.var:itfd_qty_small_arms if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_small_arms }
 	set_variable = { name = itfd_units_aeroplanes value = { value = var:itfd_units_aeroplanes subtract = prev.var:itfd_qty_aeroplanes min = 0 } }
 	set_variable = { name = itfd_quote_aeroplanes value = { value = var:itfd_quote_aeroplanes subtract = { value = var:itfd_draft_aeroplanes max = prev.var:itfd_price_aeroplanes min = 0 multiply = prev.var:itfd_qty_aeroplanes } min = 0 } }
-	set_variable = { name = itfd_paid_aeroplanes value = { value = var:itfd_paid_aeroplanes subtract = { value = var:itfd_rate_aeroplanes max = prev.var:itfd_price_aeroplanes min = 0 multiply = prev.var:itfd_qty_aeroplanes } min = 0 } }
+	set_variable = { name = itfd_paid_aeroplanes value = { value = var:itfd_paid_aeroplanes subtract = { value = var:itfd_rate_aeroplanes max = prev.var:itfd_price_aeroplanes min = 0 multiply = prev.var:itfd_qty_aeroplanes if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_aeroplanes }
 	set_variable = { name = itfd_units_clippers value = { value = var:itfd_units_clippers subtract = prev.var:itfd_qty_clippers min = 0 } }
 	set_variable = { name = itfd_quote_clippers value = { value = var:itfd_quote_clippers subtract = { value = var:itfd_draft_clippers max = prev.var:itfd_price_clippers min = 0 multiply = prev.var:itfd_qty_clippers } min = 0 } }
-	set_variable = { name = itfd_paid_clippers value = { value = var:itfd_paid_clippers subtract = { value = var:itfd_rate_clippers max = prev.var:itfd_price_clippers min = 0 multiply = prev.var:itfd_qty_clippers } min = 0 } }
+	set_variable = { name = itfd_paid_clippers value = { value = var:itfd_paid_clippers subtract = { value = var:itfd_rate_clippers max = prev.var:itfd_price_clippers min = 0 multiply = prev.var:itfd_qty_clippers if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_clippers }
 	set_variable = { name = itfd_units_steamers value = { value = var:itfd_units_steamers subtract = prev.var:itfd_qty_steamers min = 0 } }
 	set_variable = { name = itfd_quote_steamers value = { value = var:itfd_quote_steamers subtract = { value = var:itfd_draft_steamers max = prev.var:itfd_price_steamers min = 0 multiply = prev.var:itfd_qty_steamers } min = 0 } }
-	set_variable = { name = itfd_paid_steamers value = { value = var:itfd_paid_steamers subtract = { value = var:itfd_rate_steamers max = prev.var:itfd_price_steamers min = 0 multiply = prev.var:itfd_qty_steamers } min = 0 } }
+	set_variable = { name = itfd_paid_steamers value = { value = var:itfd_paid_steamers subtract = { value = var:itfd_rate_steamers max = prev.var:itfd_price_steamers min = 0 multiply = prev.var:itfd_qty_steamers if = { limit = { has_variable = itfr_state } multiply = var:itfr_share } } min = 0 } }
 	change_variable = { name = itfd_estimate add = var:itfd_quote_steamers }
 	set_variable = { name = itfd_bill value = { value = var:itfd_bill subtract = prev.var:itfd_grant min = 0 } }
 	itfd_debit = yes

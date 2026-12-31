@@ -1,12 +1,17 @@
-﻿itfr_start = {
+﻿itfr_state_start = {
 	scope = country
-	is_valid = { is_player = yes has_law = law_type:law_itf_services in_default = no itfr_link = yes gold_reserves > 0 NOT = { has_variable = itfr_active } }
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap gold_reserves > 0 in_default = no NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfr_count > 0 }
+	effect = { itfr_state_start = yes }
+}
+itfr_start = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services in_default = no itfr_link = yes has_variable = itfr_cap gold_reserves > 0 in_default = no NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfr_count > 0 }
 	effect = { itfr_enable = yes }
 }
 itfr_stop = {
 	scope = country
-	is_valid = { is_player = yes has_variable = itfr_active }
-	effect = { itfr_disable = yes }
+	is_valid = { is_player = yes OR = { has_variable = itfr_active has_variable = itfr_state } }
+	effect = { itfr_end = yes }
 }
 itfr_linked = {
 	scope = country
@@ -16,7 +21,847 @@ itfr_running = {
 	scope = country
 	is_valid = { has_variable = itfr_active }
 }
+itfr_state = {
+	scope = country
+	is_valid = { has_variable = itfr_state }
+}
+itfr_dirty = {
+	scope = country
+	is_valid = { has_variable = itfr_dirty }
+}
 itfr_fault = {
 	scope = country
 	is_valid = { has_variable = itfr_error }
+}
+itfr_digital = {
+	scope = country
+	is_valid = { has_technology_researched = itf_digital_state }
+}
+itfr_page_1 = {
+	scope = country
+	is_valid = { has_variable = itfr_page var:itfr_page = 1 }
+}
+itfr_tab_1 = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap NOT = { var:itfr_page = 1 } }
+	effect = { set_variable = { name = itfr_page value = 1 }
+	 }
+}
+itfr_page_2 = {
+	scope = country
+	is_valid = { has_variable = itfr_page var:itfr_page = 2 }
+}
+itfr_tab_2 = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap NOT = { var:itfr_page = 2 } }
+	effect = { set_variable = { name = itfr_page value = 2 }
+	 }
+}
+itfr_page_3 = {
+	scope = country
+	is_valid = { has_variable = itfr_page var:itfr_page = 3 }
+}
+itfr_tab_3 = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap NOT = { var:itfr_page = 3 } }
+	effect = { set_variable = { name = itfr_page value = 3 }
+	 }
+}
+itfr_page_4 = {
+	scope = country
+	is_valid = { has_variable = itfr_page var:itfr_page = 4 }
+}
+itfr_tab_4 = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap NOT = { var:itfr_page = 4 } }
+	effect = { set_variable = { name = itfr_page value = 4 }
+	 }
+}
+itfr_page_5 = {
+	scope = country
+	is_valid = { has_variable = itfr_page var:itfr_page = 5 }
+}
+itfr_tab_5 = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap NOT = { var:itfr_page = 5 } }
+	effect = { set_variable = { name = itfr_page value = 5 }
+	 }
+}
+itfr_page_6 = {
+	scope = country
+	is_valid = { has_variable = itfr_page var:itfr_page = 6 }
+}
+itfr_tab_6 = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap NOT = { var:itfr_page = 6 } }
+	effect = { set_variable = { name = itfr_page value = 6 }
+	 }
+}
+itfr_has_grain = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_grain var:itfr_pick_grain > 0 }
+}
+itfr_toggle_grain = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_grain > 0 }
+	set_variable = { name = itfr_pick_grain value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_grain value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_fish = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_fish var:itfr_pick_fish > 0 }
+}
+itfr_toggle_fish = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_fish > 0 }
+	set_variable = { name = itfr_pick_fish value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_fish value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_meat = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_meat var:itfr_pick_meat > 0 }
+}
+itfr_toggle_meat = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_meat > 0 }
+	set_variable = { name = itfr_pick_meat value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_meat value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_fruit = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_fruit var:itfr_pick_fruit > 0 }
+}
+itfr_toggle_fruit = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_fruit > 0 }
+	set_variable = { name = itfr_pick_fruit value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_fruit value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_groceries = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_groceries var:itfr_pick_groceries > 0 }
+}
+itfr_toggle_groceries = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_groceries > 0 }
+	set_variable = { name = itfr_pick_groceries value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_groceries value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_sugar = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_sugar var:itfr_pick_sugar > 0 }
+}
+itfr_toggle_sugar = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_sugar > 0 }
+	set_variable = { name = itfr_pick_sugar value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_sugar value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_clothes = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_clothes var:itfr_pick_clothes > 0 }
+}
+itfr_toggle_clothes = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_clothes > 0 }
+	set_variable = { name = itfr_pick_clothes value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_clothes value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_fabric = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_fabric var:itfr_pick_fabric > 0 }
+}
+itfr_toggle_fabric = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_fabric > 0 }
+	set_variable = { name = itfr_pick_fabric value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_fabric value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_furniture = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_furniture var:itfr_pick_furniture > 0 }
+}
+itfr_toggle_furniture = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_furniture > 0 }
+	set_variable = { name = itfr_pick_furniture value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_furniture value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_wood = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_wood var:itfr_pick_wood > 0 }
+}
+itfr_toggle_wood = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_wood > 0 }
+	set_variable = { name = itfr_pick_wood value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_wood value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_glass = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_glass var:itfr_pick_glass > 0 }
+}
+itfr_toggle_glass = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_glass > 0 }
+	set_variable = { name = itfr_pick_glass value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_glass value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_paper = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_paper var:itfr_pick_paper > 0 }
+}
+itfr_toggle_paper = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_paper > 0 }
+	set_variable = { name = itfr_pick_paper value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_paper value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_services = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_services var:itfr_pick_services > 0 }
+}
+itfr_toggle_services = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap has_technology_researched = itf_digital_state }
+	effect = { if = { limit = { var:itfr_pick_services > 0 }
+	set_variable = { name = itfr_pick_services value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_services value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_electricity = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_electricity var:itfr_pick_electricity > 0 }
+}
+itfr_toggle_electricity = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_electricity > 0 }
+	set_variable = { name = itfr_pick_electricity value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_electricity value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_coal = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_coal var:itfr_pick_coal > 0 }
+}
+itfr_toggle_coal = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_coal > 0 }
+	set_variable = { name = itfr_pick_coal value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_coal value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_oil = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_oil var:itfr_pick_oil > 0 }
+}
+itfr_toggle_oil = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_oil > 0 }
+	set_variable = { name = itfr_pick_oil value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_oil value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_transportation = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_transportation var:itfr_pick_transportation > 0 }
+}
+itfr_toggle_transportation = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_transportation > 0 }
+	set_variable = { name = itfr_pick_transportation value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_transportation value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_telephones = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_telephones var:itfr_pick_telephones > 0 }
+}
+itfr_toggle_telephones = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_telephones > 0 }
+	set_variable = { name = itfr_pick_telephones value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_telephones value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_automobiles = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_automobiles var:itfr_pick_automobiles > 0 }
+}
+itfr_toggle_automobiles = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_automobiles > 0 }
+	set_variable = { name = itfr_pick_automobiles value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_automobiles value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_luxury_clothes = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_luxury_clothes var:itfr_pick_luxury_clothes > 0 }
+}
+itfr_toggle_luxury_clothes = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_luxury_clothes > 0 }
+	set_variable = { name = itfr_pick_luxury_clothes value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_luxury_clothes value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_luxury_furniture = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_luxury_furniture var:itfr_pick_luxury_furniture > 0 }
+}
+itfr_toggle_luxury_furniture = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_luxury_furniture > 0 }
+	set_variable = { name = itfr_pick_luxury_furniture value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_luxury_furniture value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_porcelain = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_porcelain var:itfr_pick_porcelain > 0 }
+}
+itfr_toggle_porcelain = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_porcelain > 0 }
+	set_variable = { name = itfr_pick_porcelain value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_porcelain value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_silk = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_silk var:itfr_pick_silk > 0 }
+}
+itfr_toggle_silk = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_silk > 0 }
+	set_variable = { name = itfr_pick_silk value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_silk value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_radios = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_radios var:itfr_pick_radios > 0 }
+}
+itfr_toggle_radios = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_radios > 0 }
+	set_variable = { name = itfr_pick_radios value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_radios value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_fine_art = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_fine_art var:itfr_pick_fine_art > 0 }
+}
+itfr_toggle_fine_art = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_fine_art > 0 }
+	set_variable = { name = itfr_pick_fine_art value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_fine_art value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_tea = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_tea var:itfr_pick_tea > 0 }
+}
+itfr_toggle_tea = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_tea > 0 }
+	set_variable = { name = itfr_pick_tea value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_tea value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_coffee = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_coffee var:itfr_pick_coffee > 0 }
+}
+itfr_toggle_coffee = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_coffee > 0 }
+	set_variable = { name = itfr_pick_coffee value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_coffee value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_wine = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_wine var:itfr_pick_wine > 0 }
+}
+itfr_toggle_wine = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_wine > 0 }
+	set_variable = { name = itfr_pick_wine value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_wine value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_liquor = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_liquor var:itfr_pick_liquor > 0 }
+}
+itfr_toggle_liquor = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_liquor > 0 }
+	set_variable = { name = itfr_pick_liquor value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_liquor value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_tobacco = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_tobacco var:itfr_pick_tobacco > 0 }
+}
+itfr_toggle_tobacco = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_tobacco > 0 }
+	set_variable = { name = itfr_pick_tobacco value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_tobacco value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_opium = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_opium var:itfr_pick_opium > 0 }
+}
+itfr_toggle_opium = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_opium > 0 }
+	set_variable = { name = itfr_pick_opium value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_opium value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_small_arms = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_small_arms var:itfr_pick_small_arms > 0 }
+}
+itfr_toggle_small_arms = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_small_arms > 0 }
+	set_variable = { name = itfr_pick_small_arms value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_small_arms value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_aeroplanes = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_aeroplanes var:itfr_pick_aeroplanes > 0 }
+}
+itfr_toggle_aeroplanes = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_aeroplanes > 0 }
+	set_variable = { name = itfr_pick_aeroplanes value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_aeroplanes value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_clippers = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_clippers var:itfr_pick_clippers > 0 }
+}
+itfr_toggle_clippers = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_clippers > 0 }
+	set_variable = { name = itfr_pick_clippers value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_clippers value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_has_steamers = {
+	scope = country
+	is_valid = { has_variable = itfr_pick_steamers var:itfr_pick_steamers > 0 }
+}
+itfr_toggle_steamers = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { if = { limit = { var:itfr_pick_steamers > 0 }
+	set_variable = { name = itfr_pick_steamers value = 0 }
+	}
+	else = { set_variable = { name = itfr_pick_steamers value = 1 }
+	 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_m5 = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap var:itfr_cap > 1 }
+	effect = { set_variable = { name = itfr_cap value = { value = var:itfr_cap add = -5 min = 1 max = 99 } }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_m1 = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap var:itfr_cap > 1 }
+	effect = { set_variable = { name = itfr_cap value = { value = var:itfr_cap add = -1 min = 1 max = 99 } }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_p1 = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap var:itfr_cap < 99 }
+	effect = { set_variable = { name = itfr_cap value = { value = var:itfr_cap add = 1 min = 1 max = 99 } }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_p5 = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap var:itfr_cap < 99 }
+	effect = { set_variable = { name = itfr_cap value = { value = var:itfr_cap add = 5 min = 1 max = 99 } }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_all = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { set_variable = { name = itfr_pick_grain value = 1 }
+	set_variable = { name = itfr_pick_fish value = 1 }
+	set_variable = { name = itfr_pick_meat value = 1 }
+	set_variable = { name = itfr_pick_fruit value = 1 }
+	set_variable = { name = itfr_pick_groceries value = 1 }
+	set_variable = { name = itfr_pick_sugar value = 1 }
+	set_variable = { name = itfr_pick_clothes value = 1 }
+	set_variable = { name = itfr_pick_fabric value = 1 }
+	set_variable = { name = itfr_pick_furniture value = 1 }
+	set_variable = { name = itfr_pick_wood value = 1 }
+	set_variable = { name = itfr_pick_glass value = 1 }
+	set_variable = { name = itfr_pick_paper value = 1 }
+	set_variable = { name = itfr_pick_services value = 1 }
+	set_variable = { name = itfr_pick_electricity value = 1 }
+	set_variable = { name = itfr_pick_coal value = 1 }
+	set_variable = { name = itfr_pick_oil value = 1 }
+	set_variable = { name = itfr_pick_transportation value = 1 }
+	set_variable = { name = itfr_pick_telephones value = 1 }
+	set_variable = { name = itfr_pick_automobiles value = 1 }
+	set_variable = { name = itfr_pick_luxury_clothes value = 1 }
+	set_variable = { name = itfr_pick_luxury_furniture value = 1 }
+	set_variable = { name = itfr_pick_porcelain value = 1 }
+	set_variable = { name = itfr_pick_silk value = 1 }
+	set_variable = { name = itfr_pick_radios value = 1 }
+	set_variable = { name = itfr_pick_fine_art value = 1 }
+	set_variable = { name = itfr_pick_tea value = 1 }
+	set_variable = { name = itfr_pick_coffee value = 1 }
+	set_variable = { name = itfr_pick_wine value = 1 }
+	set_variable = { name = itfr_pick_liquor value = 1 }
+	set_variable = { name = itfr_pick_tobacco value = 1 }
+	set_variable = { name = itfr_pick_opium value = 1 }
+	set_variable = { name = itfr_pick_small_arms value = 1 }
+	set_variable = { name = itfr_pick_aeroplanes value = 1 }
+	set_variable = { name = itfr_pick_clippers value = 1 }
+	set_variable = { name = itfr_pick_steamers value = 1 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_none = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { set_variable = { name = itfr_pick_grain value = 0 }
+	set_variable = { name = itfr_pick_fish value = 0 }
+	set_variable = { name = itfr_pick_meat value = 0 }
+	set_variable = { name = itfr_pick_fruit value = 0 }
+	set_variable = { name = itfr_pick_groceries value = 0 }
+	set_variable = { name = itfr_pick_sugar value = 0 }
+	set_variable = { name = itfr_pick_clothes value = 0 }
+	set_variable = { name = itfr_pick_fabric value = 0 }
+	set_variable = { name = itfr_pick_furniture value = 0 }
+	set_variable = { name = itfr_pick_wood value = 0 }
+	set_variable = { name = itfr_pick_glass value = 0 }
+	set_variable = { name = itfr_pick_paper value = 0 }
+	set_variable = { name = itfr_pick_services value = 0 }
+	set_variable = { name = itfr_pick_electricity value = 0 }
+	set_variable = { name = itfr_pick_coal value = 0 }
+	set_variable = { name = itfr_pick_oil value = 0 }
+	set_variable = { name = itfr_pick_transportation value = 0 }
+	set_variable = { name = itfr_pick_telephones value = 0 }
+	set_variable = { name = itfr_pick_automobiles value = 0 }
+	set_variable = { name = itfr_pick_luxury_clothes value = 0 }
+	set_variable = { name = itfr_pick_luxury_furniture value = 0 }
+	set_variable = { name = itfr_pick_porcelain value = 0 }
+	set_variable = { name = itfr_pick_silk value = 0 }
+	set_variable = { name = itfr_pick_radios value = 0 }
+	set_variable = { name = itfr_pick_fine_art value = 0 }
+	set_variable = { name = itfr_pick_tea value = 0 }
+	set_variable = { name = itfr_pick_coffee value = 0 }
+	set_variable = { name = itfr_pick_wine value = 0 }
+	set_variable = { name = itfr_pick_liquor value = 0 }
+	set_variable = { name = itfr_pick_tobacco value = 0 }
+	set_variable = { name = itfr_pick_opium value = 0 }
+	set_variable = { name = itfr_pick_small_arms value = 0 }
+	set_variable = { name = itfr_pick_aeroplanes value = 0 }
+	set_variable = { name = itfr_pick_clippers value = 0 }
+	set_variable = { name = itfr_pick_steamers value = 0 }
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
+}
+itfr_reset = {
+	scope = country
+	is_valid = { is_player = yes has_law = law_type:law_itf_services has_variable = itfr_cap }
+	effect = { itfr_defaults = yes
+	itfr_count_items = yes
+	if = { limit = { OR = { has_variable = itfr_active has_variable = itfr_state } }
+	set_variable = { name = itfr_dirty value = 1 }
+	}
+	 }
 }

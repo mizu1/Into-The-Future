@@ -32,8 +32,8 @@ def generate(emit,section,label,zh,en,prices,art,designs):
     def put(folder,s):
         emit(folder,s,'zz_itf_board')
     label('bg_itf_material_board','经济核算','Economic statistics')
-    zh['law_itf_services_desc']+=' 在「居民消费补贴」日志按商品设置每份补贴，国库按周支付。按州估算，随受抚养人口收入发放。'
-    en['law_itf_services_desc']+=' Set unit grants in Household subsidies. The treasury pays weekly via dependent income.'
+    zh['law_itf_services_desc']+=' 解锁「物资配给」日志，可选商品和财富上限。也可在「居民消费补贴」手动定额。两者互斥，均无需全民基本分红。'
+    en['law_itf_services_desc']+=' Unlocks Rationing with a choice of goods and wealth limit, or manual Household subsidies. No dividend law required.'
     put('building_groups',section('bg_itf_material_board','parent_group = bg_government\neconomy_of_scale = no\ninfrastructure_usage_per_level = 0\nurbanization = 0'))
     icon='"gfx/itf/'+B+'.dds"'
     names=[]

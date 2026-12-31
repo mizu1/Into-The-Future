@@ -577,7 +577,7 @@ modifier = {
 }
 ai_enact_weight_modifier = { value = 0 }''')
 label('law_itf_dividend','全民基本分红','Universal basic dividend')
-label('law_itf_dividend_desc','公司总部政府分红 +100 个百分点，取消本法的职工额外分红和强制再投资。计入基础和科技后，国有分红效率达到 100%。公共收益进入国库，不改变既有产权，可与公共服务或收入保障并行。','Company government dividends +100 points, 100% public dividend efficiency including base and technology. No extra worker share or mandatory reinvestment. Existing ownership is unchanged.')
+label('law_itf_dividend_desc','公司总部政府分红 +100 个百分点，取消本法的职工额外分红和强制再投资。计入基础和科技后，国有分红效率达到 100%。公共收益进入国库。物资配给由福利法「全民基本服务」解锁，无需通过本法。','Company government dividends +100 points, 100% public dividend efficiency including base and technology. No extra worker share or mandatory reinvestment. Existing ownership is unchanged. Rationing requires Universal basic services, independently of this law.')
 laws+=section('law_itf_digital_surveillance', '''group = lawgroup_internal_security
 icon = "gfx/interface/icons/law_icons/secret_police.dds"
 progressiveness = -25
@@ -696,7 +696,7 @@ import itf_board
 board_icons={}
 itf_board.generate(emit,section,label,zh,en,goods,art,board_icons)
 import itf_receipts
-itf_receipts.generate(emit,section,label,mod,out)
+itf_receipts.generate(emit,section,label,mod,out,goods,game)
 import itf_distribution
 itf_distribution.generate(emit,section,label,zh,en,goods,art,board_icons,out,mod,game)
 itf_distribution.reference(mod/'docs/消费补贴商品表.csv',goods)

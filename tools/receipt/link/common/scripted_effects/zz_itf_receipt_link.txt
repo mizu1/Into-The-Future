@@ -6,13 +6,11 @@
 	add_treasury = 0.12341
 	debug_log = "ITFR [THIS.GetCountry.GetGoldReserves]"
 	if = { limit = { has_variable = itfr_closing } add_treasury = 0.02379 }
-	else_if = { limit = { has_technology_researched = itf_digital_state } add_treasury = 0.02375 }
-	else = { add_treasury = 0.02373 }
+	else = { add_treasury = 0.02376 }
 	debug_log = "ITFR [THIS.GetCountry.GetGoldReserves]"
 	if = { limit = { gold_reserves > var:itfr_open }
 	    if = { limit = { has_variable = itfr_closing } add_treasury = -0.14720 }
-	    else_if = { limit = { has_technology_researched = itf_digital_state } add_treasury = -0.14716 }
-	    else = { add_treasury = -0.14714 }
+	    else = { add_treasury = -0.14717 }
 	    set_variable = { name = itfr_error value = 1 }
 	}
 	else = {
@@ -20,6 +18,123 @@
 	}
 }
 itfr_reserve = {
+	set_variable = { name = itfr_word value = 0.1 }
+	if = { limit = { var:itfr_pick_grain > 0 }
+	change_variable = { name = itfr_word add = 0.00001 }
+	}
+	if = { limit = { var:itfr_pick_fish > 0 }
+	change_variable = { name = itfr_word add = 0.00002 }
+	}
+	if = { limit = { var:itfr_pick_meat > 0 }
+	change_variable = { name = itfr_word add = 0.00004 }
+	}
+	if = { limit = { var:itfr_pick_fruit > 0 }
+	change_variable = { name = itfr_word add = 0.00008 }
+	}
+	if = { limit = { var:itfr_pick_groceries > 0 }
+	change_variable = { name = itfr_word add = 0.00016 }
+	}
+	if = { limit = { var:itfr_pick_sugar > 0 }
+	change_variable = { name = itfr_word add = 0.00032 }
+	}
+	if = { limit = { var:itfr_pick_clothes > 0 }
+	change_variable = { name = itfr_word add = 0.00064 }
+	}
+	if = { limit = { var:itfr_pick_fabric > 0 }
+	change_variable = { name = itfr_word add = 0.00128 }
+	}
+	if = { limit = { var:itfr_pick_furniture > 0 }
+	change_variable = { name = itfr_word add = 0.00256 }
+	}
+	if = { limit = { var:itfr_pick_wood > 0 }
+	change_variable = { name = itfr_word add = 0.00512 }
+	}
+	if = { limit = { var:itfr_pick_glass > 0 }
+	change_variable = { name = itfr_word add = 0.01024 }
+	}
+	if = { limit = { var:itfr_pick_paper > 0 }
+	change_variable = { name = itfr_word add = 0.02048 }
+	}
+	if = { limit = { var:itfr_pick_services > 0 has_technology_researched = itf_digital_state }
+	change_variable = { name = itfr_word add = 0.04096 }
+	}
+	if = { limit = { var:itfr_pick_electricity > 0 }
+	change_variable = { name = itfr_word add = 0.08192 }
+	}
+	if = { limit = { var:itfr_pick_coal > 0 }
+	change_variable = { name = itfr_word add = 0.16384 }
+	}
+	if = { limit = { var:itfr_pick_oil > 0 }
+	change_variable = { name = itfr_word add = 0.32768 }
+	}
+	if = { limit = { var:itfr_pick_transportation > 0 }
+	change_variable = { name = itfr_word add = 0.65536 }
+	}
+	if = { limit = { var:itfr_pick_telephones > 0 }
+	change_variable = { name = itfr_word add = 1.31072 }
+	}
+	add_treasury = var:itfr_word
+	debug_log = "ITFR [THIS.GetCountry.GetGoldReserves]"
+	add_treasury = { value = var:itfr_word multiply = -1 }
+	set_variable = { name = itfr_word value = 0.1 }
+	if = { limit = { var:itfr_pick_automobiles > 0 }
+	change_variable = { name = itfr_word add = 0.00001 }
+	}
+	if = { limit = { var:itfr_pick_luxury_clothes > 0 }
+	change_variable = { name = itfr_word add = 0.00002 }
+	}
+	if = { limit = { var:itfr_pick_luxury_furniture > 0 }
+	change_variable = { name = itfr_word add = 0.00004 }
+	}
+	if = { limit = { var:itfr_pick_porcelain > 0 }
+	change_variable = { name = itfr_word add = 0.00008 }
+	}
+	if = { limit = { var:itfr_pick_silk > 0 }
+	change_variable = { name = itfr_word add = 0.00016 }
+	}
+	if = { limit = { var:itfr_pick_radios > 0 }
+	change_variable = { name = itfr_word add = 0.00032 }
+	}
+	if = { limit = { var:itfr_pick_fine_art > 0 }
+	change_variable = { name = itfr_word add = 0.00064 }
+	}
+	if = { limit = { var:itfr_pick_tea > 0 }
+	change_variable = { name = itfr_word add = 0.00128 }
+	}
+	if = { limit = { var:itfr_pick_coffee > 0 }
+	change_variable = { name = itfr_word add = 0.00256 }
+	}
+	if = { limit = { var:itfr_pick_wine > 0 }
+	change_variable = { name = itfr_word add = 0.00512 }
+	}
+	if = { limit = { var:itfr_pick_liquor > 0 }
+	change_variable = { name = itfr_word add = 0.01024 }
+	}
+	if = { limit = { var:itfr_pick_tobacco > 0 }
+	change_variable = { name = itfr_word add = 0.02048 }
+	}
+	if = { limit = { var:itfr_pick_opium > 0 }
+	change_variable = { name = itfr_word add = 0.04096 }
+	}
+	if = { limit = { var:itfr_pick_small_arms > 0 }
+	change_variable = { name = itfr_word add = 0.08192 }
+	}
+	if = { limit = { var:itfr_pick_aeroplanes > 0 }
+	change_variable = { name = itfr_word add = 0.16384 }
+	}
+	if = { limit = { var:itfr_pick_clippers > 0 }
+	change_variable = { name = itfr_word add = 0.32768 }
+	}
+	if = { limit = { var:itfr_pick_steamers > 0 }
+	change_variable = { name = itfr_word add = 0.65536 }
+	}
+	add_treasury = var:itfr_word
+	debug_log = "ITFR [THIS.GetCountry.GetGoldReserves]"
+	add_treasury = { value = var:itfr_word multiply = -1 }
+	set_variable = { name = itfr_word value = { value = var:itfr_cap multiply = 0.00001 add = 0.1 } }
+	add_treasury = var:itfr_word
+	debug_log = "ITFR [THIS.GetCountry.GetGoldReserves]"
+	add_treasury = { value = var:itfr_word multiply = -1 }
 	if = { limit = { var:itfr_pool > 0 }
 	    every_scope_state = {
 	        every_scope_pop = {

@@ -664,6 +664,14 @@ allcosts=list(map(int,re.findall('technology_cost = (\\d+)',data['common/technol
 assert len(allcosts)==5 and allcosts==sorted(set(allcosts)) and min(allcosts)>17500
 
 assert all(k in data['README.md'].decode("utf8") for k in ("bruce5800","登登"))
+# Stage the same allowlist for Workshop and local runtime installs. Keep
+# source, companion executable, machine-specific docs and test data outside.
+runtime_dirs={'.metadata','common','events','gfx','gui','localization'}
+data={k:v for k,v in data.items() if k.split('/')[0] in runtime_dirs}
+assert all(Path(k).suffix in ('.txt','.gui','.dds','.yml','.json') for k in data)
+assert not any(k.startswith(('tools/','outputs/','docs/')) for k in data)
+from check_rations import check
+check(root)
 output=root/'outputs' /('Into-The-Future-'+version+'.zip')
 output.parent.mkdir(exist_ok=True)
 with zipfile.ZipFile(output,'w',compression=zipfile.ZIP_DEFLATED) as z:

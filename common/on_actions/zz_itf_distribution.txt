@@ -32,6 +32,6 @@ add_journal_entry = { type = je_itfd_distribution }
     } }
 }
 on_country_default = { on_actions = { itfd_default } }
-itfd_default = { trigger = { OR = { has_variable = itfr_active has_variable = itfd_ready has_modifier = itfd_outlay } } effect = { itfd_stop = yes } }
+itfd_default = { trigger = { OR = { has_variable = itfr_active has_variable = itfr_state has_variable = itfd_ready has_modifier = itfd_outlay } } effect = { itfd_stop = yes } }
 on_state_owner_change = { on_actions = { itfd_transfer } }
 itfd_transfer = { trigger = { OR = { has_variable = itfd_sampled has_modifier = itfd_benefit has_modifier = itfd_cash } } effect = { itfd_detach = yes } }

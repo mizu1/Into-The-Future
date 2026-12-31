@@ -1,37 +1,37 @@
 ﻿itfd_ui_tab_1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } NOT = { var:itfd_page = 1 } }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } NOT = { var:itfd_page = 1 } }
 	effect = { set_variable = { name = itfd_page value = 1 } }
 }
 itfd_ui_tab_2 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } NOT = { var:itfd_page = 2 } }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } NOT = { var:itfd_page = 2 } }
 	effect = { set_variable = { name = itfd_page value = 2 } }
 }
 itfd_ui_tab_3 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } NOT = { var:itfd_page = 3 } }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } NOT = { var:itfd_page = 3 } }
 	effect = { set_variable = { name = itfd_page value = 3 } }
 }
 itfd_ui_tab_4 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } NOT = { var:itfd_page = 4 } }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } NOT = { var:itfd_page = 4 } }
 	effect = { set_variable = { name = itfd_page value = 4 } }
 }
 itfd_ui_tab_5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } NOT = { var:itfd_page = 5 } }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } NOT = { var:itfd_page = 5 } }
 	effect = { set_variable = { name = itfd_page value = 5 } }
 }
 itfd_ui_tab_6 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } NOT = { var:itfd_page = 6 } }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } NOT = { var:itfd_page = 6 } }
 	effect = { set_variable = { name = itfd_page value = 6 } }
 }
 itfd_ui_page_1 = {
@@ -41,7 +41,7 @@ itfd_ui_page_1 = {
 itfd_ui_grain_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_grain > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_grain > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_grain multiply = -1 } }
 	set_variable = { name = itfd_draft_grain value = { value = var:itfd_draft_grain add = -5 min = 0 max = 40 } }
 	itfd_price_grain = yes
@@ -50,7 +50,7 @@ itfd_ui_grain_m5 = {
 itfd_ui_grain_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_grain > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_grain > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_grain multiply = -1 } }
 	set_variable = { name = itfd_draft_grain value = { value = var:itfd_draft_grain add = -1 min = 0 max = 40 } }
 	itfd_price_grain = yes
@@ -59,7 +59,7 @@ itfd_ui_grain_m1 = {
 itfd_ui_grain_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_grain < 40 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_grain < 40 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_grain multiply = -1 } }
 	set_variable = { name = itfd_draft_grain value = { value = var:itfd_draft_grain add = 1 min = 0 max = 40 } }
 	itfd_price_grain = yes
@@ -68,7 +68,7 @@ itfd_ui_grain_p1 = {
 itfd_ui_grain_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_grain < 40 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_grain < 40 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_grain multiply = -1 } }
 	set_variable = { name = itfd_draft_grain value = { value = var:itfd_draft_grain add = 5 min = 0 max = 40 } }
 	itfd_price_grain = yes
@@ -77,7 +77,7 @@ itfd_ui_grain_p5 = {
 itfd_ui_fish_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fish > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fish > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fish multiply = -1 } }
 	set_variable = { name = itfd_draft_fish value = { value = var:itfd_draft_fish add = -5 min = 0 max = 40 } }
 	itfd_price_fish = yes
@@ -86,7 +86,7 @@ itfd_ui_fish_m5 = {
 itfd_ui_fish_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fish > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fish > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fish multiply = -1 } }
 	set_variable = { name = itfd_draft_fish value = { value = var:itfd_draft_fish add = -1 min = 0 max = 40 } }
 	itfd_price_fish = yes
@@ -95,7 +95,7 @@ itfd_ui_fish_m1 = {
 itfd_ui_fish_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fish < 40 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fish < 40 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fish multiply = -1 } }
 	set_variable = { name = itfd_draft_fish value = { value = var:itfd_draft_fish add = 1 min = 0 max = 40 } }
 	itfd_price_fish = yes
@@ -104,7 +104,7 @@ itfd_ui_fish_p1 = {
 itfd_ui_fish_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fish < 40 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fish < 40 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fish multiply = -1 } }
 	set_variable = { name = itfd_draft_fish value = { value = var:itfd_draft_fish add = 5 min = 0 max = 40 } }
 	itfd_price_fish = yes
@@ -113,7 +113,7 @@ itfd_ui_fish_p5 = {
 itfd_ui_meat_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_meat > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_meat > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_meat multiply = -1 } }
 	set_variable = { name = itfd_draft_meat value = { value = var:itfd_draft_meat add = -5 min = 0 max = 60 } }
 	itfd_price_meat = yes
@@ -122,7 +122,7 @@ itfd_ui_meat_m5 = {
 itfd_ui_meat_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_meat > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_meat > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_meat multiply = -1 } }
 	set_variable = { name = itfd_draft_meat value = { value = var:itfd_draft_meat add = -1 min = 0 max = 60 } }
 	itfd_price_meat = yes
@@ -131,7 +131,7 @@ itfd_ui_meat_m1 = {
 itfd_ui_meat_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_meat < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_meat < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_meat multiply = -1 } }
 	set_variable = { name = itfd_draft_meat value = { value = var:itfd_draft_meat add = 1 min = 0 max = 60 } }
 	itfd_price_meat = yes
@@ -140,7 +140,7 @@ itfd_ui_meat_p1 = {
 itfd_ui_meat_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_meat < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_meat < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_meat multiply = -1 } }
 	set_variable = { name = itfd_draft_meat value = { value = var:itfd_draft_meat add = 5 min = 0 max = 60 } }
 	itfd_price_meat = yes
@@ -149,7 +149,7 @@ itfd_ui_meat_p5 = {
 itfd_ui_fruit_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fruit > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fruit > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fruit multiply = -1 } }
 	set_variable = { name = itfd_draft_fruit value = { value = var:itfd_draft_fruit add = -5 min = 0 max = 60 } }
 	itfd_price_fruit = yes
@@ -158,7 +158,7 @@ itfd_ui_fruit_m5 = {
 itfd_ui_fruit_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fruit > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fruit > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fruit multiply = -1 } }
 	set_variable = { name = itfd_draft_fruit value = { value = var:itfd_draft_fruit add = -1 min = 0 max = 60 } }
 	itfd_price_fruit = yes
@@ -167,7 +167,7 @@ itfd_ui_fruit_m1 = {
 itfd_ui_fruit_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fruit < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fruit < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fruit multiply = -1 } }
 	set_variable = { name = itfd_draft_fruit value = { value = var:itfd_draft_fruit add = 1 min = 0 max = 60 } }
 	itfd_price_fruit = yes
@@ -176,7 +176,7 @@ itfd_ui_fruit_p1 = {
 itfd_ui_fruit_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fruit < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fruit < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fruit multiply = -1 } }
 	set_variable = { name = itfd_draft_fruit value = { value = var:itfd_draft_fruit add = 5 min = 0 max = 60 } }
 	itfd_price_fruit = yes
@@ -185,7 +185,7 @@ itfd_ui_fruit_p5 = {
 itfd_ui_groceries_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_groceries > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_groceries > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_groceries multiply = -1 } }
 	set_variable = { name = itfd_draft_groceries value = { value = var:itfd_draft_groceries add = -5 min = 0 max = 60 } }
 	itfd_price_groceries = yes
@@ -194,7 +194,7 @@ itfd_ui_groceries_m5 = {
 itfd_ui_groceries_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_groceries > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_groceries > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_groceries multiply = -1 } }
 	set_variable = { name = itfd_draft_groceries value = { value = var:itfd_draft_groceries add = -1 min = 0 max = 60 } }
 	itfd_price_groceries = yes
@@ -203,7 +203,7 @@ itfd_ui_groceries_m1 = {
 itfd_ui_groceries_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_groceries < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_groceries < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_groceries multiply = -1 } }
 	set_variable = { name = itfd_draft_groceries value = { value = var:itfd_draft_groceries add = 1 min = 0 max = 60 } }
 	itfd_price_groceries = yes
@@ -212,7 +212,7 @@ itfd_ui_groceries_p1 = {
 itfd_ui_groceries_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_groceries < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_groceries < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_groceries multiply = -1 } }
 	set_variable = { name = itfd_draft_groceries value = { value = var:itfd_draft_groceries add = 5 min = 0 max = 60 } }
 	itfd_price_groceries = yes
@@ -221,7 +221,7 @@ itfd_ui_groceries_p5 = {
 itfd_ui_sugar_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_sugar > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_sugar > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_sugar multiply = -1 } }
 	set_variable = { name = itfd_draft_sugar value = { value = var:itfd_draft_sugar add = -5 min = 0 max = 60 } }
 	itfd_price_sugar = yes
@@ -230,7 +230,7 @@ itfd_ui_sugar_m5 = {
 itfd_ui_sugar_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_sugar > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_sugar > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_sugar multiply = -1 } }
 	set_variable = { name = itfd_draft_sugar value = { value = var:itfd_draft_sugar add = -1 min = 0 max = 60 } }
 	itfd_price_sugar = yes
@@ -239,7 +239,7 @@ itfd_ui_sugar_m1 = {
 itfd_ui_sugar_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_sugar < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_sugar < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_sugar multiply = -1 } }
 	set_variable = { name = itfd_draft_sugar value = { value = var:itfd_draft_sugar add = 1 min = 0 max = 60 } }
 	itfd_price_sugar = yes
@@ -248,7 +248,7 @@ itfd_ui_sugar_p1 = {
 itfd_ui_sugar_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_sugar < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_sugar < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_sugar multiply = -1 } }
 	set_variable = { name = itfd_draft_sugar value = { value = var:itfd_draft_sugar add = 5 min = 0 max = 60 } }
 	itfd_price_sugar = yes
@@ -261,7 +261,7 @@ itfd_ui_page_2 = {
 itfd_ui_clothes_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_clothes > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_clothes > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_clothes multiply = -1 } }
 	set_variable = { name = itfd_draft_clothes value = { value = var:itfd_draft_clothes add = -5 min = 0 max = 60 } }
 	itfd_price_clothes = yes
@@ -270,7 +270,7 @@ itfd_ui_clothes_m5 = {
 itfd_ui_clothes_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_clothes > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_clothes > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_clothes multiply = -1 } }
 	set_variable = { name = itfd_draft_clothes value = { value = var:itfd_draft_clothes add = -1 min = 0 max = 60 } }
 	itfd_price_clothes = yes
@@ -279,7 +279,7 @@ itfd_ui_clothes_m1 = {
 itfd_ui_clothes_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_clothes < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_clothes < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_clothes multiply = -1 } }
 	set_variable = { name = itfd_draft_clothes value = { value = var:itfd_draft_clothes add = 1 min = 0 max = 60 } }
 	itfd_price_clothes = yes
@@ -288,7 +288,7 @@ itfd_ui_clothes_p1 = {
 itfd_ui_clothes_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_clothes < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_clothes < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_clothes multiply = -1 } }
 	set_variable = { name = itfd_draft_clothes value = { value = var:itfd_draft_clothes add = 5 min = 0 max = 60 } }
 	itfd_price_clothes = yes
@@ -297,7 +297,7 @@ itfd_ui_clothes_p5 = {
 itfd_ui_fabric_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fabric > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fabric > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fabric multiply = -1 } }
 	set_variable = { name = itfd_draft_fabric value = { value = var:itfd_draft_fabric add = -5 min = 0 max = 40 } }
 	itfd_price_fabric = yes
@@ -306,7 +306,7 @@ itfd_ui_fabric_m5 = {
 itfd_ui_fabric_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fabric > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fabric > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fabric multiply = -1 } }
 	set_variable = { name = itfd_draft_fabric value = { value = var:itfd_draft_fabric add = -1 min = 0 max = 40 } }
 	itfd_price_fabric = yes
@@ -315,7 +315,7 @@ itfd_ui_fabric_m1 = {
 itfd_ui_fabric_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fabric < 40 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fabric < 40 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fabric multiply = -1 } }
 	set_variable = { name = itfd_draft_fabric value = { value = var:itfd_draft_fabric add = 1 min = 0 max = 40 } }
 	itfd_price_fabric = yes
@@ -324,7 +324,7 @@ itfd_ui_fabric_p1 = {
 itfd_ui_fabric_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fabric < 40 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fabric < 40 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fabric multiply = -1 } }
 	set_variable = { name = itfd_draft_fabric value = { value = var:itfd_draft_fabric add = 5 min = 0 max = 40 } }
 	itfd_price_fabric = yes
@@ -333,7 +333,7 @@ itfd_ui_fabric_p5 = {
 itfd_ui_furniture_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_furniture > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_furniture > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_furniture multiply = -1 } }
 	set_variable = { name = itfd_draft_furniture value = { value = var:itfd_draft_furniture add = -5 min = 0 max = 60 } }
 	itfd_price_furniture = yes
@@ -342,7 +342,7 @@ itfd_ui_furniture_m5 = {
 itfd_ui_furniture_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_furniture > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_furniture > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_furniture multiply = -1 } }
 	set_variable = { name = itfd_draft_furniture value = { value = var:itfd_draft_furniture add = -1 min = 0 max = 60 } }
 	itfd_price_furniture = yes
@@ -351,7 +351,7 @@ itfd_ui_furniture_m1 = {
 itfd_ui_furniture_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_furniture < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_furniture < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_furniture multiply = -1 } }
 	set_variable = { name = itfd_draft_furniture value = { value = var:itfd_draft_furniture add = 1 min = 0 max = 60 } }
 	itfd_price_furniture = yes
@@ -360,7 +360,7 @@ itfd_ui_furniture_p1 = {
 itfd_ui_furniture_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_furniture < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_furniture < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_furniture multiply = -1 } }
 	set_variable = { name = itfd_draft_furniture value = { value = var:itfd_draft_furniture add = 5 min = 0 max = 60 } }
 	itfd_price_furniture = yes
@@ -369,7 +369,7 @@ itfd_ui_furniture_p5 = {
 itfd_ui_wood_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_wood > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_wood > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_wood multiply = -1 } }
 	set_variable = { name = itfd_draft_wood value = { value = var:itfd_draft_wood add = -5 min = 0 max = 40 } }
 	itfd_price_wood = yes
@@ -378,7 +378,7 @@ itfd_ui_wood_m5 = {
 itfd_ui_wood_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_wood > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_wood > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_wood multiply = -1 } }
 	set_variable = { name = itfd_draft_wood value = { value = var:itfd_draft_wood add = -1 min = 0 max = 40 } }
 	itfd_price_wood = yes
@@ -387,7 +387,7 @@ itfd_ui_wood_m1 = {
 itfd_ui_wood_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_wood < 40 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_wood < 40 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_wood multiply = -1 } }
 	set_variable = { name = itfd_draft_wood value = { value = var:itfd_draft_wood add = 1 min = 0 max = 40 } }
 	itfd_price_wood = yes
@@ -396,7 +396,7 @@ itfd_ui_wood_p1 = {
 itfd_ui_wood_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_wood < 40 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_wood < 40 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_wood multiply = -1 } }
 	set_variable = { name = itfd_draft_wood value = { value = var:itfd_draft_wood add = 5 min = 0 max = 40 } }
 	itfd_price_wood = yes
@@ -405,7 +405,7 @@ itfd_ui_wood_p5 = {
 itfd_ui_glass_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_glass > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_glass > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_glass multiply = -1 } }
 	set_variable = { name = itfd_draft_glass value = { value = var:itfd_draft_glass add = -5 min = 0 max = 80 } }
 	itfd_price_glass = yes
@@ -414,7 +414,7 @@ itfd_ui_glass_m5 = {
 itfd_ui_glass_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_glass > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_glass > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_glass multiply = -1 } }
 	set_variable = { name = itfd_draft_glass value = { value = var:itfd_draft_glass add = -1 min = 0 max = 80 } }
 	itfd_price_glass = yes
@@ -423,7 +423,7 @@ itfd_ui_glass_m1 = {
 itfd_ui_glass_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_glass < 80 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_glass < 80 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_glass multiply = -1 } }
 	set_variable = { name = itfd_draft_glass value = { value = var:itfd_draft_glass add = 1 min = 0 max = 80 } }
 	itfd_price_glass = yes
@@ -432,7 +432,7 @@ itfd_ui_glass_p1 = {
 itfd_ui_glass_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_glass < 80 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_glass < 80 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_glass multiply = -1 } }
 	set_variable = { name = itfd_draft_glass value = { value = var:itfd_draft_glass add = 5 min = 0 max = 80 } }
 	itfd_price_glass = yes
@@ -441,7 +441,7 @@ itfd_ui_glass_p5 = {
 itfd_ui_paper_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_paper > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_paper > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_paper multiply = -1 } }
 	set_variable = { name = itfd_draft_paper value = { value = var:itfd_draft_paper add = -5 min = 0 max = 60 } }
 	itfd_price_paper = yes
@@ -450,7 +450,7 @@ itfd_ui_paper_m5 = {
 itfd_ui_paper_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_paper > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_paper > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_paper multiply = -1 } }
 	set_variable = { name = itfd_draft_paper value = { value = var:itfd_draft_paper add = -1 min = 0 max = 60 } }
 	itfd_price_paper = yes
@@ -459,7 +459,7 @@ itfd_ui_paper_m1 = {
 itfd_ui_paper_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_paper < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_paper < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_paper multiply = -1 } }
 	set_variable = { name = itfd_draft_paper value = { value = var:itfd_draft_paper add = 1 min = 0 max = 60 } }
 	itfd_price_paper = yes
@@ -468,7 +468,7 @@ itfd_ui_paper_p1 = {
 itfd_ui_paper_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_paper < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_paper < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_paper multiply = -1 } }
 	set_variable = { name = itfd_draft_paper value = { value = var:itfd_draft_paper add = 5 min = 0 max = 60 } }
 	itfd_price_paper = yes
@@ -481,7 +481,7 @@ itfd_ui_page_3 = {
 itfd_ui_services_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_services > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_services > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_services multiply = -1 } }
 	set_variable = { name = itfd_draft_services value = { value = var:itfd_draft_services add = -5 min = 0 max = 60 } }
 	itfd_price_services = yes
@@ -490,7 +490,7 @@ itfd_ui_services_m5 = {
 itfd_ui_services_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_services > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_services > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_services multiply = -1 } }
 	set_variable = { name = itfd_draft_services value = { value = var:itfd_draft_services add = -1 min = 0 max = 60 } }
 	itfd_price_services = yes
@@ -499,7 +499,7 @@ itfd_ui_services_m1 = {
 itfd_ui_services_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_services < 60 has_technology_researched = itf_digital_state }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_services < 60 has_technology_researched = itf_digital_state }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_services multiply = -1 } }
 	set_variable = { name = itfd_draft_services value = { value = var:itfd_draft_services add = 1 min = 0 max = 60 } }
 	itfd_price_services = yes
@@ -508,7 +508,7 @@ itfd_ui_services_p1 = {
 itfd_ui_services_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_services < 60 has_technology_researched = itf_digital_state }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_services < 60 has_technology_researched = itf_digital_state }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_services multiply = -1 } }
 	set_variable = { name = itfd_draft_services value = { value = var:itfd_draft_services add = 5 min = 0 max = 60 } }
 	itfd_price_services = yes
@@ -517,7 +517,7 @@ itfd_ui_services_p5 = {
 itfd_ui_electricity_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_electricity > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_electricity > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_electricity multiply = -1 } }
 	set_variable = { name = itfd_draft_electricity value = { value = var:itfd_draft_electricity add = -5 min = 0 max = 60 } }
 	itfd_price_electricity = yes
@@ -526,7 +526,7 @@ itfd_ui_electricity_m5 = {
 itfd_ui_electricity_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_electricity > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_electricity > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_electricity multiply = -1 } }
 	set_variable = { name = itfd_draft_electricity value = { value = var:itfd_draft_electricity add = -1 min = 0 max = 60 } }
 	itfd_price_electricity = yes
@@ -535,7 +535,7 @@ itfd_ui_electricity_m1 = {
 itfd_ui_electricity_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_electricity < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_electricity < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_electricity multiply = -1 } }
 	set_variable = { name = itfd_draft_electricity value = { value = var:itfd_draft_electricity add = 1 min = 0 max = 60 } }
 	itfd_price_electricity = yes
@@ -544,7 +544,7 @@ itfd_ui_electricity_p1 = {
 itfd_ui_electricity_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_electricity < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_electricity < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_electricity multiply = -1 } }
 	set_variable = { name = itfd_draft_electricity value = { value = var:itfd_draft_electricity add = 5 min = 0 max = 60 } }
 	itfd_price_electricity = yes
@@ -553,7 +553,7 @@ itfd_ui_electricity_p5 = {
 itfd_ui_coal_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_coal > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_coal > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_coal multiply = -1 } }
 	set_variable = { name = itfd_draft_coal value = { value = var:itfd_draft_coal add = -5 min = 0 max = 60 } }
 	itfd_price_coal = yes
@@ -562,7 +562,7 @@ itfd_ui_coal_m5 = {
 itfd_ui_coal_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_coal > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_coal > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_coal multiply = -1 } }
 	set_variable = { name = itfd_draft_coal value = { value = var:itfd_draft_coal add = -1 min = 0 max = 60 } }
 	itfd_price_coal = yes
@@ -571,7 +571,7 @@ itfd_ui_coal_m1 = {
 itfd_ui_coal_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_coal < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_coal < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_coal multiply = -1 } }
 	set_variable = { name = itfd_draft_coal value = { value = var:itfd_draft_coal add = 1 min = 0 max = 60 } }
 	itfd_price_coal = yes
@@ -580,7 +580,7 @@ itfd_ui_coal_p1 = {
 itfd_ui_coal_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_coal < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_coal < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_coal multiply = -1 } }
 	set_variable = { name = itfd_draft_coal value = { value = var:itfd_draft_coal add = 5 min = 0 max = 60 } }
 	itfd_price_coal = yes
@@ -589,7 +589,7 @@ itfd_ui_coal_p5 = {
 itfd_ui_oil_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_oil > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_oil > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_oil multiply = -1 } }
 	set_variable = { name = itfd_draft_oil value = { value = var:itfd_draft_oil add = -5 min = 0 max = 80 } }
 	itfd_price_oil = yes
@@ -598,7 +598,7 @@ itfd_ui_oil_m5 = {
 itfd_ui_oil_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_oil > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_oil > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_oil multiply = -1 } }
 	set_variable = { name = itfd_draft_oil value = { value = var:itfd_draft_oil add = -1 min = 0 max = 80 } }
 	itfd_price_oil = yes
@@ -607,7 +607,7 @@ itfd_ui_oil_m1 = {
 itfd_ui_oil_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_oil < 80 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_oil < 80 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_oil multiply = -1 } }
 	set_variable = { name = itfd_draft_oil value = { value = var:itfd_draft_oil add = 1 min = 0 max = 80 } }
 	itfd_price_oil = yes
@@ -616,7 +616,7 @@ itfd_ui_oil_p1 = {
 itfd_ui_oil_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_oil < 80 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_oil < 80 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_oil multiply = -1 } }
 	set_variable = { name = itfd_draft_oil value = { value = var:itfd_draft_oil add = 5 min = 0 max = 80 } }
 	itfd_price_oil = yes
@@ -625,7 +625,7 @@ itfd_ui_oil_p5 = {
 itfd_ui_transportation_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_transportation > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_transportation > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_transportation multiply = -1 } }
 	set_variable = { name = itfd_draft_transportation value = { value = var:itfd_draft_transportation add = -5 min = 0 max = 60 } }
 	itfd_price_transportation = yes
@@ -634,7 +634,7 @@ itfd_ui_transportation_m5 = {
 itfd_ui_transportation_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_transportation > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_transportation > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_transportation multiply = -1 } }
 	set_variable = { name = itfd_draft_transportation value = { value = var:itfd_draft_transportation add = -1 min = 0 max = 60 } }
 	itfd_price_transportation = yes
@@ -643,7 +643,7 @@ itfd_ui_transportation_m1 = {
 itfd_ui_transportation_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_transportation < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_transportation < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_transportation multiply = -1 } }
 	set_variable = { name = itfd_draft_transportation value = { value = var:itfd_draft_transportation add = 1 min = 0 max = 60 } }
 	itfd_price_transportation = yes
@@ -652,7 +652,7 @@ itfd_ui_transportation_p1 = {
 itfd_ui_transportation_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_transportation < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_transportation < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_transportation multiply = -1 } }
 	set_variable = { name = itfd_draft_transportation value = { value = var:itfd_draft_transportation add = 5 min = 0 max = 60 } }
 	itfd_price_transportation = yes
@@ -661,7 +661,7 @@ itfd_ui_transportation_p5 = {
 itfd_ui_telephones_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_telephones > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_telephones > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_telephones multiply = -1 } }
 	set_variable = { name = itfd_draft_telephones value = { value = var:itfd_draft_telephones add = -5 min = 0 max = 140 } }
 	itfd_price_telephones = yes
@@ -670,7 +670,7 @@ itfd_ui_telephones_m5 = {
 itfd_ui_telephones_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_telephones > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_telephones > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_telephones multiply = -1 } }
 	set_variable = { name = itfd_draft_telephones value = { value = var:itfd_draft_telephones add = -1 min = 0 max = 140 } }
 	itfd_price_telephones = yes
@@ -679,7 +679,7 @@ itfd_ui_telephones_m1 = {
 itfd_ui_telephones_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_telephones < 140 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_telephones < 140 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_telephones multiply = -1 } }
 	set_variable = { name = itfd_draft_telephones value = { value = var:itfd_draft_telephones add = 1 min = 0 max = 140 } }
 	itfd_price_telephones = yes
@@ -688,7 +688,7 @@ itfd_ui_telephones_p1 = {
 itfd_ui_telephones_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_telephones < 140 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_telephones < 140 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_telephones multiply = -1 } }
 	set_variable = { name = itfd_draft_telephones value = { value = var:itfd_draft_telephones add = 5 min = 0 max = 140 } }
 	itfd_price_telephones = yes
@@ -697,7 +697,7 @@ itfd_ui_telephones_p5 = {
 itfd_ui_automobiles_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_automobiles > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_automobiles > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_automobiles multiply = -1 } }
 	set_variable = { name = itfd_draft_automobiles value = { value = var:itfd_draft_automobiles add = -5 min = 0 max = 200 } }
 	itfd_price_automobiles = yes
@@ -706,7 +706,7 @@ itfd_ui_automobiles_m5 = {
 itfd_ui_automobiles_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_automobiles > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_automobiles > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_automobiles multiply = -1 } }
 	set_variable = { name = itfd_draft_automobiles value = { value = var:itfd_draft_automobiles add = -1 min = 0 max = 200 } }
 	itfd_price_automobiles = yes
@@ -715,7 +715,7 @@ itfd_ui_automobiles_m1 = {
 itfd_ui_automobiles_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_automobiles < 200 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_automobiles < 200 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_automobiles multiply = -1 } }
 	set_variable = { name = itfd_draft_automobiles value = { value = var:itfd_draft_automobiles add = 1 min = 0 max = 200 } }
 	itfd_price_automobiles = yes
@@ -724,7 +724,7 @@ itfd_ui_automobiles_p1 = {
 itfd_ui_automobiles_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_automobiles < 200 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_automobiles < 200 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_automobiles multiply = -1 } }
 	set_variable = { name = itfd_draft_automobiles value = { value = var:itfd_draft_automobiles add = 5 min = 0 max = 200 } }
 	itfd_price_automobiles = yes
@@ -737,7 +737,7 @@ itfd_ui_page_4 = {
 itfd_ui_luxury_clothes_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_luxury_clothes > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_luxury_clothes > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_luxury_clothes multiply = -1 } }
 	set_variable = { name = itfd_draft_luxury_clothes value = { value = var:itfd_draft_luxury_clothes add = -5 min = 0 max = 120 } }
 	itfd_price_luxury_clothes = yes
@@ -746,7 +746,7 @@ itfd_ui_luxury_clothes_m5 = {
 itfd_ui_luxury_clothes_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_luxury_clothes > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_luxury_clothes > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_luxury_clothes multiply = -1 } }
 	set_variable = { name = itfd_draft_luxury_clothes value = { value = var:itfd_draft_luxury_clothes add = -1 min = 0 max = 120 } }
 	itfd_price_luxury_clothes = yes
@@ -755,7 +755,7 @@ itfd_ui_luxury_clothes_m1 = {
 itfd_ui_luxury_clothes_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_luxury_clothes < 120 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_luxury_clothes < 120 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_luxury_clothes multiply = -1 } }
 	set_variable = { name = itfd_draft_luxury_clothes value = { value = var:itfd_draft_luxury_clothes add = 1 min = 0 max = 120 } }
 	itfd_price_luxury_clothes = yes
@@ -764,7 +764,7 @@ itfd_ui_luxury_clothes_p1 = {
 itfd_ui_luxury_clothes_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_luxury_clothes < 120 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_luxury_clothes < 120 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_luxury_clothes multiply = -1 } }
 	set_variable = { name = itfd_draft_luxury_clothes value = { value = var:itfd_draft_luxury_clothes add = 5 min = 0 max = 120 } }
 	itfd_price_luxury_clothes = yes
@@ -773,7 +773,7 @@ itfd_ui_luxury_clothes_p5 = {
 itfd_ui_luxury_furniture_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_luxury_furniture > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_luxury_furniture > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_luxury_furniture multiply = -1 } }
 	set_variable = { name = itfd_draft_luxury_furniture value = { value = var:itfd_draft_luxury_furniture add = -5 min = 0 max = 120 } }
 	itfd_price_luxury_furniture = yes
@@ -782,7 +782,7 @@ itfd_ui_luxury_furniture_m5 = {
 itfd_ui_luxury_furniture_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_luxury_furniture > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_luxury_furniture > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_luxury_furniture multiply = -1 } }
 	set_variable = { name = itfd_draft_luxury_furniture value = { value = var:itfd_draft_luxury_furniture add = -1 min = 0 max = 120 } }
 	itfd_price_luxury_furniture = yes
@@ -791,7 +791,7 @@ itfd_ui_luxury_furniture_m1 = {
 itfd_ui_luxury_furniture_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_luxury_furniture < 120 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_luxury_furniture < 120 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_luxury_furniture multiply = -1 } }
 	set_variable = { name = itfd_draft_luxury_furniture value = { value = var:itfd_draft_luxury_furniture add = 1 min = 0 max = 120 } }
 	itfd_price_luxury_furniture = yes
@@ -800,7 +800,7 @@ itfd_ui_luxury_furniture_p1 = {
 itfd_ui_luxury_furniture_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_luxury_furniture < 120 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_luxury_furniture < 120 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_luxury_furniture multiply = -1 } }
 	set_variable = { name = itfd_draft_luxury_furniture value = { value = var:itfd_draft_luxury_furniture add = 5 min = 0 max = 120 } }
 	itfd_price_luxury_furniture = yes
@@ -809,7 +809,7 @@ itfd_ui_luxury_furniture_p5 = {
 itfd_ui_porcelain_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_porcelain > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_porcelain > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_porcelain multiply = -1 } }
 	set_variable = { name = itfd_draft_porcelain value = { value = var:itfd_draft_porcelain add = -5 min = 0 max = 140 } }
 	itfd_price_porcelain = yes
@@ -818,7 +818,7 @@ itfd_ui_porcelain_m5 = {
 itfd_ui_porcelain_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_porcelain > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_porcelain > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_porcelain multiply = -1 } }
 	set_variable = { name = itfd_draft_porcelain value = { value = var:itfd_draft_porcelain add = -1 min = 0 max = 140 } }
 	itfd_price_porcelain = yes
@@ -827,7 +827,7 @@ itfd_ui_porcelain_m1 = {
 itfd_ui_porcelain_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_porcelain < 140 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_porcelain < 140 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_porcelain multiply = -1 } }
 	set_variable = { name = itfd_draft_porcelain value = { value = var:itfd_draft_porcelain add = 1 min = 0 max = 140 } }
 	itfd_price_porcelain = yes
@@ -836,7 +836,7 @@ itfd_ui_porcelain_p1 = {
 itfd_ui_porcelain_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_porcelain < 140 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_porcelain < 140 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_porcelain multiply = -1 } }
 	set_variable = { name = itfd_draft_porcelain value = { value = var:itfd_draft_porcelain add = 5 min = 0 max = 140 } }
 	itfd_price_porcelain = yes
@@ -845,7 +845,7 @@ itfd_ui_porcelain_p5 = {
 itfd_ui_silk_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_silk > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_silk > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_silk multiply = -1 } }
 	set_variable = { name = itfd_draft_silk value = { value = var:itfd_draft_silk add = -5 min = 0 max = 80 } }
 	itfd_price_silk = yes
@@ -854,7 +854,7 @@ itfd_ui_silk_m5 = {
 itfd_ui_silk_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_silk > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_silk > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_silk multiply = -1 } }
 	set_variable = { name = itfd_draft_silk value = { value = var:itfd_draft_silk add = -1 min = 0 max = 80 } }
 	itfd_price_silk = yes
@@ -863,7 +863,7 @@ itfd_ui_silk_m1 = {
 itfd_ui_silk_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_silk < 80 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_silk < 80 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_silk multiply = -1 } }
 	set_variable = { name = itfd_draft_silk value = { value = var:itfd_draft_silk add = 1 min = 0 max = 80 } }
 	itfd_price_silk = yes
@@ -872,7 +872,7 @@ itfd_ui_silk_p1 = {
 itfd_ui_silk_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_silk < 80 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_silk < 80 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_silk multiply = -1 } }
 	set_variable = { name = itfd_draft_silk value = { value = var:itfd_draft_silk add = 5 min = 0 max = 80 } }
 	itfd_price_silk = yes
@@ -881,7 +881,7 @@ itfd_ui_silk_p5 = {
 itfd_ui_radios_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_radios > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_radios > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_radios multiply = -1 } }
 	set_variable = { name = itfd_draft_radios value = { value = var:itfd_draft_radios add = -5 min = 0 max = 160 } }
 	itfd_price_radios = yes
@@ -890,7 +890,7 @@ itfd_ui_radios_m5 = {
 itfd_ui_radios_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_radios > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_radios > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_radios multiply = -1 } }
 	set_variable = { name = itfd_draft_radios value = { value = var:itfd_draft_radios add = -1 min = 0 max = 160 } }
 	itfd_price_radios = yes
@@ -899,7 +899,7 @@ itfd_ui_radios_m1 = {
 itfd_ui_radios_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_radios < 160 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_radios < 160 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_radios multiply = -1 } }
 	set_variable = { name = itfd_draft_radios value = { value = var:itfd_draft_radios add = 1 min = 0 max = 160 } }
 	itfd_price_radios = yes
@@ -908,7 +908,7 @@ itfd_ui_radios_p1 = {
 itfd_ui_radios_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_radios < 160 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_radios < 160 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_radios multiply = -1 } }
 	set_variable = { name = itfd_draft_radios value = { value = var:itfd_draft_radios add = 5 min = 0 max = 160 } }
 	itfd_price_radios = yes
@@ -917,7 +917,7 @@ itfd_ui_radios_p5 = {
 itfd_ui_fine_art_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fine_art > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fine_art > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fine_art multiply = -1 } }
 	set_variable = { name = itfd_draft_fine_art value = { value = var:itfd_draft_fine_art add = -5 min = 0 max = 400 } }
 	itfd_price_fine_art = yes
@@ -926,7 +926,7 @@ itfd_ui_fine_art_m5 = {
 itfd_ui_fine_art_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fine_art > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fine_art > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fine_art multiply = -1 } }
 	set_variable = { name = itfd_draft_fine_art value = { value = var:itfd_draft_fine_art add = -1 min = 0 max = 400 } }
 	itfd_price_fine_art = yes
@@ -935,7 +935,7 @@ itfd_ui_fine_art_m1 = {
 itfd_ui_fine_art_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fine_art < 400 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fine_art < 400 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fine_art multiply = -1 } }
 	set_variable = { name = itfd_draft_fine_art value = { value = var:itfd_draft_fine_art add = 1 min = 0 max = 400 } }
 	itfd_price_fine_art = yes
@@ -944,7 +944,7 @@ itfd_ui_fine_art_p1 = {
 itfd_ui_fine_art_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_fine_art < 400 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_fine_art < 400 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_fine_art multiply = -1 } }
 	set_variable = { name = itfd_draft_fine_art value = { value = var:itfd_draft_fine_art add = 5 min = 0 max = 400 } }
 	itfd_price_fine_art = yes
@@ -957,7 +957,7 @@ itfd_ui_page_5 = {
 itfd_ui_tea_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_tea > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_tea > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_tea multiply = -1 } }
 	set_variable = { name = itfd_draft_tea value = { value = var:itfd_draft_tea add = -5 min = 0 max = 100 } }
 	itfd_price_tea = yes
@@ -966,7 +966,7 @@ itfd_ui_tea_m5 = {
 itfd_ui_tea_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_tea > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_tea > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_tea multiply = -1 } }
 	set_variable = { name = itfd_draft_tea value = { value = var:itfd_draft_tea add = -1 min = 0 max = 100 } }
 	itfd_price_tea = yes
@@ -975,7 +975,7 @@ itfd_ui_tea_m1 = {
 itfd_ui_tea_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_tea < 100 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_tea < 100 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_tea multiply = -1 } }
 	set_variable = { name = itfd_draft_tea value = { value = var:itfd_draft_tea add = 1 min = 0 max = 100 } }
 	itfd_price_tea = yes
@@ -984,7 +984,7 @@ itfd_ui_tea_p1 = {
 itfd_ui_tea_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_tea < 100 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_tea < 100 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_tea multiply = -1 } }
 	set_variable = { name = itfd_draft_tea value = { value = var:itfd_draft_tea add = 5 min = 0 max = 100 } }
 	itfd_price_tea = yes
@@ -993,7 +993,7 @@ itfd_ui_tea_p5 = {
 itfd_ui_coffee_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_coffee > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_coffee > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_coffee multiply = -1 } }
 	set_variable = { name = itfd_draft_coffee value = { value = var:itfd_draft_coffee add = -5 min = 0 max = 100 } }
 	itfd_price_coffee = yes
@@ -1002,7 +1002,7 @@ itfd_ui_coffee_m5 = {
 itfd_ui_coffee_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_coffee > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_coffee > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_coffee multiply = -1 } }
 	set_variable = { name = itfd_draft_coffee value = { value = var:itfd_draft_coffee add = -1 min = 0 max = 100 } }
 	itfd_price_coffee = yes
@@ -1011,7 +1011,7 @@ itfd_ui_coffee_m1 = {
 itfd_ui_coffee_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_coffee < 100 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_coffee < 100 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_coffee multiply = -1 } }
 	set_variable = { name = itfd_draft_coffee value = { value = var:itfd_draft_coffee add = 1 min = 0 max = 100 } }
 	itfd_price_coffee = yes
@@ -1020,7 +1020,7 @@ itfd_ui_coffee_p1 = {
 itfd_ui_coffee_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_coffee < 100 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_coffee < 100 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_coffee multiply = -1 } }
 	set_variable = { name = itfd_draft_coffee value = { value = var:itfd_draft_coffee add = 5 min = 0 max = 100 } }
 	itfd_price_coffee = yes
@@ -1029,7 +1029,7 @@ itfd_ui_coffee_p5 = {
 itfd_ui_wine_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_wine > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_wine > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_wine multiply = -1 } }
 	set_variable = { name = itfd_draft_wine value = { value = var:itfd_draft_wine add = -5 min = 0 max = 100 } }
 	itfd_price_wine = yes
@@ -1038,7 +1038,7 @@ itfd_ui_wine_m5 = {
 itfd_ui_wine_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_wine > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_wine > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_wine multiply = -1 } }
 	set_variable = { name = itfd_draft_wine value = { value = var:itfd_draft_wine add = -1 min = 0 max = 100 } }
 	itfd_price_wine = yes
@@ -1047,7 +1047,7 @@ itfd_ui_wine_m1 = {
 itfd_ui_wine_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_wine < 100 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_wine < 100 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_wine multiply = -1 } }
 	set_variable = { name = itfd_draft_wine value = { value = var:itfd_draft_wine add = 1 min = 0 max = 100 } }
 	itfd_price_wine = yes
@@ -1056,7 +1056,7 @@ itfd_ui_wine_p1 = {
 itfd_ui_wine_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_wine < 100 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_wine < 100 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_wine multiply = -1 } }
 	set_variable = { name = itfd_draft_wine value = { value = var:itfd_draft_wine add = 5 min = 0 max = 100 } }
 	itfd_price_wine = yes
@@ -1065,7 +1065,7 @@ itfd_ui_wine_p5 = {
 itfd_ui_liquor_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_liquor > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_liquor > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_liquor multiply = -1 } }
 	set_variable = { name = itfd_draft_liquor value = { value = var:itfd_draft_liquor add = -5 min = 0 max = 60 } }
 	itfd_price_liquor = yes
@@ -1074,7 +1074,7 @@ itfd_ui_liquor_m5 = {
 itfd_ui_liquor_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_liquor > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_liquor > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_liquor multiply = -1 } }
 	set_variable = { name = itfd_draft_liquor value = { value = var:itfd_draft_liquor add = -1 min = 0 max = 60 } }
 	itfd_price_liquor = yes
@@ -1083,7 +1083,7 @@ itfd_ui_liquor_m1 = {
 itfd_ui_liquor_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_liquor < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_liquor < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_liquor multiply = -1 } }
 	set_variable = { name = itfd_draft_liquor value = { value = var:itfd_draft_liquor add = 1 min = 0 max = 60 } }
 	itfd_price_liquor = yes
@@ -1092,7 +1092,7 @@ itfd_ui_liquor_p1 = {
 itfd_ui_liquor_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_liquor < 60 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_liquor < 60 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_liquor multiply = -1 } }
 	set_variable = { name = itfd_draft_liquor value = { value = var:itfd_draft_liquor add = 5 min = 0 max = 60 } }
 	itfd_price_liquor = yes
@@ -1101,7 +1101,7 @@ itfd_ui_liquor_p5 = {
 itfd_ui_tobacco_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_tobacco > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_tobacco > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_tobacco multiply = -1 } }
 	set_variable = { name = itfd_draft_tobacco value = { value = var:itfd_draft_tobacco add = -5 min = 0 max = 80 } }
 	itfd_price_tobacco = yes
@@ -1110,7 +1110,7 @@ itfd_ui_tobacco_m5 = {
 itfd_ui_tobacco_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_tobacco > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_tobacco > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_tobacco multiply = -1 } }
 	set_variable = { name = itfd_draft_tobacco value = { value = var:itfd_draft_tobacco add = -1 min = 0 max = 80 } }
 	itfd_price_tobacco = yes
@@ -1119,7 +1119,7 @@ itfd_ui_tobacco_m1 = {
 itfd_ui_tobacco_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_tobacco < 80 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_tobacco < 80 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_tobacco multiply = -1 } }
 	set_variable = { name = itfd_draft_tobacco value = { value = var:itfd_draft_tobacco add = 1 min = 0 max = 80 } }
 	itfd_price_tobacco = yes
@@ -1128,7 +1128,7 @@ itfd_ui_tobacco_p1 = {
 itfd_ui_tobacco_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_tobacco < 80 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_tobacco < 80 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_tobacco multiply = -1 } }
 	set_variable = { name = itfd_draft_tobacco value = { value = var:itfd_draft_tobacco add = 5 min = 0 max = 80 } }
 	itfd_price_tobacco = yes
@@ -1137,7 +1137,7 @@ itfd_ui_tobacco_p5 = {
 itfd_ui_opium_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_opium > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_opium > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_opium multiply = -1 } }
 	set_variable = { name = itfd_draft_opium value = { value = var:itfd_draft_opium add = -5 min = 0 max = 100 } }
 	itfd_price_opium = yes
@@ -1146,7 +1146,7 @@ itfd_ui_opium_m5 = {
 itfd_ui_opium_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_opium > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_opium > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_opium multiply = -1 } }
 	set_variable = { name = itfd_draft_opium value = { value = var:itfd_draft_opium add = -1 min = 0 max = 100 } }
 	itfd_price_opium = yes
@@ -1155,7 +1155,7 @@ itfd_ui_opium_m1 = {
 itfd_ui_opium_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_opium < 100 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_opium < 100 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_opium multiply = -1 } }
 	set_variable = { name = itfd_draft_opium value = { value = var:itfd_draft_opium add = 1 min = 0 max = 100 } }
 	itfd_price_opium = yes
@@ -1164,7 +1164,7 @@ itfd_ui_opium_p1 = {
 itfd_ui_opium_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_opium < 100 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_opium < 100 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_opium multiply = -1 } }
 	set_variable = { name = itfd_draft_opium value = { value = var:itfd_draft_opium add = 5 min = 0 max = 100 } }
 	itfd_price_opium = yes
@@ -1177,7 +1177,7 @@ itfd_ui_page_6 = {
 itfd_ui_small_arms_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_small_arms > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_small_arms > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_small_arms multiply = -1 } }
 	set_variable = { name = itfd_draft_small_arms value = { value = var:itfd_draft_small_arms add = -5 min = 0 max = 120 } }
 	itfd_price_small_arms = yes
@@ -1186,7 +1186,7 @@ itfd_ui_small_arms_m5 = {
 itfd_ui_small_arms_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_small_arms > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_small_arms > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_small_arms multiply = -1 } }
 	set_variable = { name = itfd_draft_small_arms value = { value = var:itfd_draft_small_arms add = -1 min = 0 max = 120 } }
 	itfd_price_small_arms = yes
@@ -1195,7 +1195,7 @@ itfd_ui_small_arms_m1 = {
 itfd_ui_small_arms_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_small_arms < 120 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_small_arms < 120 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_small_arms multiply = -1 } }
 	set_variable = { name = itfd_draft_small_arms value = { value = var:itfd_draft_small_arms add = 1 min = 0 max = 120 } }
 	itfd_price_small_arms = yes
@@ -1204,7 +1204,7 @@ itfd_ui_small_arms_p1 = {
 itfd_ui_small_arms_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_small_arms < 120 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_small_arms < 120 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_small_arms multiply = -1 } }
 	set_variable = { name = itfd_draft_small_arms value = { value = var:itfd_draft_small_arms add = 5 min = 0 max = 120 } }
 	itfd_price_small_arms = yes
@@ -1213,7 +1213,7 @@ itfd_ui_small_arms_p5 = {
 itfd_ui_aeroplanes_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_aeroplanes > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_aeroplanes > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_aeroplanes multiply = -1 } }
 	set_variable = { name = itfd_draft_aeroplanes value = { value = var:itfd_draft_aeroplanes add = -5 min = 0 max = 160 } }
 	itfd_price_aeroplanes = yes
@@ -1222,7 +1222,7 @@ itfd_ui_aeroplanes_m5 = {
 itfd_ui_aeroplanes_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_aeroplanes > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_aeroplanes > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_aeroplanes multiply = -1 } }
 	set_variable = { name = itfd_draft_aeroplanes value = { value = var:itfd_draft_aeroplanes add = -1 min = 0 max = 160 } }
 	itfd_price_aeroplanes = yes
@@ -1231,7 +1231,7 @@ itfd_ui_aeroplanes_m1 = {
 itfd_ui_aeroplanes_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_aeroplanes < 160 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_aeroplanes < 160 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_aeroplanes multiply = -1 } }
 	set_variable = { name = itfd_draft_aeroplanes value = { value = var:itfd_draft_aeroplanes add = 1 min = 0 max = 160 } }
 	itfd_price_aeroplanes = yes
@@ -1240,7 +1240,7 @@ itfd_ui_aeroplanes_p1 = {
 itfd_ui_aeroplanes_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_aeroplanes < 160 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_aeroplanes < 160 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_aeroplanes multiply = -1 } }
 	set_variable = { name = itfd_draft_aeroplanes value = { value = var:itfd_draft_aeroplanes add = 5 min = 0 max = 160 } }
 	itfd_price_aeroplanes = yes
@@ -1249,7 +1249,7 @@ itfd_ui_aeroplanes_p5 = {
 itfd_ui_clippers_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_clippers > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_clippers > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_clippers multiply = -1 } }
 	set_variable = { name = itfd_draft_clippers value = { value = var:itfd_draft_clippers add = -5 min = 0 max = 120 } }
 	itfd_price_clippers = yes
@@ -1258,7 +1258,7 @@ itfd_ui_clippers_m5 = {
 itfd_ui_clippers_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_clippers > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_clippers > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_clippers multiply = -1 } }
 	set_variable = { name = itfd_draft_clippers value = { value = var:itfd_draft_clippers add = -1 min = 0 max = 120 } }
 	itfd_price_clippers = yes
@@ -1267,7 +1267,7 @@ itfd_ui_clippers_m1 = {
 itfd_ui_clippers_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_clippers < 120 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_clippers < 120 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_clippers multiply = -1 } }
 	set_variable = { name = itfd_draft_clippers value = { value = var:itfd_draft_clippers add = 1 min = 0 max = 120 } }
 	itfd_price_clippers = yes
@@ -1276,7 +1276,7 @@ itfd_ui_clippers_p1 = {
 itfd_ui_clippers_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_clippers < 120 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_clippers < 120 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_clippers multiply = -1 } }
 	set_variable = { name = itfd_draft_clippers value = { value = var:itfd_draft_clippers add = 5 min = 0 max = 120 } }
 	itfd_price_clippers = yes
@@ -1285,7 +1285,7 @@ itfd_ui_clippers_p5 = {
 itfd_ui_steamers_m5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_steamers > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_steamers > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_steamers multiply = -1 } }
 	set_variable = { name = itfd_draft_steamers value = { value = var:itfd_draft_steamers add = -5 min = 0 max = 140 } }
 	itfd_price_steamers = yes
@@ -1294,7 +1294,7 @@ itfd_ui_steamers_m5 = {
 itfd_ui_steamers_m1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_steamers > 0 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_steamers > 0 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_steamers multiply = -1 } }
 	set_variable = { name = itfd_draft_steamers value = { value = var:itfd_draft_steamers add = -1 min = 0 max = 140 } }
 	itfd_price_steamers = yes
@@ -1303,7 +1303,7 @@ itfd_ui_steamers_m1 = {
 itfd_ui_steamers_p1 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_steamers < 140 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_steamers < 140 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_steamers multiply = -1 } }
 	set_variable = { name = itfd_draft_steamers value = { value = var:itfd_draft_steamers add = 1 min = 0 max = 140 } }
 	itfd_price_steamers = yes
@@ -1312,7 +1312,7 @@ itfd_ui_steamers_p1 = {
 itfd_ui_steamers_p5 = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active } var:itfd_draft_steamers < 140 }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state } var:itfd_draft_steamers < 140 }
 	effect = { change_variable = { name = itfd_estimate add = { value = var:itfd_quote_steamers multiply = -1 } }
 	set_variable = { name = itfd_draft_steamers value = { value = var:itfd_draft_steamers add = 5 min = 0 max = 140 } }
 	itfd_price_steamers = yes
@@ -1321,24 +1321,24 @@ itfd_ui_steamers_p5 = {
 itfd_ui_apply = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active }  }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state }  }
 	effect = { itfd_apply = yes }
 }
 itfd_ui_undo = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active }  }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state }  }
 	effect = { itfd_undo = yes }
 }
 itfd_ui_blank = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active }  }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state }  }
 	effect = { itfd_blank = yes }
 }
 itfd_ui_halt = {
 	scope = country
 	is_shown = { has_law = law_type:law_itf_services }
-	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOT = { has_variable = itfr_active }  }
+	is_valid = { is_player = yes in_default = no has_variable = itfd_ready NOR = { has_variable = itfr_active has_variable = itfr_state }  }
 	effect = { itfd_blank = yes itfd_apply = yes }
 }

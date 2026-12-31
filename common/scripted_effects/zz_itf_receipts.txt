@@ -1,4 +1,377 @@
-﻿itfr_disable = {
+﻿itfr_count_items = {
+	set_variable = { name = itfr_count value = 0 }
+	if = { limit = { var:itfr_pick_grain > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_fish > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_meat > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_fruit > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_groceries > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_sugar > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_clothes > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_fabric > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_furniture > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_wood > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_glass > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_paper > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_services > 0 has_technology_researched = itf_digital_state }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_electricity > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_coal > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_oil > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_transportation > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_telephones > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_automobiles > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_luxury_clothes > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_luxury_furniture > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_porcelain > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_silk > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_radios > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_fine_art > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_tea > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_coffee > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_wine > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_liquor > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_tobacco > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_opium > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_small_arms > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_aeroplanes > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_clippers > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+	if = { limit = { var:itfr_pick_steamers > 0 }
+	change_variable = { name = itfr_count add = 1 }
+	}
+}
+itfr_defaults = {
+	set_variable = { name = itfr_pick_grain value = 1 }
+	set_variable = { name = itfr_pick_fish value = 1 }
+	set_variable = { name = itfr_pick_meat value = 1 }
+	set_variable = { name = itfr_pick_fruit value = 1 }
+	set_variable = { name = itfr_pick_groceries value = 1 }
+	set_variable = { name = itfr_pick_sugar value = 0 }
+	set_variable = { name = itfr_pick_clothes value = 1 }
+	set_variable = { name = itfr_pick_fabric value = 1 }
+	set_variable = { name = itfr_pick_furniture value = 1 }
+	set_variable = { name = itfr_pick_wood value = 1 }
+	set_variable = { name = itfr_pick_glass value = 1 }
+	set_variable = { name = itfr_pick_paper value = 1 }
+	set_variable = { name = itfr_pick_services value = 1 }
+	set_variable = { name = itfr_pick_electricity value = 1 }
+	set_variable = { name = itfr_pick_coal value = 1 }
+	set_variable = { name = itfr_pick_oil value = 1 }
+	set_variable = { name = itfr_pick_transportation value = 1 }
+	set_variable = { name = itfr_pick_telephones value = 0 }
+	set_variable = { name = itfr_pick_automobiles value = 0 }
+	set_variable = { name = itfr_pick_luxury_clothes value = 0 }
+	set_variable = { name = itfr_pick_luxury_furniture value = 0 }
+	set_variable = { name = itfr_pick_porcelain value = 0 }
+	set_variable = { name = itfr_pick_silk value = 0 }
+	set_variable = { name = itfr_pick_radios value = 0 }
+	set_variable = { name = itfr_pick_fine_art value = 0 }
+	set_variable = { name = itfr_pick_tea value = 0 }
+	set_variable = { name = itfr_pick_coffee value = 0 }
+	set_variable = { name = itfr_pick_wine value = 0 }
+	set_variable = { name = itfr_pick_liquor value = 0 }
+	set_variable = { name = itfr_pick_tobacco value = 0 }
+	set_variable = { name = itfr_pick_opium value = 0 }
+	set_variable = { name = itfr_pick_small_arms value = 0 }
+	set_variable = { name = itfr_pick_aeroplanes value = 0 }
+	set_variable = { name = itfr_pick_clippers value = 0 }
+	set_variable = { name = itfr_pick_steamers value = 0 }
+	set_variable = { name = itfr_cap value = 15 }
+	set_variable = { name = itfr_page value = 1 }
+	itfr_count_items = yes
+}
+itfr_init = {
+	if = { limit = { NOT = { has_variable = itfr_cap } }
+	itfr_defaults = yes
+	}
+	if = { limit = { NOT = { has_variable = itfr_paid } }
+	set_variable = { name = itfr_paid value = 0 }
+	}
+	if = { limit = { NOT = { has_variable = itfr_net } }
+	set_variable = { name = itfr_net value = 0 }
+	}
+	if = { limit = { NOT = { has_variable = itfr_pool } }
+	set_variable = { name = itfr_pool value = 0 }
+	}
+	if = { limit = { NOT = { has_variable = itfr_new } }
+	set_variable = { name = itfr_new value = 0 }
+	}
+	if = { limit = { NOT = { has_variable = itfr_after } }
+	set_variable = { name = itfr_after value = 0 }
+	}
+	if = { limit = { NOT = { has_variable = itfr_share } }
+	set_variable = { name = itfr_share value = 0 }
+	}
+	itfr_count_items = yes
+}
+itfr_state_start = {
+	itfd_stop = yes
+	itfr_init = yes
+	if = { limit = { has_variable = itfr_error }
+	remove_variable = itfr_error
+	}
+	set_variable = { name = itfr_state value = 1 }
+	itfd_review = yes
+}
+itfr_end = {
+	itfd_stop = yes
+	itfd_review = yes
+}
+itfr_state_rates = {
+	itfr_init = yes
+	if = { limit = { has_variable = itfr_dirty }
+	remove_variable = itfr_dirty
+	}
+	set_variable = { name = itfd_draft_grain value = 0 }
+	if = { limit = { var:itfr_pick_grain > 0 }
+	set_variable = { name = itfd_draft_grain value = 40 }
+	}
+	set_variable = { name = itfd_rate_grain value = var:itfd_draft_grain }
+	set_variable = { name = itfd_draft_fish value = 0 }
+	if = { limit = { var:itfr_pick_fish > 0 }
+	set_variable = { name = itfd_draft_fish value = 40 }
+	}
+	set_variable = { name = itfd_rate_fish value = var:itfd_draft_fish }
+	set_variable = { name = itfd_draft_meat value = 0 }
+	if = { limit = { var:itfr_pick_meat > 0 }
+	set_variable = { name = itfd_draft_meat value = 60 }
+	}
+	set_variable = { name = itfd_rate_meat value = var:itfd_draft_meat }
+	set_variable = { name = itfd_draft_fruit value = 0 }
+	if = { limit = { var:itfr_pick_fruit > 0 }
+	set_variable = { name = itfd_draft_fruit value = 60 }
+	}
+	set_variable = { name = itfd_rate_fruit value = var:itfd_draft_fruit }
+	set_variable = { name = itfd_draft_groceries value = 0 }
+	if = { limit = { var:itfr_pick_groceries > 0 }
+	set_variable = { name = itfd_draft_groceries value = 60 }
+	}
+	set_variable = { name = itfd_rate_groceries value = var:itfd_draft_groceries }
+	set_variable = { name = itfd_draft_sugar value = 0 }
+	if = { limit = { var:itfr_pick_sugar > 0 }
+	set_variable = { name = itfd_draft_sugar value = 60 }
+	}
+	set_variable = { name = itfd_rate_sugar value = var:itfd_draft_sugar }
+	set_variable = { name = itfd_draft_clothes value = 0 }
+	if = { limit = { var:itfr_pick_clothes > 0 }
+	set_variable = { name = itfd_draft_clothes value = 60 }
+	}
+	set_variable = { name = itfd_rate_clothes value = var:itfd_draft_clothes }
+	set_variable = { name = itfd_draft_fabric value = 0 }
+	if = { limit = { var:itfr_pick_fabric > 0 }
+	set_variable = { name = itfd_draft_fabric value = 40 }
+	}
+	set_variable = { name = itfd_rate_fabric value = var:itfd_draft_fabric }
+	set_variable = { name = itfd_draft_furniture value = 0 }
+	if = { limit = { var:itfr_pick_furniture > 0 }
+	set_variable = { name = itfd_draft_furniture value = 60 }
+	}
+	set_variable = { name = itfd_rate_furniture value = var:itfd_draft_furniture }
+	set_variable = { name = itfd_draft_wood value = 0 }
+	if = { limit = { var:itfr_pick_wood > 0 }
+	set_variable = { name = itfd_draft_wood value = 40 }
+	}
+	set_variable = { name = itfd_rate_wood value = var:itfd_draft_wood }
+	set_variable = { name = itfd_draft_glass value = 0 }
+	if = { limit = { var:itfr_pick_glass > 0 }
+	set_variable = { name = itfd_draft_glass value = 80 }
+	}
+	set_variable = { name = itfd_rate_glass value = var:itfd_draft_glass }
+	set_variable = { name = itfd_draft_paper value = 0 }
+	if = { limit = { var:itfr_pick_paper > 0 }
+	set_variable = { name = itfd_draft_paper value = 60 }
+	}
+	set_variable = { name = itfd_rate_paper value = var:itfd_draft_paper }
+	set_variable = { name = itfd_draft_services value = 0 }
+	if = { limit = { var:itfr_pick_services > 0 has_technology_researched = itf_digital_state }
+	set_variable = { name = itfd_draft_services value = 60 }
+	}
+	set_variable = { name = itfd_rate_services value = var:itfd_draft_services }
+	set_variable = { name = itfd_draft_electricity value = 0 }
+	if = { limit = { var:itfr_pick_electricity > 0 }
+	set_variable = { name = itfd_draft_electricity value = 60 }
+	}
+	set_variable = { name = itfd_rate_electricity value = var:itfd_draft_electricity }
+	set_variable = { name = itfd_draft_coal value = 0 }
+	if = { limit = { var:itfr_pick_coal > 0 }
+	set_variable = { name = itfd_draft_coal value = 60 }
+	}
+	set_variable = { name = itfd_rate_coal value = var:itfd_draft_coal }
+	set_variable = { name = itfd_draft_oil value = 0 }
+	if = { limit = { var:itfr_pick_oil > 0 }
+	set_variable = { name = itfd_draft_oil value = 80 }
+	}
+	set_variable = { name = itfd_rate_oil value = var:itfd_draft_oil }
+	set_variable = { name = itfd_draft_transportation value = 0 }
+	if = { limit = { var:itfr_pick_transportation > 0 }
+	set_variable = { name = itfd_draft_transportation value = 60 }
+	}
+	set_variable = { name = itfd_rate_transportation value = var:itfd_draft_transportation }
+	set_variable = { name = itfd_draft_telephones value = 0 }
+	if = { limit = { var:itfr_pick_telephones > 0 }
+	set_variable = { name = itfd_draft_telephones value = 140 }
+	}
+	set_variable = { name = itfd_rate_telephones value = var:itfd_draft_telephones }
+	set_variable = { name = itfd_draft_automobiles value = 0 }
+	if = { limit = { var:itfr_pick_automobiles > 0 }
+	set_variable = { name = itfd_draft_automobiles value = 200 }
+	}
+	set_variable = { name = itfd_rate_automobiles value = var:itfd_draft_automobiles }
+	set_variable = { name = itfd_draft_luxury_clothes value = 0 }
+	if = { limit = { var:itfr_pick_luxury_clothes > 0 }
+	set_variable = { name = itfd_draft_luxury_clothes value = 120 }
+	}
+	set_variable = { name = itfd_rate_luxury_clothes value = var:itfd_draft_luxury_clothes }
+	set_variable = { name = itfd_draft_luxury_furniture value = 0 }
+	if = { limit = { var:itfr_pick_luxury_furniture > 0 }
+	set_variable = { name = itfd_draft_luxury_furniture value = 120 }
+	}
+	set_variable = { name = itfd_rate_luxury_furniture value = var:itfd_draft_luxury_furniture }
+	set_variable = { name = itfd_draft_porcelain value = 0 }
+	if = { limit = { var:itfr_pick_porcelain > 0 }
+	set_variable = { name = itfd_draft_porcelain value = 140 }
+	}
+	set_variable = { name = itfd_rate_porcelain value = var:itfd_draft_porcelain }
+	set_variable = { name = itfd_draft_silk value = 0 }
+	if = { limit = { var:itfr_pick_silk > 0 }
+	set_variable = { name = itfd_draft_silk value = 80 }
+	}
+	set_variable = { name = itfd_rate_silk value = var:itfd_draft_silk }
+	set_variable = { name = itfd_draft_radios value = 0 }
+	if = { limit = { var:itfr_pick_radios > 0 }
+	set_variable = { name = itfd_draft_radios value = 160 }
+	}
+	set_variable = { name = itfd_rate_radios value = var:itfd_draft_radios }
+	set_variable = { name = itfd_draft_fine_art value = 0 }
+	if = { limit = { var:itfr_pick_fine_art > 0 }
+	set_variable = { name = itfd_draft_fine_art value = 400 }
+	}
+	set_variable = { name = itfd_rate_fine_art value = var:itfd_draft_fine_art }
+	set_variable = { name = itfd_draft_tea value = 0 }
+	if = { limit = { var:itfr_pick_tea > 0 }
+	set_variable = { name = itfd_draft_tea value = 100 }
+	}
+	set_variable = { name = itfd_rate_tea value = var:itfd_draft_tea }
+	set_variable = { name = itfd_draft_coffee value = 0 }
+	if = { limit = { var:itfr_pick_coffee > 0 }
+	set_variable = { name = itfd_draft_coffee value = 100 }
+	}
+	set_variable = { name = itfd_rate_coffee value = var:itfd_draft_coffee }
+	set_variable = { name = itfd_draft_wine value = 0 }
+	if = { limit = { var:itfr_pick_wine > 0 }
+	set_variable = { name = itfd_draft_wine value = 100 }
+	}
+	set_variable = { name = itfd_rate_wine value = var:itfd_draft_wine }
+	set_variable = { name = itfd_draft_liquor value = 0 }
+	if = { limit = { var:itfr_pick_liquor > 0 }
+	set_variable = { name = itfd_draft_liquor value = 60 }
+	}
+	set_variable = { name = itfd_rate_liquor value = var:itfd_draft_liquor }
+	set_variable = { name = itfd_draft_tobacco value = 0 }
+	if = { limit = { var:itfr_pick_tobacco > 0 }
+	set_variable = { name = itfd_draft_tobacco value = 80 }
+	}
+	set_variable = { name = itfd_rate_tobacco value = var:itfd_draft_tobacco }
+	set_variable = { name = itfd_draft_opium value = 0 }
+	if = { limit = { var:itfr_pick_opium > 0 }
+	set_variable = { name = itfd_draft_opium value = 100 }
+	}
+	set_variable = { name = itfd_rate_opium value = var:itfd_draft_opium }
+	set_variable = { name = itfd_draft_small_arms value = 0 }
+	if = { limit = { var:itfr_pick_small_arms > 0 }
+	set_variable = { name = itfd_draft_small_arms value = 120 }
+	}
+	set_variable = { name = itfd_rate_small_arms value = var:itfd_draft_small_arms }
+	set_variable = { name = itfd_draft_aeroplanes value = 0 }
+	if = { limit = { var:itfr_pick_aeroplanes > 0 }
+	set_variable = { name = itfd_draft_aeroplanes value = 160 }
+	}
+	set_variable = { name = itfd_rate_aeroplanes value = var:itfd_draft_aeroplanes }
+	set_variable = { name = itfd_draft_clippers value = 0 }
+	if = { limit = { var:itfr_pick_clippers > 0 }
+	set_variable = { name = itfd_draft_clippers value = 120 }
+	}
+	set_variable = { name = itfd_rate_clippers value = var:itfd_draft_clippers }
+	set_variable = { name = itfd_draft_steamers value = 0 }
+	if = { limit = { var:itfr_pick_steamers > 0 }
+	set_variable = { name = itfd_draft_steamers value = 140 }
+	}
+	set_variable = { name = itfd_rate_steamers value = var:itfd_draft_steamers }
+}
+itfr_state_budget = {
+	set_variable = { name = itfr_net value = { value = net_total_income add = var:itfd_bill } }
+	set_variable = { name = itfr_new value = { value = var:itfr_net min = 0 multiply = 0.5 max = { value = gold_reserves min = 0 multiply = 0.02 } } }
+	set_variable = { name = itfr_share value = { value = var:itfr_new divide = { value = var:itfd_estimate min = 0.01 } min = 0 max = 1 } }
+}
+itfr_disable = {
+	if = { limit = { has_variable = itfr_state } remove_variable = itfr_state }
+	if = { limit = { has_variable = itfr_dirty } remove_variable = itfr_dirty }
 	if = {
 	    limit = { has_variable = itfr_active }
 	    set_variable = { name = itfr_closing value = 1 }
@@ -10,6 +383,8 @@
 	}
 }
 itfr_round = {
+	if = { limit = { has_variable = itfr_dirty } remove_variable = itfr_dirty }
+	itfr_init = yes
 	itfr_settle = yes
 	if = { limit = { has_variable = itfr_error }
 	    if = { limit = { has_variable = itfr_active } remove_variable = itfr_active }
@@ -43,17 +418,8 @@ itfr_enable = {
 	itfr_round = yes
 }
 itfr_enroll = {
-	if = { limit = { NOT = { has_variable = itfr_pool } } set_variable = { name = itfr_pool value = 0 }
-	}
-	if = { limit = { NOT = { has_variable = itfr_paid } } set_variable = { name = itfr_paid value = 0 }
-	}
-	if = { limit = { NOT = { has_variable = itfr_net } } set_variable = { name = itfr_net value = 0 }
-	}
-	if = { limit = { NOT = { has_variable = itfr_new } } set_variable = { name = itfr_new value = 0 }
-	}
-	if = { limit = { NOT = { has_variable = itfr_after } } set_variable = { name = itfr_after value = 0 }
-	}
+	itfr_init = yes
 	if = { limit = { NOT = { has_journal_entry = je_itfr_receipts } }
-	    add_journal_entry = { type = je_itfr_receipts }
+	add_journal_entry = { type = je_itfr_receipts }
 	}
 }
