@@ -12,7 +12,20 @@ __pycache__/
 *.spec
 /.venv/
 /tools/receipt/runtime/
-/docs/
+/docs/*
+!/docs/*.json
+!/docs/刚需消费抵扣.md
+!/docs/居民消费补贴.md
+!/docs/创意工坊发布.md
+!/docs/单机组件安装.md
+!/docs/消费补贴商品表.csv
+!/docs/试玩版生产方式.csv
+!/docs/工艺研究路线.csv
+!/docs/机制与设计.html
+!/docs/未来科技树.html
+!/docs/自动化分配推演.html
+!/docs/原版式科技树与福利试算.html
+!/docs/货币锚定制度试算.html
 # Retired artwork remains local.
 /gfx/itf/law_itf_human.dds
 /gfx/itf/pm_itf_board_auto.dds

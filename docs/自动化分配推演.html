@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>从工厂到家庭 · 自动化分配推演</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f1e9;color:#183534;font:16px/1.65 "Microsoft YaHei",sans-serif}main,header>div{max-width:1160px;margin:auto;padding:28px}header{background:#103737;color:#fffdf4;border-bottom:6px solid #c3a15b}header>div{padding-block:38px}h1{font-size:clamp(26px,4vw,41px);letter-spacing:.03em;margin:12px 0 4px}header p{color:#c3d9d3;margin:4px 0}.eyebrow{font-size:13px;color:#f0cc89;letter-spacing:.13em}h2{margin:0 0 16px;font-size:23px}h3{font-size:17px;margin:16px 0 4px}p{margin:10px 0}section,.box{background:#fffef9;border:1px solid #d7dace;border-radius:8px;padding:23px;margin:0 0 18px}button,select,input{font:inherit;accent-color:#13655c}button,select{background:white;color:#134843;border:1px solid #94aaa0;border-radius:5px;padding:7px 12px;cursor:pointer}button:hover,button.active{background:#186455;color:white}.flex{display:flex;gap:9px;flex-wrap:wrap}.kpi,.ctrl,.pair{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}.kpi div{background:#e9f2eb;border-top:3px solid #247965;padding:13px}.kpi strong{display:block;font-size:25px;font-variant-numeric:tabular-nums}.kpi div:last-child{background:#fcf0de;border-color:#a86820}.ctrl{grid-template-columns:repeat(3,1fr);gap:16px 30px}.ctrl label{display:block;font-size:15px}.ctrl input{display:block;width:100%}output{float:right;color:#12655a;font-weight:bold}.note,small,details{font-size:14px;color:#50655e}.warn{border-left:4px solid #ad6d2a;background:#fff4df;padding:11px 15px;margin-top:15px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{text-align:right;border-bottom:1px solid #dfe5dc;padding:9px 11px}th:first-child,td:first-child{text-align:left}th{background:#eef1e9;font-weight:500}tr.hi{background:#e2f1e9}a{color:#14605a}summary{cursor:pointer;font-weight:bold}.pair{grid-template-columns:1fr 1fr}svg{width:100%;display:block}.pos{color:#146555}.neg{color:#9f431b}b{font-weight:650}#graph{overflow:auto}#graph svg{min-width:590px}footer{font-size:14px;color:#52635e;padding:4px} @media(max-width:760px){main,header>div{padding:15px}section{padding:16px}.kpi,.ctrl{grid-template-columns:1fr 1fr}.kpi strong{font-size:20px}.pair{display:block}h2{font-size:20px}}@media print{section{break-inside:avoid}.flex button{display:none}body{background:white}main{padding:0}}
+</style>
+<header><div><div class="eyebrow">INTO THE FUTURE　 /　 中国　1947.04.25　 /　 方案推演</div>
+<h1>自动化之后，家庭靠什么消费？</h1><p>从国库、仓库和家庭三本账，看同一批物资能解决多少问题。</p></div></header>
+<main>
+<section><h2>01　拿这份存档试算</h2>
+<p>退出档有 1.58 亿人失业，劳动力失业率 61.05%。国库余额为零，周收入 £476.94 万，周支出 £807.61 万。以下试算保留已有 GDP 铸币。所有金额均为游戏货币。</p>
+<div class="flex" id="presets"></div>
+<div class="ctrl" id="knobs"></div>
+<label>计入国库的额外调拨材料费　<select id="over"><option value="0">暂不计入，先看分配本身</option></select></label><div class="kpi" id="kpis"></div><div id="result" class="warn"></div>
+<p class="note">上方显示首周。前 26 周按断供台账计算触线时间，此后沿用正常周直发成本。直接发放和入库都要付款。安全线采用信用额度使用率 20%，达到后停止新增应急采购。触线周数按不提前停购推算，供压力测试使用。初始债务 £6,172 万，信用上限 £13.90 亿。</p>
+<details><summary>查看六套预设的对照结果</summary><div id="compare" class="scroll"></div><p>预设均不含新增调拨、人工和运输费。现金削减是压力试验，不建议直接采用。触线越晚并不代表家庭生活越好。</p></details><details><summary>核算边界与分红假设</summary>
+<p>存档采用计划经济、全民基本服务、能源本位。已有国有分红 £108.56 万已含在收入中，国有建筑亏损 £134.87 万也已含在支出中。以目前分红到账额倒推可分配利润，假定其中 100% 都能转换，新增分红 = 108.56 万 ×（目标归集率 ÷ 原有效归集率 − 1）。这是假设利润不变、没有税基流失的上限试算。原有效归集率是可调假设，游戏对国有建筑和公司总部有不同的结算路径。</p>
+<p>现金替换以同档后续测试周的 £348.88 万福利为参照，首日读档接口曾显示 0。调节替换比例只改变假设的增减额，并不重建退出日收支。国债利率按原周息 £59,254 ÷ 本金外推。其余税基、收入、私营需求与信贷上限固定，不模拟新增失业和价格反馈。分配挤掉原来的私人购买时，实际新增需求更低。</p></details></section>
+<section><h2>02　买得到什么，能发给谁？</h2>
+<p>先做谷物、鱼、衣物、家具、加工食品五项试验。以当期市场买单的 10% 作为试点每周申领量。各品先看可购余量，再按预算同比缩减。每周按实际发放计入保障，空仓、在途和调拨耗材都不计入。</p>
+<div id="items" class="scroll"></div><p id="cover"></p>
+<p class="note">买单是市场规模参照，包含非居民用途。申领量是试验设定，无法据此推断真实贫困人口需求。覆盖率按各项实发量的基价加权。只有缺口真实存在的家庭才应受益，游戏生活水平还需另测，不能将数字直接当成实际涨幅。</p>
+<details><summary>价格、数量与防止重复计算</summary><p>只买国内市场净余量为正且有折价的品类。采购上限是净余量的选定比例，按原折价与采购后估算折价的中点计价。估算折价为 0.75 × (卖单 − 新买单) ÷ 新买单，最高 75%。全国合并核算忽略了运力、地方短缺和进口来源，因此是乐观情形。没有把 0.12.1 的 20% 配给回款或固定生活水平奖励叠加进来。公共物资免费发放，不另计收入。</p></details></section>
+<section><h2>03　仓库能撑过一次断供吗？</h2><p>用谷物做 26 周演练。第 14 至 17 周供给受冲击，暂停买入并从库存履行原定配给。平时优先直发，剩余额度才能入库。用下面的按钮决定是否预存。</p>
+<div class="flex"><label><input id="store" type="checkbox" checked> 启用谷物储备</label><button id="export">导出 26 周台账 CSV</button></div>
+<div id="graph"></div><p id="stock"></p>
+<p class="note">每周先损耗 0.5%，库存目标为 4 周试点谷物申领量。蓝绿线是周末存量，金色柱是出库，浅色区为断供周。出库不产生现金，也不再次补贴企业。若没有公共订单则没有应急需求。按同一预算做独立供货试验，未因模拟债务触线而截断；当前 MOD 还没有这套仓储。</p></section>
+<section><h2>04　谁来调拨？</h2>
+<p><b>基础模型 ＋ 大规模自主计算 → 递归自我改进 → AGI → 自主科研。</b> 递归优化阶段迭代预测和排程，预算、保障标准和例外仍由人批准。AGI 阶段才考虑跨部门自主调拨，另受责任法限制。</p>
+<div id="tech" class="scroll"></div>
+<p id="network" class="warn"></p>
+<p class="note">各行采用 43 个一级委员会的同等区域覆盖。共享方案假设另设 4 个区域中心，中心各付一份数字投入，43 个地方点各用 1 纸张 + 1 信息化服务。调拨中心数量属于设计假设。表内为基价周成本，只比较投入，不含工资、运输与建造。处理能力能否覆盖 43 州仍须实测。算力是本地商品，中心需在本州取得算力，跨州仅传递调度结果。</p></section>
+<section><h2>05　建议保留的制度边界</h2>
+<div class="pair"><div><h3>收入归集和分配分开</h3><p>公共所有部分的可分配利润全额归集，职工继续领工资。先付公共服务和折旧维护，剩余形成公民分红。没有结余就不承诺固定分红。国库亏损时尤其不能把同一笔钱同时算成预算和居民收入。</p></div>
+<div><h3>生产力本位只给新增实物融资</h3><p>保留原有 GDP 铸币。先把市场未售余货与可复产能力分开。新增发行只认可有电、有料、能运到且有申领缺口的新增交付。库存出库、反复倒卖和闲置机器人都不能重复取得发行额度。</p></div></div>
+<h3>公共企业卖出 £100，国库能收回多少？</h3>
+<p>试算一笔原本卖不出去的新增订单。假定政府拥有供应商全部收益权，新增可分配利润率为 20%，企业当期发放全部可分配利润。国库付 £100，分红回流 £20，净支出 £80。若订单仅填补旧亏损，当期分红可能为零。若企业本来有私人买家，政府改为代购，增量利润也可能为零。不能把整笔货款当作回款，同时又计一次分红。</p>
+<p>若这 £100 的物品确实替家庭省下 £100 的必要支出，则理论上可调整的现金上限是家庭实际节省额。先核对不同家庭是否收到物资，再讨论减现金。以上例子未计入上方试算。</p>
+<div id="mint"></div>
+<p>居民领到实物前先维持现金。若验证福利确实能等价替换，逐步按实际发放抵扣，病残、偏远与短缺家庭保留现金选项。低价储备可以平滑断供，长期缺口仍需稳定供货合同。</p>
+</section><footer>基线来自 1947 年 4 月 25 日中国退出档、隔离副本市场查询和本地 1.15.3 脚本。页面离线运算，不会读取或改写存档。<a href="1947中国经济诊断.md">经济诊断</a> · <a href="1947中国就业与市场接入.csv">64 州数据</a></footer>
+</main>
+<script>
+const $=s=>document.getElementById(s), fmt=(v,n=0)=>v.toLocaleString('zh-CN',{maximumFractionDigits:n,minimumFractionDigits:n}), money=v=>(v<0?'−':'')+'£'+fmt(Math.abs(v)/10000,2)+' 万',pct=v=>fmt(v*100,1)+'%';
+const basket=[['谷物',20,116296.20426,139450.14629,.14932],['鱼',20,20260.2171,21241.17331,.03631],['衣物',30,86125.07978,87980.95868,.01616],['家具',30,34818.87218,33562.19816,-.02808],['加工食品',30,84295.50815,81919.97032,-.02174]];
+const funds=4769387.11772,expense=8076133.48709,div=1085561.36867,debt=61723024.77373,credit=1389962187.02361,welfare=3488800.22844,interest=59254.10378/debt;
+const modes=[['原档静态基准',75,75,0,0,40,0,false],['只改分红',75,100,0,0,40,0,false],['保留现金＋实物',75,100,1,0,40,0,true],['替换 25% 现金',75,100,4,25,40,0,true],['供给增加 50%',75,100,10,0,40,50,true],['储备抗断供',75,100,8,0,65,0,true]];
+const inputs=[['old','原有效归集率',50,100,5],['target','目标归集率',50,100,5],['budget','采购占原周收入',0,20,1],['cut','假设削减现金比例',0,50,5],['share','最多买走净余量',10,90,5],['boost','五种消费品额外供给',0,100,5]];
+const table=(head,rows)=>'<table><thead><tr>'+head.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+function simulate([old,target,budget,cut,share,boost,store,overhead=0]){
+ const extra=div*(target/old-1),saved=welfare*cut/100,limit=funds*budget/100;
+ const goods=basket.map(([name,p,b,s,d])=>{
+  const sell=s*(1+boost/100),gap=sell-b,need=b*.10,q=Math.min(need,Math.max(0,gap)*share/100);
+  const disc=x=>Math.min(.75,Math.max(0,.75*(sell-b-x)/(b+x)));
+  const cost=x=>x*p*(1-((boost?disc(0):Math.max(0,d))+disc(x))/2);
+  return {name,p,b,sell,gap,need,q,disc,cost}
+ });
+ const sum=(a,f)=>a.reduce((r,x)=>r+f(x),0);
+ function maxFit(fn,hi,b){if(b<1e-5||hi<1e-5)return 0;if(fn(hi)<=b)return hi;let lo=0;for(let i=0;i<38;i++){let m=(lo+hi)/2;if(fn(m)<=b)lo=m;else hi=m}return lo}
+ const r=maxFit(t=>sum(goods,g=>g.cost(t*g.q)),1,limit);
+ for(const g of goods)g.give=g.q*r;
+ const grain=goods[0],targetStock=grain.need*4,base=sum(goods,g=>g.p*g.give),need=sum(goods,g=>g.p*g.need),direct=sum(goods,g=>g.cost(g.give)),house=sum(goods,g=>g.give*g.p*(1-g.disc(0)));
+ const ledger=[];let stock=0;
+ for(let t=1;t<=26;t++){
+  let shock=t>=14&&t<=17,loss=stock*.005;stock-=loss;
+  const out=shock?Math.min(stock,grain.give):0;
+  const room=Math.max(0,Math.min(targetStock-stock,grain.gap*share/100-grain.give));
+  const added=store&&!shock&&grain.give>0?maxFit(x=>grain.cost(x+grain.give)-grain.cost(grain.give),room,limit-direct):0;
+  stock+=added-out;
+  const bill=direct-grain.cost(grain.give)+(shock?0:grain.cost(grain.give+added));
+  ledger.push({t,shock,loss,out,added,stock,bill,give:shock?out:grain.give})
+ }
+ const net=funds-expense+extra+saved-ledger[0].bill-overhead;
+ let balance=debt,weeks=0;
+ while(balance<credit*.2&&weeks<520){balance+=-net-ledger[0].bill+(weeks<26?ledger[weeks].bill:direct)+interest*(Math.max(balance,0)-debt);weeks++}
+ return {goods,ledger,limit,base,need,direct,house,saved,extra,net,weeks,grain}
+}
+$('compare').innerHTML=table(['预设','首周货款','家庭资源变化','周收支','20% 线'],modes.map(([name,...v])=>{const s=simulate(v);return [name,money(s.ledger[0].bill),money(s.house-s.saved),money(s.net),s.weeks+' 周']}));
+const data=()=>[...inputs.map(([k])=>+$('x'+k).value),$('store').checked,+$('over').value];
+let latest;
+function render(){
+ const v=data();inputs.forEach(([k],i)=>$('v'+k).textContent=v[i]+'%');
+ Array.from($('presets').children).forEach((b,i)=>b.classList.toggle('active',modes[i].slice(1).every((n,j)=>v[j]===n)));
+ const s=latest=simulate(v),l=s.ledger,g=s.grain,t=s.house-s.saved;
+ $('kpis').innerHTML=[['新增分红 / 周',money(s.extra)],['实物发放估值 / 周',money(s.house)],['周收支',money(s.net)],['距应急停购线',s.weeks===520?'≥520 周':s.weeks+' 周']].map(([k,n])=>'<div><small>'+k+'</small><strong>'+n+'</strong></div>').join('');
+ $('result').innerHTML='首周货款 '+money(l[0].bill)+'，现金减少 '+money(s.saved)+'。按采购前市价估值，家庭合计可用资源变动约 <b class="'+(t<0?'neg':'pos')+'">'+money(t)+'</b>。'+(t<0?'现金削减超过了交付价值，受益家庭未必是原领款家庭。':'这里按全部物资都发到需要的家庭估算。')+' 本周另计调拨材料费 '+money(v[7])+'，尚未计入新增人工和运输费。';
+ $('items').innerHTML=table(['物资','市场净余量','试点申领','首周直发','满足率','首周直发货款'],s.goods.map(z=>[z.name,fmt(z.gap),fmt(z.need),fmt(z.give),pct(z.give/z.need),money(z.cost(z.give))]));
+ $('cover').innerHTML='五项试点合计满足 <b>'+pct(s.base/s.need)+'</b>。首周直发货款 '+money(s.direct)+'，预算 '+money(s.limit)+'。'+(s.goods.some(z=>!z.give&&z.gap<=0)?'有些商品已经供不应求，增加预算也买不到额外余货。':'');
+ const max=Math.max(1,...l.map(d=>Math.max(d.stock,d.out))),y=n=>159-132*n/max,x=i=>65+i*30;
+ $('graph').innerHTML='<svg viewBox="0 0 865 199" role="img" aria-label="26周库存和出库量"><rect x="440" y="12" width="120" height="147" fill="#faedcf"/>'+[0,.5,1].map(t=>'<path d="M50 '+y(max*t)+' H840" stroke="#d0d9d0"/><text x="43" y="'+(y(max*t)+4)+'" text-anchor="end" fill="#596b67" font-size="11">'+fmt(max*t)+'</text>').join('')+l.map((d,i)=>'<rect x="'+(x(i)-7)+'" y="'+y(d.out)+'" width="14" height="'+(159-y(d.out))+'" fill="#c68a2e"/>'+(i%3===0||i===25?'<text x="'+x(i)+'" y="182" text-anchor="middle" fill="#596b67" font-size="12">'+d.t+'周</text>':'')).join('')+'<polyline fill="none" stroke="#176a60" stroke-width="3" points="'+l.map((d,i)=>x(i)+','+y(d.stock)).join(' ')+'"/></svg>';
+ const delivered=l.reduce((a,d)=>a+d.out,0),loss=l.reduce((a,d)=>a+d.loss,0);
+ $('stock').innerHTML='第 13 周末有谷物 <b>'+fmt(l[12].stock)+'</b> 单位。断供四周共释放 '+fmt(delivered)+' 单位，'+(g.give?'相当于原直发量的 <b>'+fmt(delivered/g.give,2)+' 周</b>。':'未建立配给。')+'26 周损耗 '+fmt(loss)+' 单位。'+(g.give&&v[6]&&l[12].stock<1e-5?'直发已耗尽预算或余量，无法同时入库。':'');
+ $('mint').innerHTML='<h3>给货币发行设一道实物上限</h3><p>假定只有新增且已交付的消费品能用于试点发行。相对相同预算、原供给条件，新增交付基价为 '+money(Math.max(0,s.base-simulate([...v.slice(0,5),0,false]).base))+' / 周。若仅认可 10%，额外发行上限为 <b>'+money(.1*Math.max(0,s.base-simulate([...v.slice(0,5),0,false]).base))+'</b> / 周。未加入上方收支，避免把融资和收入相加。每期只认可新交付的批次。</p>';
+}
+function choose(i){const v=modes[i].slice(1);$('over').value=0;inputs.forEach(([k],j)=>$('x'+k).value=v[j]);$('store').checked=v[6];render()}
+$('knobs').innerHTML=inputs.map(([k,label,a,b,s])=>'<label>'+label+'<output id="v'+k+'"></output><input id="x'+k+'" type="range" min="'+a+'" max="'+b+'" step="'+s+'"></label>').join('');
+$('presets').innerHTML=modes.map(([name],i)=>'<button onclick="choose('+i+')">'+name+'</button>').join('');
+$('knobs').addEventListener('input',render);$('store').onchange=render;
+const tech=[['计算机辅助',2,5,0,0],['联网调拨',8,8,0,0],['大数据预测',12,10,5,0],['智能调拨',15,12,15,10],['递归优化调拨',20,15,40,25],['AGI 自主分配',25,20,100,60]];
+for(const [name,a,b,c,d] of tech){
+ const p=40*a+80*b+40*c+60*d;
+ for (const [mode,cost] of [['共享 4 中心',4*p+43*70],['43 州独立',43*p]])$('over').add(new Option(name+' · '+mode+' · '+money(cost),String(cost)));
+}
+$('over').onchange=render;
+$('tech').innerHTML=table(['方案','信息服务','计算机','算力','AI 服务','43 州独立','共享 4 中心'],tech.map(([name,a,b,c,d])=>{const cost=40*a+80*b+40*c+60*d;return [name,a,b,c,d,money(43*cost),money(4*cost+43*70)]}));
+$('network').innerHTML='本档仅有 1 级数据中心，实际算力供给约 1.15，且没有模型企业。4 个递归调拨中心每周就要 160 算力、100 AI 服务。现阶段以人工和计算机辅助为起点，先把本地供应做起来。';
+$('export').onclick=()=>{const rows=[['周','谷物采购直发','谷物入库','谷物损耗','谷物出库','谷物期末库存','五项采购总额含入库'],...latest.ledger.map(d=>[d.t,d.give-d.out,d.added,d.loss,d.out,d.stock,d.bill].map(v=>+v.toFixed(4)))];let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(row=>row.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='分配试算_26周.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+choose(2)
+</script></html>
